@@ -1,3 +1,7 @@
+## Quarterly PDF restored · 1 December 2026
+
+The homepage now links to the original November 2026 quarterly briefing, **Signals Without Certainty** (Issue 01, 17 pages). The PDF is included at `downloads/first-rung-quarterly-november-2026.pdf`. The evidence ledger remains at 96 observations. This corrected package has not been deployed.
+
 ## Prepared November 30, 2026 update
 
 96 observations; 76 preserved and 20 additions. See [consolidated notes](NOVEMBER_2026_CONSOLIDATED_NOTES.md), [editorial synthesis](november-2026-synthesis.html) and [validation](NOVEMBER_2026_CONSOLIDATED_VALIDATION.json). This package has not been deployed.
