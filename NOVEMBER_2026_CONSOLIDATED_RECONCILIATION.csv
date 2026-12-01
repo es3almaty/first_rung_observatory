@@ -1,0 +1,25 @@
+compact_reference,decision,observation_ids,reason,study_family
+Burning Glass Institute / RAISE US,Add,bgi-fewer-rungs-shortfall-2026 | bgi-fewer-rungs-career-bridges-2026,Distinct evidence or design source absent from baseline; retain original publication date.,bgi-fewer-rungs-2026
+Indeed Hiring Lab / Glassdoor Economic Research,Add,indeed-glassdoor-seniority-postings-2026-11 | indeed-graduate-underemployment-2026-11 | glassdoor-entry-development-reviews-2026-11,Distinct evidence or design source absent from baseline; retain original publication date.,indeed-glassdoor-2027
+Alan Milburn / Department for Work and Pensions,Add,milburn-final-settlement-2026-11,Distinct evidence or design source absent from baseline; retain original publication date.,milburn-review
+Department for Work and Pensions,Add,dwp-jobs-guarantee-expansion-2026-11,Distinct evidence or design source absent from baseline; retain original publication date.,dwp-jobs-guarantee
+ILO / World Bank,Add,ilo-worldbank-youth-almp-review-2026,Distinct evidence or design source absent from baseline; retain original publication date.,ilo-wb-almp-1990-2022
+Fein & Dastrup / ACF OPRE,Add,year-up-longterm-2022,Distinct evidence or design source absent from baseline; retain original publication date.,year-up-pace
+"Attanasio, Guarín, Medina & Meghir / AEJ: Applied Economics",Add,attanasio-colombia-training-longterm-2017,Distinct evidence or design source absent from baseline; retain original publication date.,colombia-jovenes-accion
+"Crépon, Lestant & Premand / World Bank WPS11312",Add,crepon-dual-apprenticeships-2026,Distinct evidence or design source absent from baseline; retain original publication date.,civ-dual-apprenticeships
+"Bertrand, Crépon, Marguerie & Premand / AEJ: Applied Economics",Add,bertrand-civ-workfare-2026,Distinct evidence or design source absent from baseline; retain original publication date.,civ-public-works
+"Crépon, Duflo, Gurgand, Rathelot & Zamora / QJE",Add,crepon-france-displacement-2013,Distinct evidence or design source absent from baseline; retain original publication date.,france-job-placement
+"Brynjolfsson, Li & Raymond / QJE",Add,brynjolfsson-generative-ai-at-work-2025,Distinct evidence or design source absent from baseline; retain original publication date.,generative-ai-at-work
+"Covacevich, Mann, Santos & Champaud / OECD",Add,oecd-career-readiness-2021,Distinct evidence or design source absent from baseline; retain original publication date.,oecd-career-readiness
+Council of the European Union,Add,eu-reinforced-youth-guarantee-2020,Distinct evidence or design source absent from baseline; retain original publication date.,eu-youth-guarantee
+European Court of Auditors,Add,eca-youth-guarantee-audit-2017,Distinct evidence or design source absent from baseline; retain original publication date.,eu-youth-guarantee-audit
+Institute of Technical Education,Add,singapore-ite-work-study-diploma,Distinct evidence or design source absent from baseline; retain original publication date.,singapore-ite-wsd
+Queensland Government,Add,queensland-group-training-organisations,Distinct evidence or design source absent from baseline; retain original publication date.,queensland-gto
+International Labour Organization,Add,ilo-quality-apprenticeships-r208-2023,Distinct evidence or design source absent from baseline; retain original publication date.,ilo-r208
+"Audoly, Guerin & Topa (2026)",Retain existing; do not add,nyfed-audoly-guerin-topa-postings-2026,Same finding and research family already represented.,nyfed-audoly-guerin-topa-postings-2026
+Tyler / ISE (2026),Retain existing; do not add,ise-student-recruitment-2026-recovery,Same finding and research family already represented.,ise-student-recruitment-2026-recovery
+"Brynjolfsson, Chandar & Chen (2026)",Retain existing; do not add,stanford-canaries-2026,Same finding and research family already represented.,stanford-canaries-2026
+ILO Global Employment Trends for Youth (2026),Retain existing; do not add,ilo-youth-2026,Same finding and research family already represented.,ilo-youth-2026
+"Simpson (2026a), Building bridges to good jobs cannot wait",Editorial context; no evidence row,,Author commentary or synthesis; underlying evidence screened separately.,first-rung-editorial
+"Simpson (2026b), Milburn commentary",Editorial context; no evidence row,,Author commentary or synthesis; underlying evidence screened separately.,first-rung-editorial
+"Simpson (2026c), First Rung Quarterly Research Briefing",Editorial context; no evidence row,,Author commentary or synthesis; underlying evidence screened separately.,first-rung-editorial

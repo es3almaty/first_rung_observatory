@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "First Rung legacy evidence ledger contract",
+  "type": "array",
+  "minItems": 1,
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "stream",
+      "geography",
+      "source",
+      "date",
+      "signal",
+      "ai_specific",
+      "tier",
+      "headline",
+      "metric",
+      "detail",
+      "comparator",
+      "caveat",
+      "why",
+      "url"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "stream": {
+        "type": "string",
+        "minLength": 1
+      },
+      "geography": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "date": {
+        "type": "string",
+        "minLength": 1
+      },
+      "signal": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "ai-signal",
+          "strain",
+          "mixed",
+          "context",
+          "recovery",
+          "mechanism"
+        ]
+      },
+      "ai_specific": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "Yes",
+          "No",
+          "Mixed"
+        ]
+      },
+      "tier": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "Tier 1",
+          "Tier 2",
+          "Tier 3"
+        ]
+      },
+      "headline": {
+        "type": "string",
+        "minLength": 1
+      },
+      "metric": {
+        "type": "string",
+        "minLength": 1
+      },
+      "detail": {
+        "type": "string",
+        "minLength": 1
+      },
+      "comparator": {
+        "type": "string",
+        "minLength": 1
+      },
+      "caveat": {
+        "type": "string",
+        "minLength": 1
+      },
+      "why": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

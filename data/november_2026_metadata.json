@@ -1,0 +1,365 @@
+[
+  {
+    "id": "bgi-fewer-rungs-shortfall-2026",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Counterfactual trend estimate",
+    "study_family": "bgi-fewer-rungs-2026",
+    "publication_date": "2026-11",
+    "observation_period": "CES through August 2026; baseline 2005–2019",
+    "source_urls": [
+      "https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf",
+      "https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges"
+    ],
+    "source_locator": "Printed pp. 11–12, Figure 4; p. 28 methods",
+    "verification_level": "Full primary PDF checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [
+      "burning-glass-beyond-binary-2026"
+    ],
+    "accession_class": "November publication",
+    "independent_replication": false
+  },
+  {
+    "id": "bgi-fewer-rungs-career-bridges-2026",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Observed transitions with modeled classification",
+    "study_family": "bgi-fewer-rungs-2026",
+    "publication_date": "2026-11",
+    "observation_period": "Career histories 2017–2019 versus 2023–2025",
+    "source_urls": [
+      "https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf",
+      "https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges"
+    ],
+    "source_locator": "Printed pp. 20–24 and 29–30; publisher webpage",
+    "verification_level": "Full primary PDF and publisher page checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [
+      "burning-glass-beyond-binary-2026"
+    ],
+    "accession_class": "November publication",
+    "independent_replication": false
+  },
+  {
+    "id": "indeed-glassdoor-seniority-postings-2026-11",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Observed job advertisements",
+    "study_family": "indeed-glassdoor-2027",
+    "publication_date": "2026-11-18",
+    "observation_period": "January 2025–September 2026",
+    "source_urls": [
+      "https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/",
+      "https://hiringlab.indeed.com/2026/11/18/indeed-glassdoors-2027-u-s-hiring-and-worklife-trends-report-consolidated-methodology/"
+    ],
+    "source_locator": "Chapter 5, Fewer openings; consolidated methods, Job postings by seniority",
+    "verification_level": "Primary chapter and methods checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [
+      "indeed-us-2026",
+      "indeed-us-pay-ai-seniority-2026"
+    ],
+    "accession_class": "November publication",
+    "independent_replication": false
+  },
+  {
+    "id": "indeed-graduate-underemployment-2026-11",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Observed platform career histories",
+    "study_family": "indeed-glassdoor-2027",
+    "publication_date": "2026-11-18",
+    "observation_period": "2025 cohort status June 30, 2026; 2017–2019 comparator",
+    "source_urls": [
+      "https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/",
+      "https://hiringlab.indeed.com/2026/11/18/indeed-glassdoors-2027-u-s-hiring-and-worklife-trends-report-consolidated-methodology/"
+    ],
+    "source_locator": "Chapter 5, Landing a job; consolidated methods, Underemployment",
+    "verification_level": "Primary chapter and methods checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [
+      "fed-grads-2026"
+    ],
+    "accession_class": "November publication",
+    "independent_replication": false
+  },
+  {
+    "id": "glassdoor-entry-development-reviews-2026-11",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Observed self-selected reviews",
+    "study_family": "indeed-glassdoor-2027",
+    "publication_date": "2026-11-18",
+    "observation_period": "2019–September 12, 2026 ratings",
+    "source_urls": [
+      "https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/",
+      "https://hiringlab.indeed.com/2026/11/18/indeed-glassdoors-2027-u-s-hiring-and-worklife-trends-report-consolidated-methodology/"
+    ],
+    "source_locator": "Chapter 5, Does the career ladder end; methods, Career opportunities ratings",
+    "verification_level": "Primary chapter and methods checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "November publication",
+    "independent_replication": false
+  },
+  {
+    "id": "milburn-final-settlement-2026-11",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Policy recommendations",
+    "study_family": "milburn-review",
+    "publication_date": "2026-11-17",
+    "observation_period": "Final report November 17, 2026; accessed current page November 30",
+    "source_urls": [
+      "https://www.gov.uk/government/publications/from-a-welfare-state-to-a-working-state-a-new-settlement-for-the-next-generation"
+    ],
+    "source_locator": "Executive summary; chapters 3 and 7; publication update history",
+    "verification_level": "Primary report HTML and publication history checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [
+      "milburn-young-people-work-2026"
+    ],
+    "accession_class": "November publication",
+    "independent_replication": null
+  },
+  {
+    "id": "dwp-jobs-guarantee-expansion-2026-11",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Policy announcement",
+    "study_family": "dwp-jobs-guarantee",
+    "publication_date": "2026-11-14",
+    "observation_period": "Announcement November 14; updated November 16, 2026",
+    "source_urls": [
+      "https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live"
+    ],
+    "source_locator": "Opening announcement and eligibility paragraphs",
+    "verification_level": "Primary government announcement checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "November publication",
+    "independent_replication": null
+  },
+  {
+    "id": "ilo-worldbank-youth-almp-review-2026",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Systematic review of impact evaluations",
+    "study_family": "ilo-wb-almp-1990-2022",
+    "publication_date": "2026-04-29",
+    "observation_period": "Evaluations 1990–2022",
+    "source_urls": [
+      "https://www.ilo.org/publications/impact-active-labour-market-programmes-youth",
+      "https://www.ilo.org/sites/default/files/2026-04/SR%20report_2026.pdf"
+    ],
+    "source_locator": "Report executive summary and methods; DOI 10.54394/00034312",
+    "verification_level": "Primary report and publisher page checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "year-up-longterm-2022",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Randomized programme evaluation",
+    "study_family": "year-up-pace",
+    "publication_date": "2022-04",
+    "observation_period": "Seven-year follow-up; confirmatory quarters 23–24",
+    "source_urls": [
+      "https://acf.gov/sites/default/files/documents/opre/year%20up%20long-term%20impact%20report_apr2022.pdf"
+    ],
+    "source_locator": "Executive summary; Exhibit 2-1",
+    "verification_level": "Primary report indexed full text and outcome table checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "attanasio-colombia-training-longterm-2017",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Randomized programme evaluation",
+    "study_family": "colombia-jovenes-accion",
+    "publication_date": "2017-04",
+    "observation_period": "Long-term follow-up; published April 2017",
+    "source_urls": [
+      "https://doi.org/10.1257/app.20150554"
+    ],
+    "source_locator": "Publisher abstract and bibliographic record",
+    "verification_level": "Primary publisher abstract checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "crepon-dual-apprenticeships-2026",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Randomized programme evaluation",
+    "study_family": "civ-dual-apprenticeships",
+    "publication_date": "2026-02-11",
+    "observation_period": "Seven-year follow-up; two to five years after completion",
+    "source_urls": [
+      "https://documents.worldbank.org/curated/en/099148202112615306/pdf/IDU-58648a49-2ff9-4e49-8ce8-49171bb998b3.pdf",
+      "https://reproducibility.worldbank.org/catalog/433"
+    ],
+    "source_locator": "Abstract; World Bank reproducibility record 433",
+    "verification_level": "Primary paper and World Bank reproducibility record checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "bertrand-civ-workfare-2026",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Randomized programme evaluation",
+    "study_family": "civ-public-works",
+    "publication_date": "2026-10",
+    "observation_period": "During and after seven-month programme",
+    "source_urls": [
+      "https://doi.org/10.1257/app.20240586"
+    ],
+    "source_locator": "Publisher abstract; AEJ Applied 18(4), 112–153",
+    "verification_level": "Primary publisher abstract checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "crepon-france-displacement-2013",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Randomized evaluation with spillovers",
+    "study_family": "france-job-placement",
+    "publication_date": "2013-05",
+    "observation_period": "Experiment 2007–2010; article 2013",
+    "source_urls": [
+      "https://doi.org/10.1093/qje/qjt001",
+      "https://www.nber.org/papers/w18597",
+      "https://www.povertyactionlab.org/media/file-research-paper/do-labor-market-policies-have-displacement-effects-evidence-clustered",
+      "https://www.povertyactionlab.org/sites/default/files/research-paper/95_285%20displacement%20effects%20QJE%202013.pdf"
+    ],
+    "source_locator": "Published paper; authors’ NBER abstract and J-PAL study record",
+    "verification_level": "Published primary paper abstract and design checked in J-PAL-hosted journal PDF",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "brynjolfsson-generative-ai-at-work-2025",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Quasi-experimental workplace study",
+    "study_family": "generative-ai-at-work",
+    "publication_date": "2025-02-04",
+    "observation_period": "Medium-run staggered rollout; publication 2025",
+    "source_urls": [
+      "https://doi.org/10.1093/qje/qjae044"
+    ],
+    "source_locator": "Abstract; introduction; QJE 140(2), 889–942",
+    "verification_level": "Primary article full text checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "oecd-career-readiness-2021",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Longitudinal observational study",
+    "study_family": "oecd-career-readiness",
+    "publication_date": "2021-10-27",
+    "observation_period": "Historical national longitudinal cohorts; report 2021",
+    "source_urls": [
+      "https://doi.org/10.1787/cec854f8-en"
+    ],
+    "source_locator": "OECD Education Working Papers 258, abstract",
+    "verification_level": "Primary publisher abstract and bibliographic record checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "eu-reinforced-youth-guarantee-2020",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Policy standard",
+    "study_family": "eu-youth-guarantee",
+    "publication_date": "2020-10-30",
+    "observation_period": "Adopted October 30, 2020",
+    "source_urls": [
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020H1104(01)",
+      "https://www.consilium.europa.eu/en/press/press-releases/2020/10/30/reinforcing-the-youth-guarantee-the-council-adopts-a-recommendation-for-more-inclusive-measures-to-boost-youth-employment/"
+    ],
+    "source_locator": "Council recommendation 2020/C 372/01; Council adoption notice",
+    "verification_level": "Official adoption notice and linked Council text checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "eca-youth-guarantee-audit-2017",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Implementation audit",
+    "study_family": "eu-youth-guarantee-audit",
+    "publication_date": "2017-04-04",
+    "observation_period": "Earlier guarantee; audit published 2017",
+    "source_urls": [
+      "https://www.eca.europa.eu/en/publications?did=41096",
+      "https://www.eca.europa.eu/Lists/ECADocuments/INSR17_5/INSR_YOUTH_GUARANTEE_EN.pdf"
+    ],
+    "source_locator": "Special Report 5/2017; official press summary April 4",
+    "verification_level": "Official auditor summary checked; landing page available",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "singapore-ite-work-study-diploma",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Programme design",
+    "study_family": "singapore-ite-wsd",
+    "publication_date": "n.d. / updated 2026-08-27",
+    "observation_period": "Current official description accessed November 30, 2026",
+    "source_urls": [
+      "https://www.ite.edu.sg/employers/upgrade-your-workforce/work-study-diploma/"
+    ],
+    "source_locator": "Who can participate; programme overview",
+    "verification_level": "Primary provider page checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "queensland-group-training-organisations",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Programme design",
+    "study_family": "queensland-gto",
+    "publication_date": "n.d.",
+    "observation_period": "Current official description accessed November 30, 2026",
+    "source_urls": [
+      "https://www.business.qld.gov.au/running-business/employing/hiring-recruitment/apprentices-trainees/about/partners/group-training-organisations"
+    ],
+    "source_locator": "Host employer and GTO responsibilities",
+    "verification_level": "Primary government guidance checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  },
+  {
+    "id": "ilo-quality-apprenticeships-r208-2023",
+    "added_on": "2026-11-30",
+    "evidence_kind": "Policy standard",
+    "study_family": "ilo-r208",
+    "publication_date": "2023-06-16",
+    "observation_period": "Adopted June 16, 2023",
+    "source_urls": [
+      "https://www.ilo.org/media/253136/download"
+    ],
+    "source_locator": "Paragraphs 1, 10, 16–18",
+    "verification_level": "Primary adopted instrument checked",
+    "verified_on": "2026-11-30",
+    "related_existing_ids": [],
+    "accession_class": "Earlier evidence newly registered",
+    "independent_replication": null
+  }
+]

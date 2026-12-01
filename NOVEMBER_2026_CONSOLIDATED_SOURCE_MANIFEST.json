@@ -1,0 +1,344 @@
+{
+  "prepared_on": "2026-11-30",
+  "baseline_commit": "f6296a49f932931aa49dc2b3e0a8326f59fd58a6",
+  "baseline_commit_date": "2026-11-10T12:11:45Z",
+  "compact": {
+    "name": "First_Rung_Compact.docx",
+    "version": "2",
+    "modified_at": "2026-11-25T13:19:21.124268Z",
+    "scope": "All 24 reference entries screened; no post-Compact research added as a separate source family."
+  },
+  "screening": {
+    "compact_reference_entries": 24,
+    "new_source_families": 17,
+    "new_observations": 20,
+    "existing_families_not_duplicated": 4,
+    "editorial_references_not_evidence": 3
+  },
+  "scope_limit": "New entries checked against accessible primary reports, publisher abstracts, official pages and methods. No independent replication and no fresh audit of all 76 inherited entries.",
+  "sources": [
+    {
+      "study_family": "bgi-fewer-rungs-2026",
+      "observation_ids": [
+        "bgi-fewer-rungs-shortfall-2026",
+        "bgi-fewer-rungs-career-bridges-2026"
+      ],
+      "source_urls": [
+        "https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf",
+        "https://www.burningglassinstitute.org/research/fewer-rungs-new-bridges"
+      ],
+      "verification": [
+        "Full primary PDF checked",
+        "Full primary PDF and publisher page checked"
+      ],
+      "locators": [
+        "Printed pp. 11–12, Figure 4; p. 28 methods",
+        "Printed pp. 20–24 and 29–30; publisher webpage"
+      ],
+      "publication_date": "2026-11",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "indeed-glassdoor-2027",
+      "observation_ids": [
+        "indeed-glassdoor-seniority-postings-2026-11",
+        "indeed-graduate-underemployment-2026-11",
+        "glassdoor-entry-development-reviews-2026-11"
+      ],
+      "source_urls": [
+        "https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/",
+        "https://hiringlab.indeed.com/2026/11/18/indeed-glassdoors-2027-u-s-hiring-and-worklife-trends-report-consolidated-methodology/"
+      ],
+      "verification": [
+        "Primary chapter and methods checked"
+      ],
+      "locators": [
+        "Chapter 5, Fewer openings; consolidated methods, Job postings by seniority",
+        "Chapter 5, Landing a job; consolidated methods, Underemployment",
+        "Chapter 5, Does the career ladder end; methods, Career opportunities ratings"
+      ],
+      "publication_date": "2026-11-18",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "milburn-review",
+      "observation_ids": [
+        "milburn-final-settlement-2026-11"
+      ],
+      "source_urls": [
+        "https://www.gov.uk/government/publications/from-a-welfare-state-to-a-working-state-a-new-settlement-for-the-next-generation"
+      ],
+      "verification": [
+        "Primary report HTML and publication history checked"
+      ],
+      "locators": [
+        "Executive summary; chapters 3 and 7; publication update history"
+      ],
+      "publication_date": "2026-11-17",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "dwp-jobs-guarantee",
+      "observation_ids": [
+        "dwp-jobs-guarantee-expansion-2026-11"
+      ],
+      "source_urls": [
+        "https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live"
+      ],
+      "verification": [
+        "Primary government announcement checked"
+      ],
+      "locators": [
+        "Opening announcement and eligibility paragraphs"
+      ],
+      "publication_date": "2026-11-14",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "ilo-wb-almp-1990-2022",
+      "observation_ids": [
+        "ilo-worldbank-youth-almp-review-2026"
+      ],
+      "source_urls": [
+        "https://www.ilo.org/publications/impact-active-labour-market-programmes-youth",
+        "https://www.ilo.org/sites/default/files/2026-04/SR%20report_2026.pdf"
+      ],
+      "verification": [
+        "Primary report and publisher page checked"
+      ],
+      "locators": [
+        "Report executive summary and methods; DOI 10.54394/00034312"
+      ],
+      "publication_date": "2026-04-29",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "year-up-pace",
+      "observation_ids": [
+        "year-up-longterm-2022"
+      ],
+      "source_urls": [
+        "https://acf.gov/sites/default/files/documents/opre/year%20up%20long-term%20impact%20report_apr2022.pdf"
+      ],
+      "verification": [
+        "Primary report indexed full text and outcome table checked"
+      ],
+      "locators": [
+        "Executive summary; Exhibit 2-1"
+      ],
+      "publication_date": "2022-04",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "colombia-jovenes-accion",
+      "observation_ids": [
+        "attanasio-colombia-training-longterm-2017"
+      ],
+      "source_urls": [
+        "https://doi.org/10.1257/app.20150554"
+      ],
+      "verification": [
+        "Primary publisher abstract checked"
+      ],
+      "locators": [
+        "Publisher abstract and bibliographic record"
+      ],
+      "publication_date": "2017-04",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "civ-dual-apprenticeships",
+      "observation_ids": [
+        "crepon-dual-apprenticeships-2026"
+      ],
+      "source_urls": [
+        "https://documents.worldbank.org/curated/en/099148202112615306/pdf/IDU-58648a49-2ff9-4e49-8ce8-49171bb998b3.pdf",
+        "https://reproducibility.worldbank.org/catalog/433"
+      ],
+      "verification": [
+        "Primary paper and World Bank reproducibility record checked"
+      ],
+      "locators": [
+        "Abstract; World Bank reproducibility record 433"
+      ],
+      "publication_date": "2026-02-11",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "civ-public-works",
+      "observation_ids": [
+        "bertrand-civ-workfare-2026"
+      ],
+      "source_urls": [
+        "https://doi.org/10.1257/app.20240586"
+      ],
+      "verification": [
+        "Primary publisher abstract checked"
+      ],
+      "locators": [
+        "Publisher abstract; AEJ Applied 18(4), 112–153"
+      ],
+      "publication_date": "2026-10",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "france-job-placement",
+      "observation_ids": [
+        "crepon-france-displacement-2013"
+      ],
+      "source_urls": [
+        "https://doi.org/10.1093/qje/qjt001",
+        "https://www.nber.org/papers/w18597",
+        "https://www.povertyactionlab.org/media/file-research-paper/do-labor-market-policies-have-displacement-effects-evidence-clustered",
+        "https://www.povertyactionlab.org/sites/default/files/research-paper/95_285%20displacement%20effects%20QJE%202013.pdf"
+      ],
+      "verification": [
+        "Published primary paper abstract and design checked in J-PAL-hosted journal PDF"
+      ],
+      "locators": [
+        "Published paper; authors’ NBER abstract and J-PAL study record"
+      ],
+      "publication_date": "2013-05",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "generative-ai-at-work",
+      "observation_ids": [
+        "brynjolfsson-generative-ai-at-work-2025"
+      ],
+      "source_urls": [
+        "https://doi.org/10.1093/qje/qjae044"
+      ],
+      "verification": [
+        "Primary article full text checked"
+      ],
+      "locators": [
+        "Abstract; introduction; QJE 140(2), 889–942"
+      ],
+      "publication_date": "2025-02-04",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "oecd-career-readiness",
+      "observation_ids": [
+        "oecd-career-readiness-2021"
+      ],
+      "source_urls": [
+        "https://doi.org/10.1787/cec854f8-en"
+      ],
+      "verification": [
+        "Primary publisher abstract and bibliographic record checked"
+      ],
+      "locators": [
+        "OECD Education Working Papers 258, abstract"
+      ],
+      "publication_date": "2021-10-27",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "eu-youth-guarantee",
+      "observation_ids": [
+        "eu-reinforced-youth-guarantee-2020"
+      ],
+      "source_urls": [
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020H1104(01)",
+        "https://www.consilium.europa.eu/en/press/press-releases/2020/10/30/reinforcing-the-youth-guarantee-the-council-adopts-a-recommendation-for-more-inclusive-measures-to-boost-youth-employment/"
+      ],
+      "verification": [
+        "Official adoption notice and linked Council text checked"
+      ],
+      "locators": [
+        "Council recommendation 2020/C 372/01; Council adoption notice"
+      ],
+      "publication_date": "2020-10-30",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "eu-youth-guarantee-audit",
+      "observation_ids": [
+        "eca-youth-guarantee-audit-2017"
+      ],
+      "source_urls": [
+        "https://www.eca.europa.eu/en/publications?did=41096",
+        "https://www.eca.europa.eu/Lists/ECADocuments/INSR17_5/INSR_YOUTH_GUARANTEE_EN.pdf"
+      ],
+      "verification": [
+        "Official auditor summary checked; landing page available"
+      ],
+      "locators": [
+        "Special Report 5/2017; official press summary April 4"
+      ],
+      "publication_date": "2017-04-04",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "singapore-ite-wsd",
+      "observation_ids": [
+        "singapore-ite-work-study-diploma"
+      ],
+      "source_urls": [
+        "https://www.ite.edu.sg/employers/upgrade-your-workforce/work-study-diploma/"
+      ],
+      "verification": [
+        "Primary provider page checked"
+      ],
+      "locators": [
+        "Who can participate; programme overview"
+      ],
+      "publication_date": "n.d. / updated 2026-08-27",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "queensland-gto",
+      "observation_ids": [
+        "queensland-group-training-organisations"
+      ],
+      "source_urls": [
+        "https://www.business.qld.gov.au/running-business/employing/hiring-recruitment/apprentices-trainees/about/partners/group-training-organisations"
+      ],
+      "verification": [
+        "Primary government guidance checked"
+      ],
+      "locators": [
+        "Host employer and GTO responsibilities"
+      ],
+      "publication_date": "n.d.",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "study_family": "ilo-r208",
+      "observation_ids": [
+        "ilo-quality-apprenticeships-r208-2023"
+      ],
+      "source_urls": [
+        "https://www.ilo.org/media/253136/download"
+      ],
+      "verification": [
+        "Primary adopted instrument checked"
+      ],
+      "locators": [
+        "Paragraphs 1, 10, 16–18"
+      ],
+      "publication_date": "2023-06-16",
+      "verified_on": "2026-11-30"
+    }
+  ],
+  "version_issues": [
+    {
+      "source": "Burning Glass / RAISE US",
+      "status": "Unresolved relationship between inventories; neither silently substituted",
+      "publisher_page_inventory": 98,
+      "linked_pdf_total_step_ups": 2741,
+      "linked_pdf_rising_routes": 232,
+      "linked_pdf_filename": "6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf",
+      "linked_pdf_sha256": "47f75d08e2308edaf6b3fb4a52c34be43e505bbc23634df3f345dd228a921436",
+      "locators": "Publisher page; PDF printed pp. 20–22 and 30",
+      "treatment": "Webpage-specific 98 claim retained with caveat. PDF methods reported separately. No claim that 232 replaces 98, or that a documented version history was found."
+    },
+    {
+      "source": "Milburn",
+      "status": "Publication November 17; current page updated November 26",
+      "treatment": "Record initial publication and current access separately; update history says annex links were added. Newly linked November 26 survey is outside Compact scope and not separately added."
+    }
+  ]
+}

@@ -1,12 +1,14 @@
 {
   "project": "First Rung Observatory",
-  "release": "2026-11-10-closing-audit",
-  "expected_source_count": 76,
-  "previous_source_count": 59,
+  "release": "2026-11-30-consolidated",
+  "expected_source_count": 96,
+  "previous_source_count": 76,
   "files_at_repository_root": true,
   "netlify_publish_directory": ".",
   "canonical_site": "https://firstrung.ewansimpson.org/",
-  "source_documentation": "NOVEMBER_2026_CLOSING_AUDIT_NOTES.md",
+  "source_documentation": "NOVEMBER_2026_CONSOLIDATED_NOTES.md",
   "preserved_vintage": "August 2026 trend/recovery data",
-  "note": "18 sources screened: 17 distinct records added, one synthesis not separately registered; earlier releases and August 2026 trend series preserved; no claim of live deployment."
+  "note": "76 original observations preserved; 20 added from 17 families in the November 25 Compact. Seven November-publication records and thirteen earlier-evidence accessions. Prepared package only; live repository unchanged.",
+  "expected_observation_count": 96,
+  "baseline_commit": "f6296a49f932931aa49dc2b3e0a8326f59fd58a6"
 }

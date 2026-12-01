@@ -1,3 +1,7 @@
+## Prepared November 30, 2026 update
+
+96 observations; 76 preserved and 20 additions. See [consolidated notes](NOVEMBER_2026_CONSOLIDATED_NOTES.md), [editorial synthesis](november-2026-synthesis.html) and [validation](NOVEMBER_2026_CONSOLIDATED_VALIDATION.json). This package has not been deployed.
+
 > **Current release:** 10 November 2026 closing audit, 76 source observations. The 34-record October baseline, 59-record November supplement, and August trend data are retained. See `NOVEMBER_2026_CLOSING_AUDIT_NOTES.md` for source screening and limitations.
 
 # First Rung Observatory
