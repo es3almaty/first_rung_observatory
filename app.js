@@ -1,8 +1,6 @@
 let evidence=[];
 let trends={};
 let recovery={};
-let chartMode='level';
-let chartRange='all';
 const $=s=>document.querySelector(s);
 const uniq=a=>[...new Set(a)].sort((x,y)=>x.localeCompare(y));
 const titleSignal=s=>({"ai-signal":"AI signal",strain:"Strain",mixed:"Mixed",context:"Context",recovery:"Recovery",mechanism:"Mechanism"}[s]||s);
@@ -74,79 +72,111 @@ function renderAttribution(){
   });
 }
 
+const escapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const percent=v=>`${v<0?'−':v>0?'+':''}${Math.abs(v).toFixed(1)}%`;
+function table(series,unit){
+  return `<div class="table-scroll"><table class="stat-table"><thead><tr><th scope="col">Measure</th><th scope="col">Period</th><th scope="col">Value</th><th scope="col">Release / vintage</th></tr></thead><tbody>${series.flatMap(s=>s.points.map(p=>`<tr><th scope="row">${escapeHtml(s.name)}</th><td>${escapeHtml(p.label)}</td><td>${escapeHtml(Number(p.value).toFixed(unit==='000s'?0:1))}${unit==='000s'?'k':'%'}</td><td>${p.url?`<a href="${escapeHtml(p.url)}" target="_blank" rel="noopener">${escapeHtml(p.source_date||'Original chart')}</a>`:escapeHtml(p.source_date||'Original chart')}</td></tr>`)).join('')}</tbody></table></div>`;
+}
 function renderTrends(){
   const fed=trends.fedGraduates;
-  const unSeries=fed.series.find(s=>s.name==='Unemployment').points;
-  const underSeries=fed.series.find(s=>s.name==='Underemployment').points;
-  const unPrev=unSeries.at(-2), unLast=unSeries.at(-1);
-  const underPrev=underSeries.at(-2), underLast=underSeries.at(-1);
-  $('#fedUnemp').textContent=`${unLast.value.toFixed(1)}%`;
-  $('#fedUnder').textContent=`${underLast.value.toFixed(1)}%`;
-  $('#fedUnempMove').textContent=`${unPrev.value.toFixed(1)}% → ${unLast.value.toFixed(1)}% · ${unPrev.label} to ${unLast.label}`;
-  $('#fedUnderMove').textContent=`${underPrev.value.toFixed(1)}% → ${underLast.value.toFixed(1)}% · ${underPrev.label} to ${underLast.label}`;
-  $('#fedNote').textContent=`${unLast.label}: ${unLast.value.toFixed(1)}% unemployment and ${underLast.value.toFixed(1)}% underemployment among recent college graduates.`;
+  const un=fed.series.find(s=>s.name==='Unemployment').points;
+  const under=fed.series.find(s=>s.name==='Underemployment').points;
+  $('#fedUnemp').textContent=`${un.at(-1).value.toFixed(1)}%`;
+  $('#fedUnder').textContent=`${under.at(-1).value.toFixed(1)}%`;
+  $('#fedUnempMove').textContent=`${un.at(-2).value.toFixed(1)}% → ${un.at(-1).value.toFixed(1)}% · Q2 to Q3`;
+  $('#fedUnderMove').textContent=`${under.at(-2).value.toFixed(1)}% → ${under.at(-1).value.toFixed(1)}% · Q2 to Q3`;
+  $('#fedNote').textContent=fed.note;
+  $('#fedRevision').textContent=fed.revision_note;
   $('#fedSource').href=fed.url;
-
+  $('#fedTable').innerHTML=table(fed.series,'%');
+  $('#fedArchiveTable').innerHTML=table(fed.vintages[0].series,'%');
+  const adp=trends.adpYoungEmployment;
+  $('#adpHigh').textContent=percent(adp.series[0].points.at(-1).value);
+  $('#adpLow').textContent=percent(adp.series[1].points.at(-1).value);
+  $('#adpNote').textContent=adp.note;
+  $('#adpVintage').textContent=adp.vintage_policy;
+  $('#adpSource').href=adp.url;
+  $('#adpTable').innerHTML=table(adp.series,'%');
   const sg=trends.stanfordGap;
-  const first=sg.points[0], last=sg.points.at(-1);
-  $('#stanfordStart').textContent=`${first.value}%`;
-  $('#stanfordEnd').textContent=`${last.value}%`;
-  $('#stanfordNote').textContent=`Comparable kept-pace shortfall for ages 22–25 in highly AI-exposed occupations widened from ${first.value}% to ${last.value}% across the two research vintages.`;
+  $('#stanfordStart').textContent=`${sg.points[0].value}%`;
+  $('#stanfordEnd').textContent=`${sg.points.at(-1).value}%`;
+  $('#stanfordNote').textContent=sg.note;
   $('#stanfordSource').href=sg.url;
-
+  $('#stanfordTable').innerHTML=table([{name:'Kept-pace shortfall',points:sg.points}],'%');
   const uk=trends.ukVacancies;
   $('#ukVacTitle').textContent=uk.title;
   $('#ukVacLatest').textContent=`${uk.latest}k`;
-  $('#ukVacDelta').textContent=`${uk.yoy>0?'+':''}${uk.yoy}% YoY`;
+  $('#ukVacPeriod').textContent=uk.latest_label;
+  $('#ukVacDelta').textContent=`${percent(uk.yoy)} YoY (bulletin)`;
   $('#ukVacSource').href=uk.url;
-  drawUkVacContext();
-}
-
-function drawUkVacContext(){
-  const svg=$('#ukVacChart');
-  if(!svg || !trends.ukVacancies)return;
-  const points=trends.ukVacancies.points.slice();
-  const vals=points.map(p=>p.value);
-  const W=520,H=150,ml=14,mr=14,mt=16,mb=28;
-  let min=Math.min(...vals),max=Math.max(...vals);
-  const pad=(max-min||10)*.18; min-=pad; max+=pad;
-  const x=i=>ml+(i/(vals.length-1||1))*(W-ml-mr);
-  const y=v=>mt+(max-v)/(max-min)*(H-mt-mb);
-  const coords=vals.map((v,i)=>[x(i),y(v)]);
-  const path=coords.map((c,i)=>`${i?'L':'M'} ${c[0].toFixed(2)} ${c[1].toFixed(2)}`).join(' ');
-  const area=`M ${coords[0][0]} ${H-mb} `+coords.map(c=>`L ${c[0]} ${c[1]}`).join(' ')+` L ${coords.at(-1)[0]} ${H-mb} Z`;
-  const labels=`<text class="context-axis-label" x="${x(0)}" y="${H-7}" text-anchor="start">${shortLabel(points[0].label)}</text><text class="context-axis-label" x="${x(points.length-1)}" y="${H-7}" text-anchor="end">${shortLabel(points.at(-1).label)}</text>`;
-  const circles=coords.map((c,i)=>`<circle class="context-point ${i===coords.length-1?'latest':''}" cx="${c[0]}" cy="${c[1]}" r="${i===coords.length-1?5:3}" tabindex="0" data-index="${i}"></circle>`).join('');
-  svg.innerHTML=`<defs><linearGradient id="contextFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6aa9db" stop-opacity=".25"/><stop offset="100%" stop-color="#6aa9db" stop-opacity=".01"/></linearGradient></defs><line class="context-baseline" x1="${ml}" x2="${W-mr}" y1="${H-mb}" y2="${H-mb}"></line><path class="context-area" d="${area}"></path><path class="context-line" d="${path}"></path>${circles}${labels}`;
-  const tooltip=$('#chartTooltip');
-  svg.querySelectorAll('.context-point').forEach(el=>{
-    const show=()=>{
-      const i=+el.dataset.index,p=points[i];
-      const vb=svg.getBoundingClientRect();
-      tooltip.innerHTML=`<b>${p.label}</b><br>${p.value}k vacancies`;
-      tooltip.hidden=false;
-      tooltip.style.left=`${el.cx.baseVal.value/W*vb.width}px`;
-      tooltip.style.top=`${el.cy.baseVal.value/H*vb.height}px`;
-    };
-    el.addEventListener('mouseenter',show); el.addEventListener('focus',show);
-    el.addEventListener('mouseleave',()=>tooltip.hidden=true); el.addEventListener('blur',()=>tooltip.hidden=true);
+  $('#ukVacNote').textContent=uk.note;
+  $('#ukRevision').textContent=uk.revision_note;
+  drawFed();drawUkVacContext();
+  drawLines('#adpChart',adp.series,{min:-5,max:1,ticks:[-5,-3,-1,0,1],unit:'%',detail:'#adpChartDetail',title:'Annual employment change, ages 22–25; as-released values',colors:['#a84b25','#1769aa']});
+  const sources=new Map();
+  [fed,adp,sg,uk].forEach(d=>{
+    sources.set(d.url,`${d.source} · ${d.source_date}`);
+    (d.series||[]).forEach(s=>s.points.forEach(p=>sources.set(p.url,`${d.source} · ${p.source_date}`)));
+    (d.release_observations||[]).forEach(p=>sources.set(p.url,`${d.source} · ${p.source_date}`));
   });
+  [...recovery.broad_market,...recovery.first_rung].forEach(d=>sources.set(d.url,`${d.label} · ${d.source_date}`));
+  $('#statSources').innerHTML=`<ul>${[...sources].map(([url,label])=>`<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(label)}</a></li>`).join('')}</ul>`;
 }
-function shortLabel(s){
-  return s.replace(' 2025',' ’25').replace(' 2026',' ’26');
+function drawFed(){
+  const name=$('#fedMeasure').value;
+  const series=trends.fedGraduates.series.filter(s=>s.name===name);
+  drawLines('#fedChart',series,{min:name==='Unemployment'?0:35,max:name==='Unemployment'?8:45,ticks:name==='Unemployment'?[0,2,4,6,8]:[35,37.5,40,42.5,45],unit:'%',detail:'#fedChartDetail',title:`${name}: quarter-end observations; November 2026 vintage`,colors:['#1769aa']});
 }
-
+function drawUkVacContext(){
+  const uk=trends.ukVacancies;const archived=$('#ukVintage').value==='archive';
+  const points=archived?uk.vintages[0].points:uk.points;
+  const caption=archived?'Original August chart · ends May–Jul 2026 · historical values only':'17 Nov 2026 AP2Y table · ends Aug–Oct 2026 · latest value provisional';
+  $('#ukVintageCaption').textContent=caption;
+  $('#ukTable').innerHTML=table([{name:'UK vacancies',points}],'000s');
+  drawLines('#ukVacChart',[{name:'UK vacancies',points}],{min:650,max:760,ticks:[650,675,700,725,750],unit:'000s',detail:'#ukChartDetail',title:caption,colors:['#1769aa']});
+}
+function drawLines(selector,series,config){
+  const svg=$(selector),W=560,H=240,ml=55,mr=20,mt=24,mb=43;
+  const labels=series[0].points.map(p=>p.label),n=labels.length;
+  const x=i=>ml+i/(n-1||1)*(W-ml-mr),y=v=>mt+(config.max-v)/(config.max-config.min)*(H-mt-mb);
+  const suffix=config.unit==='000s'?'k':'%';
+  const grid=config.ticks.map(v=>`<line x1="${ml}" x2="${W-mr}" y1="${y(v)}" y2="${y(v)}" class="chart-grid ${v===0?'zero':''}"/><text x="${ml-9}" y="${y(v)+5}" text-anchor="end">${v}${suffix}</text>`).join('');
+  const selected=n<=5?labels.map((_,i)=>i):[0,Math.floor((n-1)/2),n-1];
+  const axis=selected.map(i=>`<text x="${x(i)}" y="${H-13}" text-anchor="${i===0?'start':i===n-1?'end':'middle'}">${escapeHtml(labels[i].replace(' data vintage',''))}</text>`).join('');
+  const paths=series.map((s,j)=>{
+    const color=config.colors[j],path=s.points.map((p,i)=>`${i?'L':'M'}${x(i)},${y(p.value)}`).join(' ');
+    return `<path d="${path}" fill="none" stroke="${color}" stroke-width="3" ${j?'stroke-dasharray="7 4"':''}/>`+s.points.map((p,i)=>{
+      const value=`${p.value}${suffix}`,desc=`${s.name}: ${p.label}, ${value}; ${p.source_date||'original August chart'}`;
+      return `<circle cx="${x(i)}" cy="${y(p.value)}" r="5" fill="${color}" stroke="white" stroke-width="1.5" tabindex="0" role="button" aria-label="${escapeHtml(desc)}" data-series="${j}" data-point="${i}"><title>${escapeHtml(desc)}</title></circle>`;
+    }).join('');
+  }).join('');
+  svg.setAttribute('aria-label',config.title);
+  svg.innerHTML=`<title>${escapeHtml(config.title)}</title>${grid}${axis}${paths}`;
+  const describe=(j,i)=>{const s=series[j],p=s.points[i];$(config.detail).textContent=`${s.name} · ${p.label}: ${p.value}${suffix} · release / vintage: ${p.source_date||'original August chart'}`;};
+  svg.querySelectorAll('circle').forEach(c=>{
+    const show=()=>describe(+c.dataset.series,+c.dataset.point);
+    c.addEventListener('mouseenter',show);c.addEventListener('focus',show);c.addEventListener('click',show);
+    c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});
+  });
+  describe(0,n-1);
+}
 function renderRecovery(){
   $('#recoveryReading').textContent=recovery.reading;
-  $('#recoveryUpdated').textContent=`Updated ${recovery.updated}`;
+  $('#recoveryUpdated').textContent=`Checked ${recovery.updated} · ${recovery.status}`;
   $('#broadMarketLane').innerHTML=recovery.broad_market.map(recoveryItem).join('');
   $('#firstRungLane').innerHTML=recovery.first_rung.map(recoveryItem).join('');
+  $('#recoveryLimit').textContent=recovery.comparison_limit;
+  $('#recoveryRequirement').textContent=recovery.test_requirement;
+  $('#recoveryHistoryReading').textContent=`Original ${recovery.historical_snapshot.updated} reading: ${recovery.historical_snapshot.reading}`;
+  $('#recoveryHistory').innerHTML=[...recovery.historical_snapshot.broad_market,...recovery.historical_snapshot.first_rung].map(recoveryItem).join('');
 }
 function recoveryItem(d){
-  return `<article class="lane-item ${d.status}"><div><h3>${d.label}</h3><p>${d.detail}</p><a href="${d.url}" target="_blank" rel="noopener">Source ↗</a></div><div class="lane-value"><b>${d.metric}</b><span>${d.change}</span></div></article>`;
+  return `<article class="lane-item ${escapeHtml(d.status)}"><div><h3>${escapeHtml(d.label)}</h3><p>${escapeHtml(d.detail)}</p>${d.observation_period?`<p class="lane-meta">Period: ${escapeHtml(d.observation_period)} · Published: ${escapeHtml(d.source_date)}</p>`:''}${d.caveat?`<p class="lane-caveat">${escapeHtml(d.caveat)}</p>`:''}<a href="${escapeHtml(d.url)}" target="_blank" rel="noopener">Primary source</a></div><div class="lane-value"><b>${escapeHtml(d.metric)}</b><span>${escapeHtml(d.change)}</span></div></article>`;
 }
 
 function bind(){
+  $('#fedMeasure').addEventListener('change',drawFed);
+  $('#ukVintage').addEventListener('change',drawUkVacContext);
   ['geoFilter','streamFilter','signalFilter','aiFilter'].forEach(id=>$(`#${id}`).addEventListener('change',renderLedger));
   $('#resetFilters').onclick=()=>{['geoFilter','streamFilter','signalFilter','aiFilter'].forEach(id=>$(`#${id}`).value='all');renderLedger()};
   $('.dialog-close').onclick=()=>$('#detailDialog').close();

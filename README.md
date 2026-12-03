@@ -1,3 +1,9 @@
+# Current replacement package · 2 December 2026
+
+Statistical trends and relative recovery refreshed from verified primary releases. The 96-observation ledger and restored quarterly PDF are unchanged. This package has not been deployed.
+
+Start with [update notes](STATISTICAL_UPDATE_NOTES.md), [source register](STATISTICAL_UPDATE_SOURCES.json), [validation](STATISTICAL_UPDATE_VALIDATION.json), and [revision register](data/trend_revisions.csv). Unzip and copy all contents to the existing repository root when ready to publish; retain the existing no-build Netlify configuration. Earlier notes below describe historical releases and their then-current vintages.
+
 ## Quarterly PDF restored · 1 December 2026
 
 The homepage now links to the original November 2026 quarterly briefing, **Signals Without Certainty** (Issue 01, 17 pages). The PDF is included at `downloads/first-rung-quarterly-november-2026.pdf`. The evidence ledger remains at 96 observations. This corrected package has not been deployed.
@@ -6,7 +12,7 @@ The homepage now links to the original November 2026 quarterly briefing, **Signa
 
 96 observations; 76 preserved and 20 additions. See [consolidated notes](NOVEMBER_2026_CONSOLIDATED_NOTES.md), [editorial synthesis](november-2026-synthesis.html) and [validation](NOVEMBER_2026_CONSOLIDATED_VALIDATION.json). This package has not been deployed.
 
-> **Current release:** 10 November 2026 closing audit, 76 source observations. The 34-record October baseline, 59-record November supplement, and August trend data are retained. See `NOVEMBER_2026_CLOSING_AUDIT_NOTES.md` for source screening and limitations.
+> **Historical release:** 10 November 2026 closing audit, 76 source observations. The 34-record October baseline, 59-record November supplement, and August trend data are retained. See `NOVEMBER_2026_CLOSING_AUDIT_NOTES.md` for source screening and limitations.
 
 # First Rung Observatory
 

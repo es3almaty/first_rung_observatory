@@ -1,0 +1,162 @@
+{
+  "status": "pass",
+  "checked_on": "2026-12-02",
+  "checks": {
+    "all_original_repository_files_present": true,
+    "all_other_original_files_byte_identical": true,
+    "ledger_json_byte_identical": true,
+    "ledger_csv_byte_identical": true,
+    "96_unique_observations": true,
+    "ledger_csv_matches_json": true,
+    "quarterly_pdf_byte_identical": true,
+    "original_trends.json_archived": true,
+    "original_trends.csv_archived": true,
+    "original_recovery.json_archived": true,
+    "original_uk_observations_retained": true,
+    "original_fed_observations_retained": true,
+    "original_recovery_preserved": true,
+    "stanford_not_spliced": true,
+    "measure_ids_distinct": true,
+    "ons_primary_table_matches": true,
+    "ons_latest_and_yoy": true,
+    "ons_same_vintage_line": true,
+    "ons_discrepancy_explicit": true,
+    "ons_initial_releases_preserved": true,
+    "fed_matches_downloaded_quarter_end_rows": true,
+    "fed_release_date_verified": true,
+    "adp_primary_release_values": true,
+    "adp_growth_gap_arithmetic": true,
+    "all_52_csv_rows_match_json_vintages": true,
+    "csv_urls_and_measure_ids_present": true,
+    "no_future_dates": true,
+    "recovery_current_cards_dated": true,
+    "recovery_keeps_counter_evidence": true,
+    "all_internal_html_links_resolve": true,
+    "javascript_syntax": true,
+    "inherited_ledger_contract": true
+  },
+  "check_count": 32,
+  "evidence_count": 96,
+  "trend_csv_rows": 52,
+  "issues": [],
+  "limits": [
+    "ONS table/bulletin comparator discrepancy is disclosed, not reconciled by assumption.",
+    "No independent replication of proprietary payroll, posting or survey microdata.",
+    "Historical ledger and quarterly PDF retained; neither re-audited nor rewritten."
+  ],
+  "http_checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "bytes": 55768,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "app.js",
+      "status": 200,
+      "content_type": "text/javascript",
+      "bytes": 14045,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "styles.css",
+      "status": 200,
+      "content_type": "text/css",
+      "bytes": 31828,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "data/trends.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 19288,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "data/trends.csv",
+      "status": 200,
+      "content_type": "text/csv",
+      "bytes": 14739,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "data/recovery.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 9061,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "data/trend_revisions.csv",
+      "status": 200,
+      "content_type": "text/csv",
+      "bytes": 1911,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "data/evidence.json",
+      "status": 200,
+      "content_type": "application/json",
+      "bytes": 110381,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "data/evidence.csv",
+      "status": 200,
+      "content_type": "text/csv",
+      "bytes": 85685,
+      "exact_bytes_match": true
+    },
+    {
+      "path": "downloads/first-rung-quarterly-november-2026.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1416026,
+      "exact_bytes_match": true
+    }
+  ],
+  "http_check_scope": "Isolated temporary Python static HTTP server: route, MIME and byte preservation checks; separately reviewed in managed browser preview.",
+  "browser_qa": {
+    "status": "pass",
+    "surface": "Managed local HTTP preview in Chrome; no deployment",
+    "desktop_width_css_px": 1348,
+    "checks": [
+      "Updated Fed, ADP and ONS charts render with axes, dates, values and source links.",
+      "Fed measure selector switches unemployment to underemployment; Q3 reads 42.5%.",
+      "UK vintage selector exposes the original August series ending at 707k.",
+      "Chart points expose their value and release vintage on pointer/keyboard interaction.",
+      "United Kingdom geography filter returns 25 observations; reset returns 96.",
+      "Evidence detail modal opens and closes using native browser input.",
+      "Current recovery assessment and historical assessment remain accessible.",
+      "390px iframe viewport: stacked cards, readable text and no horizontal body overflow (375px content width including scrollbar allowance)."
+    ],
+    "limitations": [
+      "Narrow layout checked in a browser iframe, not on a physical mobile device.",
+      "Browser extension metadata errors were observed; no site-script error was observed."
+    ]
+  },
+  "pdf": {
+    "pages": 17,
+    "bytes": 1416026,
+    "sha256": "8e82b5876218de9951ac2ca0c032ccf82918a95807922e50db332beaa844b370",
+    "byte_identical_to_baseline": true
+  },
+  "repository": {
+    "baseline_commit": "6b84bd7a165c289f9b3b77ff1a28f6e583c7c5dd",
+    "remote_main_at_final_check": "6b84bd7a165c289f9b3b77ff1a28f6e583c7c5dd",
+    "remote_unchanged": true,
+    "committed": false,
+    "pushed": false,
+    "deployed": false
+  },
+  "archive_validation": {
+    "status": "pass",
+    "file_count": 61,
+    "crc_check": true,
+    "all_manifest_hashes_match": true,
+    "root_layout_correct": true,
+    "extracted_package_checks_passed": 32,
+    "original_repository_files_retained": 45
+  }
+}

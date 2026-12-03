@@ -42,6 +42,9 @@ def main():
  checks['repeated_new_urls_share_family']=all(len({family_by_id[i] for i in v})==1 for v in dupes.values())
  baseline_files=read('audit/2026-11-30/baseline_file_manifest.json')
  changed_expected={'data/evidence.json','data/evidence.csv','index.html','README.md','release.json'}
+ # December statistical refresh: historical snapshots checked by the current validator.
+ if release.get('release')=='2026-12-02-statistical-update':
+  changed_expected.update({'app.js','styles.css','data/trends.json','data/trends.csv','data/recovery.json','sitemap.xml','november-2026-synthesis.html','tools/validate_november_update.py','PACKAGE_SHA256.json'})
  unexpected=[]
  for path,info in baseline_files.items():
   if path not in changed_expected and sha(ROOT/path)!=info['sha256']:unexpected.append(path)

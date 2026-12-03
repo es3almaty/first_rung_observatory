@@ -4,28 +4,245 @@
     "title": "UK vacancies",
     "subtitle": "Three-month rolling average, thousands",
     "unit": "000s",
-    "latest": 707,
-    "latest_label": "May–Jul 2026",
-    "yoy": -2.7,
+    "latest": 690,
+    "latest_label": "Aug–Oct 2026",
+    "yoy": -5.0,
     "source": "Office for National Statistics",
-    "source_date": "2026-08-18",
-    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/august2026",
-    "note": "The series has been broadly flat in 2026 after a long post-2022 decline. ONS estimates are rolling three-month averages and the latest period is provisional.",
+    "source_date": "2026-11-17",
+    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+    "note": "Seasonally adjusted, overlapping three-month averages. Latest point is provisional. Both ONS products report 690,000; the bulletin reports a 5.0% annual decline. Sampling uncertainty precludes reading small adjacent movements as precise changes.",
     "points": [
-      {"label":"May–Jul 2025","value":727},
-      {"label":"Jun–Aug 2025","value":737},
-      {"label":"Jul–Sep 2025","value":729},
-      {"label":"Aug–Oct 2025","value":728},
-      {"label":"Sep–Nov 2025","value":730},
-      {"label":"Oct–Dec 2025","value":739},
-      {"label":"Nov–Jan 2026","value":734},
-      {"label":"Dec–Feb 2026","value":725},
-      {"label":"Jan–Mar 2026","value":718},
-      {"label":"Feb–Apr 2026","value":713},
-      {"label":"Mar–May 2026","value":710},
-      {"label":"Apr–Jun 2026","value":711},
-      {"label":"May–Jul 2026","value":707}
-    ]
+      {
+        "label": "May–Jul 2025",
+        "value": 727,
+        "period": "2025-06",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Jun–Aug 2025",
+        "value": 738,
+        "period": "2025-07",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Jul–Sep 2025",
+        "value": 728,
+        "period": "2025-08",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Aug–Oct 2025",
+        "value": 726,
+        "period": "2025-09",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Sep–Nov 2025",
+        "value": 730,
+        "period": "2025-10",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Oct–Dec 2025",
+        "value": 739,
+        "period": "2025-11",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Nov–Jan 2026",
+        "value": 734,
+        "period": "2025-12",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Dec–Feb 2026",
+        "value": 725,
+        "period": "2026-01",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Jan–Mar 2026",
+        "value": 718,
+        "period": "2026-02",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Feb–Apr 2026",
+        "value": 713,
+        "period": "2026-03",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Mar–May 2026",
+        "value": 710,
+        "period": "2026-04",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Apr–Jun 2026",
+        "value": 711,
+        "period": "2026-05",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "May–Jul 2026",
+        "value": 711,
+        "period": "2026-06",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Jun–Aug 2026",
+        "value": 708,
+        "period": "2026-07",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Jul–Sep 2026",
+        "value": 697,
+        "period": "2026-08",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "latest published"
+      },
+      {
+        "label": "Aug–Oct 2026",
+        "value": 690,
+        "period": "2026-09",
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+        "status": "provisional"
+      }
+    ],
+    "bulletin_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/november2026",
+    "measure_id": "ons-ap2y-seasonally-adjusted-three-month-level",
+    "population": "UK vacancies, all covered industries",
+    "vintage_policy": "Latest AP2Y table throughout; inherited August values are a separate selectable vintage. No joining across vintages.",
+    "revision_note": "May–Jul is 711k in the November AP2Y table, versus 707k in the inherited August chart. Jul–Sep is now 697k, versus the October bulletin’s 691k. The November bulletin implies May–Jul 712k and Aug–Oct 2025 727k; AP2Y lists 711k and 726k. We retain this source discrepancy explicitly and use AP2Y consistently for the plotted line.",
+    "vintages": [
+      {
+        "id": "august-2026-inherited",
+        "label": "Original August chart",
+        "source_date": "2026-08-18",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/august2026",
+        "points": [
+          {
+            "label": "May–Jul 2025",
+            "value": 727
+          },
+          {
+            "label": "Jun–Aug 2025",
+            "value": 737
+          },
+          {
+            "label": "Jul–Sep 2025",
+            "value": 729
+          },
+          {
+            "label": "Aug–Oct 2025",
+            "value": 728
+          },
+          {
+            "label": "Sep–Nov 2025",
+            "value": 730
+          },
+          {
+            "label": "Oct–Dec 2025",
+            "value": 739
+          },
+          {
+            "label": "Nov–Jan 2026",
+            "value": 734
+          },
+          {
+            "label": "Dec–Feb 2026",
+            "value": 725
+          },
+          {
+            "label": "Jan–Mar 2026",
+            "value": 718
+          },
+          {
+            "label": "Feb–Apr 2026",
+            "value": 713
+          },
+          {
+            "label": "Mar–May 2026",
+            "value": 710
+          },
+          {
+            "label": "Apr–Jun 2026",
+            "value": 711
+          },
+          {
+            "label": "May–Jul 2026",
+            "value": 707
+          }
+        ],
+        "note": "Original website snapshot, preserved without retrospective correction. Not a current-data series."
+      }
+    ],
+    "release_observations": [
+      {
+        "label": "Jun–Aug 2026",
+        "value": 702,
+        "source_date": "2026-09-15",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/september2026"
+      },
+      {
+        "label": "Jul–Sep 2026",
+        "value": 691,
+        "source_date": "2026-10-20",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/october2026"
+      },
+      {
+        "label": "Aug–Oct 2026",
+        "value": 690,
+        "source_date": "2026-11-17",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/november2026"
+      }
+    ],
+    "reported_comparisons": {
+      "quarterly_change_thousands": -22,
+      "quarterly_change_percent": -3.0,
+      "annual_change_thousands": -37,
+      "annual_change_percent": -5.0,
+      "basis": "November bulletin; differs slightly from AP2Y displayed comparator levels"
+    },
+    "chart_comparisons": {
+      "quarterly_change_thousands": -21,
+      "quarterly_change_percent": -3.0,
+      "annual_change_thousands": -36,
+      "annual_change_percent": -5.0,
+      "basis": "Calculated from the displayed November AP2Y table"
+    }
   },
   "stanfordGap": {
     "id": "stanford-gap",
@@ -35,23 +252,235 @@
     "source": "Stanford Digital Economy Lab",
     "source_date": "2026-08-12",
     "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
-    "note": "Descriptive, not causal. The comparable shortfall widened from 15% at the July 2025 data vintage to 19% by June 2026.",
+    "note": "Historical kept-pace shortfall: 15% at the July 2025 data vintage and 19% by June 2026, as compared in the August research release. This cumulative relative shortfall is not an annual employment growth rate. It is not extended using the ADP monthly releases.",
     "points": [
-      {"label":"Jul 2025 data vintage","value":15},
-      {"label":"Jun 2026","value":19}
-    ]
+      {
+        "label": "Jul 2025 data vintage",
+        "value": 15,
+        "source_date": "2026-08-12",
+        "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/"
+      },
+      {
+        "label": "Jun 2026",
+        "value": 19,
+        "source_date": "2026-08-12",
+        "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/"
+      }
+    ],
+    "measure_id": "stanford-kept-pace-relative-employment-shortfall",
+    "latest_label": "Jun 2026",
+    "population": "US ADP sample, ages 22–25",
+    "status": "Historical research comparison; no compatible later point verified"
   },
   "fedGraduates": {
     "id": "fed-graduates",
     "title": "US recent-graduate outcomes",
     "subtitle": "Recent college graduates, ages 22–27",
     "source": "Federal Reserve Bank of New York",
-    "source_date": "2026-Q2",
+    "source_date": "2026-11-02",
     "url": "https://www.newyorkfed.org/research/college-labor-market",
-    "note": "Quarterly series. These are labor-market outcomes, not AI-specific measures.",
+    "note": "Quarter-end observations of seasonally adjusted three-month moving averages, updated quarterly. Underemployment is the share of employed graduates in jobs that typically do not require a degree; unemployment uses the labour-force denominator. Neither is AI-specific.",
     "series": [
-      {"name":"Unemployment","unit":"%","points":[{"label":"2026 Q1","value":5.7},{"label":"2026 Q2","value":5.6}]},
-      {"name":"Underemployment","unit":"%","points":[{"label":"2026 Q1","value":41.5},{"label":"2026 Q2","value":42.0}]}
+      {
+        "name": "Unemployment",
+        "unit": "%",
+        "points": [
+          {
+            "label": "2026 Q1",
+            "period": "2026-03",
+            "value": 5.6,
+            "raw_value": 5.614,
+            "source_date": "2026-11-02",
+            "url": "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv"
+          },
+          {
+            "label": "2026 Q2",
+            "period": "2026-06",
+            "value": 5.6,
+            "raw_value": 5.643,
+            "source_date": "2026-11-02",
+            "url": "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv"
+          },
+          {
+            "label": "2026 Q3",
+            "period": "2026-09",
+            "value": 5.2,
+            "raw_value": 5.227,
+            "source_date": "2026-11-02",
+            "url": "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv"
+          }
+        ]
+      },
+      {
+        "name": "Underemployment",
+        "unit": "%",
+        "points": [
+          {
+            "label": "2026 Q1",
+            "period": "2026-03",
+            "value": 41.4,
+            "raw_value": 41.441,
+            "source_date": "2026-11-02",
+            "url": "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-underemployment-data.csv"
+          },
+          {
+            "label": "2026 Q2",
+            "period": "2026-06",
+            "value": 42.0,
+            "raw_value": 41.965,
+            "source_date": "2026-11-02",
+            "url": "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-underemployment-data.csv"
+          },
+          {
+            "label": "2026 Q3",
+            "period": "2026-09",
+            "value": 42.5,
+            "raw_value": 42.455,
+            "source_date": "2026-11-02",
+            "url": "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-underemployment-data.csv"
+          }
+        ]
+      }
+    ],
+    "latest_label": "2026 Q3",
+    "measure_id": "nyfed-cps-recent-graduates-quarter-end-three-month-smoothed",
+    "population": "US ages 22–27, bachelor’s degree or higher, not enrolled in school",
+    "revision_note": "The November download gives Q1 5.6% unemployment and 41.4% underemployment, versus 5.7% and 41.5% in the inherited chart. Q2 is unchanged at displayed precision. Original values remain in the archived vintage; these differences are not new quarter-to-quarter changes.",
+    "vintages": [
+      {
+        "id": "august-2026-inherited",
+        "label": "Original August chart",
+        "source_date": "2026-Q2",
+        "series": [
+          {
+            "name": "Unemployment",
+            "unit": "%",
+            "points": [
+              {
+                "label": "2026 Q1",
+                "value": 5.7
+              },
+              {
+                "label": "2026 Q2",
+                "value": 5.6
+              }
+            ]
+          },
+          {
+            "name": "Underemployment",
+            "unit": "%",
+            "points": [
+              {
+                "label": "2026 Q1",
+                "value": 41.5
+              },
+              {
+                "label": "2026 Q2",
+                "value": 42.0
+              }
+            ]
+          }
+        ],
+        "source_date_note": "Inherited source_date contains the observation quarter, not an exact publication date; retained verbatim."
+      }
+    ],
+    "download_urls": [
+      "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv",
+      "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-underemployment-data.csv",
+      "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-chart-meta.json"
     ]
+  },
+  "adpYoungEmployment": {
+    "id": "adp-young-employment-yoy",
+    "title": "Young-worker employment by AI exposure",
+    "subtitle": "Annual employment change, ages 22–25, ADP sample",
+    "unit": "%",
+    "measure_id": "adp-22-25-exposure-group-employment-yoy",
+    "population": "US private employers in the ADP/Stanford sample, ages 22–25",
+    "source": "ADP Research / Stanford Digital Economy Lab",
+    "source_date": "2026-11-18",
+    "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank",
+    "latest_label": "Oct 2026",
+    "note": "Separate annual growth rates, not an extension of the Stanford kept-pace shortfall. High-exposure minus least-exposed growth is −2.9 percentage points in October, versus −3.9 in September; both groups contracted in October. This is descriptive and does not identify an AI effect.",
+    "vintage_policy": "As-released monthly observations, each with its own release date; no claim that earlier months have been re-estimated in a common latest vintage.",
+    "series": [
+      {
+        "name": "High AI exposure",
+        "unit": "%",
+        "points": [
+          {
+            "label": "Jul 2026",
+            "period": "2026-07",
+            "value": -3,
+            "source_date": "2026-08-19",
+            "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-rose-slightly-in-july"
+          },
+          {
+            "label": "Aug 2026",
+            "period": "2026-08",
+            "value": -4.4,
+            "source_date": "2026-09-23",
+            "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-slowed-in-august"
+          },
+          {
+            "label": "Sep 2026",
+            "period": "2026-09",
+            "value": -3.7,
+            "source_date": "2026-10-21",
+            "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-in-september"
+          },
+          {
+            "label": "Oct 2026",
+            "period": "2026-10",
+            "value": -4.2,
+            "source_date": "2026-11-18",
+            "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank"
+          }
+        ]
+      },
+      {
+        "name": "Least AI exposure",
+        "unit": "%",
+        "points": [
+          {
+            "label": "Jul 2026",
+            "period": "2026-07",
+            "value": 0,
+            "source_date": "2026-08-19",
+            "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-rose-slightly-in-july"
+          },
+          {
+            "label": "Aug 2026",
+            "period": "2026-08",
+            "value": -2,
+            "source_date": "2026-09-23",
+            "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-slowed-in-august"
+          },
+          {
+            "label": "Sep 2026",
+            "period": "2026-09",
+            "value": 0.2,
+            "source_date": "2026-10-21",
+            "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-in-september"
+          },
+          {
+            "label": "Oct 2026",
+            "period": "2026-10",
+            "value": -1.3,
+            "source_date": "2026-11-18",
+            "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank"
+          }
+        ]
+      }
+    ]
+  },
+  "_meta": {
+    "schema_version": 2,
+    "checked_on": "2026-12-02",
+    "ledger_observations": 96,
+    "ledger_policy": "Unchanged historical ledger; chart refresh is a separate layer.",
+    "baseline_commit": "6b84bd7a165c289f9b3b77ff1a28f6e583c7c5dd",
+    "revision_register": "data/trend_revisions.csv",
+    "source_register": "STATISTICAL_UPDATE_SOURCES.json"
   }
 }

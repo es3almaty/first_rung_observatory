@@ -1,57 +1,149 @@
 {
   "title": "UK relative-recovery test",
-  "updated": "2026-08-18",
-  "reading": "Broad hiring shows tentative stabilization, while graduate and first-job routes remain weaker. That divergence is suggestive, not yet decisive.",
+  "updated": "2026-12-02",
+  "status": "Recovery unconfirmed; relative test unresolved",
+  "reading": "The August stabilization reading is no longer a sufficient summary. Official vacancies and recruiter placements weakened, while online postings give mixed and more recent signs of improvement. Graduate recruitment is broadly stable in the ISE sample, but work-experience routes are under pressure. A sustained wider-market recovery against which to test first-rung divergence is not yet established.",
+  "comparison_limit": "These are different populations, periods and measures: vacancies, postings, placements and annual employer recruitment. They cannot be subtracted to form a recovery gap or a causal AI estimate. Recent-graduate outcomes in the US are not evidence of UK relative recovery.",
+  "test_requirement": "Look for sustained broad-demand improvement and matched junior-versus-all hiring within the same source, geography and observation period. Then test sector mix, economic conditions, remote work and AI adoption. The current display is a qualitative monitoring framework, not a statistical identification test.",
   "broad_market": [
     {
-      "label":"ONS vacancies",
-      "metric":"707k",
-      "change":"-2.7% YoY",
-      "status":"mixed",
-      "detail":"May–July 2026 vacancies were 707,000, down 19,000 from a year earlier but broadly flat through 2026.",
-      "url":"https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/august2026"
+      "label": "ONS vacancies",
+      "metric": "690k",
+      "change": "−5.0% YoY",
+      "status": "strain",
+      "detail": "The August–October estimate is below a year earlier; the November bulletin reports a 3.0% fall against May–July.",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/november2026",
+      "observation_period": "Aug–Oct 2026",
+      "source_date": "2026-11-17",
+      "caveat": "Rolling, overlapping, seasonally adjusted estimates. Small changes have sampling uncertainty; the chart documents a comparator discrepancy between bulletin and AP2Y table."
     },
     {
-      "label":"REC active postings",
-      "metric":"1.67m",
-      "change":"+7.7% YoY",
-      "status":"recovery",
-      "detail":"REC reported 1.67 million active postings in July 2026, while cautioning that many entry-level opportunities had not recovered to the same extent.",
-      "url":"https://www.rec.uk.com/our-view/news/press-releases/labour-market-tracker-summer-jobs-comeback-year-year-rise-seasonal-hiring-rec"
+      "label": "REC / Lightcast postings",
+      "metric": "1,787,430",
+      "change": "+3.2% YoY; −6.2% MoM",
+      "status": "mixed",
+      "detail": "October active postings remained above a year earlier. New postings were 770,962, down 9.1% on the month and 0.2% on the year.",
+      "url": "https://www.rec.uk.com/our-view/news/press-releases/labour-market-tracker-hiring-stalls-early-christmas-recruitment-boost-fails-materialise-says-rec",
+      "observation_period": "Oct 2026",
+      "source_date": "2026-11-23",
+      "caveat": "Postings are not hires. Active stock and new flow differ; these raw monthly comparisons are seasonal and the provider reclassifies historical data."
     },
     {
-      "label":"Permanent placements",
-      "metric":"Stabilized",
-      "change":"Jul 2026",
-      "status":"recovery",
-      "detail":"The KPMG/REC Report on Jobs said permanent placements stabilized after 45 consecutive months of decline.",
-      "url":"https://kpmg.com/uk/en/media/press-releases/2026/08/kpmg-and-rec-uk-report-on-jobs.html"
+      "label": "Permanent placements",
+      "metric": "Fell again",
+      "change": "Oct 2026",
+      "status": "strain",
+      "detail": "Permanent placements declined for the first time in four months; temp billings also fell. The survey’s overall vacancy decline was its slowest in over two years.",
+      "url": "https://kpmg.com/uk/en/media/press-releases/2026/11/kpmg-and-rec-uk-report-on-jobs-november-2026.html",
+      "observation_period": "12–26 Oct 2026 survey",
+      "source_date": "2026-11-09",
+      "caveat": "Directional survey of around 400 recruitment consultancies; no invented numerical index and no economy-wide hiring count."
+    },
+    {
+      "label": "Indeed overall postings",
+      "metric": "+4.1%",
+      "change": "Four weeks to 13 Nov",
+      "status": "mixed",
+      "detail": "Postings picked up from a low base but remained 5.8% below a year earlier and about 28% below February 2020.",
+      "url": "https://hiringlab.indeed.com/uk/blog/2026/11/24/uk-labour-market-snapshot-november-2026/",
+      "observation_period": "As of 13 Nov 2026",
+      "source_date": "2026-11-24",
+      "caveat": "Seasonally adjusted seven-day average for one platform. Later reference period than the October REC and placements releases; not a graduate-specific measure."
     }
   ],
   "first_rung": [
     {
-      "label":"Graduate postings",
-      "metric":"-7%",
-      "change":"YoY",
-      "status":"strain",
-      "detail":"Indeed reported graduate postings around 7% below a year earlier and at their weakest point for this time of year since 2020.",
-      "url":"https://hiringlab.indeed.com/uk/blog/2026/08/03/mid-year-uk-jobs-hiring-trends-report/"
+      "label": "ISE graduate recruitment",
+      "metric": "+4%",
+      "change": "Median employer: 0%",
+      "status": "mixed",
+      "detail": "Reported graduate hiring rose 4% in 2025/26, or 0.8% excluding major outliers. This is a counter-signal to uniform graduate-hiring contraction.",
+      "url": "https://ise.org.uk/knowledge/insights/617/what_the_stabilised_graduate_market_really_looks_like",
+      "observation_period": "2025/26 recruitment cycle",
+      "source_date": "2026-10-19",
+      "caveat": "Structured programmes, mainly larger employers; limited SME coverage. Annual recruitment cannot be directly compared with monthly vacancy changes. Next-year forecasts are not realized hiring.",
+      "study_family": "ISE Student Recruitment Report 2026"
     },
     {
-      "label":"Summer jobs",
-      "metric":"4-year low",
-      "change":"Aug 2026",
-      "status":"strain",
-      "detail":"Indeed reported summer-job postings at a four-year low, weakening another route through which young people gain workplace experience.",
-      "url":"https://hiringlab.indeed.com/uk/blog/2026/08/03/mid-year-uk-jobs-hiring-trends-report/"
+      "label": "ISE work experience",
+      "metric": "−8%",
+      "change": "Opportunities in survey",
+      "status": "strain",
+      "detail": "Internship applications rose 27% and placement applications 15%, while opportunities declined 8%. Competition increased before graduate entry.",
+      "url": "https://ise.org.uk/knowledge/insights/637/university_work_experience_pressure_grows_in_talent_pipeline",
+      "observation_period": "2025/26 recruitment cycle; December commentary",
+      "source_date": "2026-12-01",
+      "caveat": "Same ISE recruitment survey family as the hiring card, not independent corroboration. Applications are not unique applicants.",
+      "study_family": "ISE Student Recruitment Report 2026"
     },
     {
-      "label":"LinkedIn entry hiring",
-      "metric":"Mixed",
-      "change":"5 markets",
-      "status":"mixed",
-      "detail":"Across five countries, entry-level hiring was only modestly weaker than overall hiring, but junior hiring in AI-augmented occupations ran 3–10 percentage points below occupation-wide hiring.",
-      "url":"https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ef153078-1061-4817-82e7-a1c027d7a7d7/original/as/AI-Labor-Market-Update-August-2026-v2.pdf"
+      "label": "Indeed graduate postings",
+      "metric": "−7%",
+      "change": "Historical: 10 Jul 2026",
+      "status": "strain",
+      "detail": "The last verified graduate-specific figure in this series remains about 7% below a year earlier. It is retained as dated context, not a November observation.",
+      "url": "https://hiringlab.indeed.com/uk/blog/2026/08/03/mid-year-uk-jobs-hiring-trends-report/",
+      "observation_period": "As of 10 Jul 2026",
+      "source_date": "2026-08-03",
+      "caveat": "Graduate-labelled postings on Indeed only. The newer November snapshot does not publish a replacement graduate-specific growth rate.",
+      "freshness": "historical; no replacement verified"
     }
-  ]
+  ],
+  "historical_snapshot": {
+    "title": "UK relative-recovery test",
+    "updated": "2026-08-18",
+    "reading": "Broad hiring shows tentative stabilization, while graduate and first-job routes remain weaker. That divergence is suggestive, not yet decisive.",
+    "broad_market": [
+      {
+        "label": "ONS vacancies",
+        "metric": "707k",
+        "change": "-2.7% YoY",
+        "status": "mixed",
+        "detail": "May–July 2026 vacancies were 707,000, down 19,000 from a year earlier but broadly flat through 2026.",
+        "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/august2026"
+      },
+      {
+        "label": "REC active postings",
+        "metric": "1.67m",
+        "change": "+7.7% YoY",
+        "status": "recovery",
+        "detail": "REC reported 1.67 million active postings in July 2026, while cautioning that many entry-level opportunities had not recovered to the same extent.",
+        "url": "https://www.rec.uk.com/our-view/news/press-releases/labour-market-tracker-summer-jobs-comeback-year-year-rise-seasonal-hiring-rec"
+      },
+      {
+        "label": "Permanent placements",
+        "metric": "Stabilized",
+        "change": "Jul 2026",
+        "status": "recovery",
+        "detail": "The KPMG/REC Report on Jobs said permanent placements stabilized after 45 consecutive months of decline.",
+        "url": "https://kpmg.com/uk/en/media/press-releases/2026/08/kpmg-and-rec-uk-report-on-jobs.html"
+      }
+    ],
+    "first_rung": [
+      {
+        "label": "Graduate postings",
+        "metric": "-7%",
+        "change": "YoY",
+        "status": "strain",
+        "detail": "Indeed reported graduate postings around 7% below a year earlier and at their weakest point for this time of year since 2020.",
+        "url": "https://hiringlab.indeed.com/uk/blog/2026/08/03/mid-year-uk-jobs-hiring-trends-report/"
+      },
+      {
+        "label": "Summer jobs",
+        "metric": "4-year low",
+        "change": "Aug 2026",
+        "status": "strain",
+        "detail": "Indeed reported summer-job postings at a four-year low, weakening another route through which young people gain workplace experience.",
+        "url": "https://hiringlab.indeed.com/uk/blog/2026/08/03/mid-year-uk-jobs-hiring-trends-report/"
+      },
+      {
+        "label": "LinkedIn entry hiring",
+        "metric": "Mixed",
+        "change": "5 markets",
+        "status": "mixed",
+        "detail": "Across five countries, entry-level hiring was only modestly weaker than overall hiring, but junior hiring in AI-augmented occupations ran 3–10 percentage points below occupation-wide hiring.",
+        "url": "https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ef153078-1061-4817-82e7-a1c027d7a7d7/original/as/AI-Labor-Market-Update-August-2026-v2.pdf"
+      }
+    ]
+  }
 }

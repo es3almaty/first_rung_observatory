@@ -1,0 +1,182 @@
+{
+  "First_Rung_November_2026_Website_Update.zip": {
+    "sha256": "4087628eb33d04cea3f791b43d4adadd365b2b85ee75f05222ae00a05d6cea7e",
+    "size": 1923779
+  },
+  "NOVEMBER_2026_CLOSING_AUDIT_NOTES.md": {
+    "sha256": "98129f6326993b473d1cc5fae43cffa8b8a2e062578169de76918e85143c3d5a",
+    "size": 2956
+  },
+  "NOVEMBER_2026_CLOSING_AUDIT_RECONCILIATION.csv": {
+    "sha256": "b27f7885bf96dfd5361470a5447de52fb1d1ce0b969df720e2c19102bc7c7ba7",
+    "size": 1841
+  },
+  "NOVEMBER_2026_CLOSING_AUDIT_SOURCE_MANIFEST.json": {
+    "sha256": "d1481bf873cac17e7e67e7ec98f06731ea8f041a7d0847118ee4cc27b09b2adf",
+    "size": 1048
+  },
+  "NOVEMBER_2026_CLOSING_AUDIT_VALIDATION.json": {
+    "sha256": "e2a1eb17c29d6fca06cf63fbdbdafd03d2f1aacae8484f675c4548c5fb5482b3",
+    "size": 550
+  },
+  "NOVEMBER_2026_CONSOLIDATED_NOTES.md": {
+    "sha256": "782115b853dbd4e025df479dd3742f58ad6a2c3d129b2f53a9099030cc963218",
+    "size": 5699
+  },
+  "NOVEMBER_2026_CONSOLIDATED_RECONCILIATION.csv": {
+    "sha256": "73fde45f08c75c6d6149d1623d3f0e9478610cd6bd256dc57dd1b758609b9f31",
+    "size": 4643
+  },
+  "NOVEMBER_2026_CONSOLIDATED_SOURCE_MANIFEST.json": {
+    "sha256": "19f4563217ac430e997fca191af9a9db630b0f8170eb5a1ddc6a0d250dc96a7e",
+    "size": 11924
+  },
+  "NOVEMBER_2026_CONSOLIDATED_VALIDATION.json": {
+    "sha256": "5534be9c56d900adae478a687f4e8e28422adfe3e7211ba7ac1ad80d48301ff5",
+    "size": 2191
+  },
+  "NOVEMBER_2026_EDITORIAL_SYNTHESIS.md": {
+    "sha256": "947b4bdb53fed525bcb86b81f74c1165d41e8e14f066db7722708b7b85f650e9",
+    "size": 7767
+  },
+  "NOVEMBER_2026_RECONCILIATION.csv": {
+    "sha256": "a656ea1459c92498a35281407a306248c9d74585fa7e35135e770cadaa93a395",
+    "size": 9293
+  },
+  "NOVEMBER_2026_RELEASE_NOTES.md": {
+    "sha256": "f08fd254971ba954426254eec0a61d961c15e3167b1878819eff22d6ea2da3a3",
+    "size": 4005
+  },
+  "NOVEMBER_2026_SOURCE_MANIFEST.json": {
+    "sha256": "dc3cbb0743a21e12fdace61342303f6f1c30f2c0b941153fb3fc80243ba7b83e",
+    "size": 7172
+  },
+  "NOVEMBER_2026_SUPPLEMENT_RECONCILIATION.csv": {
+    "sha256": "dbf66a05a823785bb95f5041471743c92fe33780ddb0306f8f72dc21739621b6",
+    "size": 1471
+  },
+  "NOVEMBER_2026_SUPPLEMENT_RELEASE_NOTES.md": {
+    "sha256": "48faa94bfb9155efa6a8464d519dc90632c5eabf11909dbc4a1ee02b60bdcf37",
+    "size": 4666
+  },
+  "NOVEMBER_2026_SUPPLEMENT_SOURCE_MANIFEST.json": {
+    "sha256": "0ded1bb9c9acf26563f036ca78673b6de7d285c6b131aeb32d0597bbe1480829",
+    "size": 2777
+  },
+  "NOVEMBER_2026_SUPPLEMENT_VALIDATION.json": {
+    "sha256": "bba04770f8dd41aa7bf3fda689ed4e253d206fbcbba1d6aead0d779ecccd67c4",
+    "size": 318
+  },
+  "OI_DELTA_NOVEMBER_2026.jsonl": {
+    "sha256": "6fb921d9333def6917a8525d42aa7e0b8d4cb68b7446d4f1109843cbd50f2db9",
+    "size": 1372
+  },
+  "OI_DELTA_NOVEMBER_2026_CLOSING_AUDIT.jsonl": {
+    "sha256": "a096d0ca7772b512fd9332038fea7d9254b5727db685364f8d7dcd8898f15c26",
+    "size": 719
+  },
+  "OI_DELTA_NOVEMBER_2026_SUPPLEMENT.jsonl": {
+    "sha256": "54dc9cce7e7f6f56ce188065c71cdee3adc1ec089f3caf1ff6b354c0ce8ca8d3",
+    "size": 1074
+  },
+  "PACKAGE_SHA256.json": {
+    "sha256": "7e658040059a976635ad3559c6bd59e9c87b346d8ea792c21201078527f11fed",
+    "size": 4479
+  },
+  "README.md": {
+    "sha256": "6de69a7eeab884dd253a5a34312282d99dec10a3824d0f80fe98258549269664",
+    "size": 10433
+  },
+  "app.js": {
+    "sha256": "9f6616471e8b453b4c62e02b1408400281dc4f6dc9fa410f7effad17ceaeee82",
+    "size": 10433
+  },
+  "assets/first-rung-hero.png": {
+    "sha256": "f7dd85e61f5c743961d9568f2b5c51561ae3218ef2e46eaa11356c5dd14d5795",
+    "size": 1726113
+  },
+  "audit/2026-11-30/baseline_evidence.csv": {
+    "sha256": "312432634753d6c425eff97d3cf49a7b3a7fb8dc86903a2d2cfcf5ac009b86e8",
+    "size": 70179
+  },
+  "audit/2026-11-30/baseline_evidence.json": {
+    "sha256": "fcf4d0aa4567161c9ab76a276883fa214094b647762d3685939ce376c11fd367",
+    "size": 89713
+  },
+  "audit/2026-11-30/baseline_file_manifest.json": {
+    "sha256": "7cdfa9276cc8c0cb956307777ef4b19f193e64e04ad4e616fcba7bfec8137fa2",
+    "size": 5696
+  },
+  "data/evidence.csv": {
+    "sha256": "cdfd5260a1a010db805cbd8cda6dd85cc68d202f4317934fda0e0629804239da",
+    "size": 85685
+  },
+  "data/evidence.json": {
+    "sha256": "30e152a525082fae97ba49c963b0a1a079b4e58847be59cc8fa6cb0136c98e44",
+    "size": 110381
+  },
+  "data/evidence.schema.json": {
+    "sha256": "e35fe8372d6a1ca156d11ba9d53d9a0471544ee1f7217e2ac0b69f2c538c857c",
+    "size": 2008
+  },
+  "data/november_2026_additions.csv": {
+    "sha256": "1a18d9cb342a930006113b2be262333985e65ce2387c3290b043259c7d513a93",
+    "size": 15611
+  },
+  "data/november_2026_additions.json": {
+    "sha256": "082b19d20255b1df1efb55f8c7792b4df0340b2a337803a2fb32dfd067357d82",
+    "size": 20671
+  },
+  "data/november_2026_metadata.json": {
+    "sha256": "3af13a7aa071e53c01877aeb0d3b2631ed9ed44ba5a33ca50f1e528111c6d5db",
+    "size": 15894
+  },
+  "data/recovery.json": {
+    "sha256": "e7fda8b2f8aa258b41c9daa1b2079689a2bc90cc711f4c6e260339424795e27c",
+    "size": 2721
+  },
+  "data/trends.csv": {
+    "sha256": "bfceb5a147bb3d920b6e0eef4973e3a844ba164c773af6784a8ac8d9b5e78df2",
+    "size": 3816
+  },
+  "data/trends.json": {
+    "sha256": "0aa70424e01875cf383bfbba7d8812668de134f74375d38a1b7db6a338e652b3",
+    "size": 2507
+  },
+  "downloads/first-rung-quarterly-november-2026.pdf": {
+    "sha256": "8e82b5876218de9951ac2ca0c032ccf82918a95807922e50db332beaa844b370",
+    "size": 1416026
+  },
+  "index.html": {
+    "sha256": "79535675315ab2ca95788c7f793e188e816a2084164746d6d2ff900e9c8c18a3",
+    "size": 53137
+  },
+  "netlify.toml": {
+    "sha256": "ffec34829ff0e8f283cb6f168bbdebd1be507d15dae1b478f5115e541c069721",
+    "size": 199
+  },
+  "november-2026-synthesis.html": {
+    "sha256": "e1fea9d02c1d5d656d84b326fe0bb23e88c1894b38356758baf3005b37bbe042",
+    "size": 8933
+  },
+  "release.json": {
+    "sha256": "8a4a212794f454c61c96336806e9bb80ad87fad15d813ed2f82df8cc2113c479",
+    "size": 728
+  },
+  "robots.txt": {
+    "sha256": "90a65bd07b7a07644f19169bdaaba094045557d3b7e497638fe5a6df116c3684",
+    "size": 78
+  },
+  "sitemap.xml": {
+    "sha256": "c24e7d34111e8dcd5d8139c2c688652a2aa1c04bbe731903de22f1b42e93a98e",
+    "size": 198
+  },
+  "styles.css": {
+    "sha256": "ab335f2373e85d0c3127e1d5f57e8ed40a5b63c0e5af7b2b5e832648ac4e3722",
+    "size": 28536
+  },
+  "tools/validate_november_update.py": {
+    "sha256": "06d3d3f6c5a28aeebc709b91792dc8fadd28ef500edd2818ce0de107243e8c0f",
+    "size": 6248
+  }
+}
