@@ -1,0 +1,61 @@
+a.language-switch,.review a.language-switch {
+ display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;
+ border:1px solid #a4bbcf;border-radius:5px;background:#fff;color:#16476c;
+ padding:.39rem .72rem;line-height:1.4;font:600 .9rem/1.45 "Segoe UI",Arial,sans-serif;text-decoration:none;
+}
+a.language-switch:hover,.review a.language-switch:hover{background:#e2f1fc;color:#0b3251;border-color:#37719e}
+main>.language-switch{float:right;margin:0 0 .8rem .8rem}
+.review .trail{align-items:center}
+.review .trail .language-switch{margin-left:auto;order:2}
+.version-link,.related{color:#115f94;font-size:.93rem;text-decoration:underline;text-underline-offset:3px;text-transform:none;letter-spacing:0;font-weight:600}
+.topline{flex-wrap:wrap}
+html:lang(ru) body{overflow-wrap:break-word}
+html:lang(ru) .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
+html:lang(ru) .hero h1,html:lang(ru) .review h1,html:lang(ru) .section-head h2,html:lang(ru) .story h2{letter-spacing:-.032em;text-wrap:balance;line-height:1.1}
+html:lang(ru) .hero-banner{aspect-ratio:16/9}
+html:lang(ru) .observatory-status{flex-wrap:wrap;gap:.75rem 1rem}
+html:lang(ru) .observatory-status a{display:inline-block}
+html:lang(ru) .file-lang{display:inline-block;width:auto;margin-left:.42em;font:bold .72rem/1.2 Arial,sans-serif;line-height:1.55;letter-spacing:.05em;padding:0 .35em;color:#264866;background:#e0ecf7;vertical-align:middle;border-radius:.25rem}
+html:lang(ru) .language-note{font-size:1rem;line-height:1.6;background:#e8f1fa;color:#264663;border-left:3px solid var(--blue);padding:.85rem 1.15rem;margin:1.2rem 0}
+.guide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.guide article{background:white;border:1px solid var(--line);border-radius:6px;padding:1.35rem 1.5rem}
+.guide article>span{color:#175780;font-weight:600;font-size:.88rem}
+.guide h3,.detail .companion h3{color:var(--navy);margin:.5rem 0;font-size:1.24rem;line-height:1.23}
+.guide p,.briefing .numbers p,.detail .companion p{line-height:1.6;margin:.5rem 0;color:#324e68}
+.briefing .numbers{margin-top:1.4rem}
+html:lang(ru) .original-title{margin:1rem 0}
+.original-title small{font-size:.9rem;color:#52677a}
+.original-title p{margin:.25rem 0}
+.related{cursor:pointer;display:block;text-align:left;background:transparent;border:0;padding:.5rem 0;line-height:1.45}
+html:lang(ru) .country-row{grid-template-columns:5.3rem auto 3.85rem}
+html:lang(ru) .attribution-metric,html:lang(ru) .metric-big{font-size:clamp(1.48rem,2.2vw,2.15rem);line-height:1.14;letter-spacing:-.018em;white-space:normal}
+html:lang(ru) :is(.attribution-card,.stat-card,.signature-card,.lane-item,.ledger-row,.ledger-search,.stats-grid,.source-item,.question,.hero-actions,.evidence-tools,.start-chart,.section-head,.guide,.explorer-tools,.insights)>*{min-width:0}
+html:lang(ru) .ledger-row .pill{white-space:normal;text-align:center;text-transform:none;letter-spacing:0;line-height:1.35}
+html:lang(ru) .ledger-row .metric,html:lang(ru) .ledger-row .geo,html:lang(ru) .lane-item,html:lang(ru) .detail{overflow-wrap:anywhere}
+html:lang(ru) .lane-item .lane-value span{letter-spacing:0;text-transform:none}
+html:lang(ru) .stat-table{font-variant-numeric:tabular-nums}
+html:lang(ru) .stat-table th{letter-spacing:0;white-space:normal}
+html:lang(ru) :is(select,input){min-width:0;max-width:100%}
+html:lang(ru) .review .kicker{letter-spacing:.065em}
+html:lang(ru) .review p{text-wrap:pretty}
+html:lang(ru) .chart-footer,html:lang(ru) .page-controls{flex-wrap:wrap}
+html:lang(ru) .section-head.split p{max-width:51rem}
+html:lang(ru) .eyebrow{flex-wrap:wrap}
+html:lang(ru) .source-links{padding-left:1.15rem}
+html:lang(ru) .hero-actions{flex-wrap:wrap}
+@media(min-width:1091px){html:lang(ru) .ledger-row{grid-template-columns:minmax(0,1.08fr) minmax(0,1.2fr) minmax(0,2.25fr) minmax(0,1.4fr) 8.7rem}}
+@media(max-width:1240px) and (min-width:1091px){.topbar nav{gap:.82rem;font-size:.88rem}.topbar .brand small{font-size:.7rem}}
+@media(max-width:1090px){.topbar>.language-switch{position:absolute;top:12px;right:20px}.topbar .brand{max-width:calc(100% - 92px)}.topbar nav{width:100%;justify-content:flex-start;scrollbar-width:thin}.topbar nav a{flex-shrink:0}}
+@media(max-width:850px){html:lang(ru) .hero{grid-template-columns:minmax(0,1fr)}html:lang(ru) .hero .hero-copy{grid-row:1}html:lang(ru) .hero-banner-wrap{grid-row:2}html:lang(ru) .observatory-status{align-items:flex-start}html:lang(ru) .guide{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){html:lang(ru) .review .trail{gap:.85rem 1.05rem}html:lang(ru) .review h1{font-size:clamp(1.8rem,7vw,2.45rem)}html:lang(ru) .hero h1{font-size:clamp(2rem,8vw,2.65rem)}html:lang(ru) .hero .lede{line-height:1.48}html:lang(ru) .age-row{grid-template-columns:6.3rem 1fr 4.1rem}html:lang(ru) .country-row{grid-template-columns:4.8rem 1fr 3.6rem;font-size:.88rem}html:lang(ru) .ledger-row{grid-template-columns:minmax(0,1fr) minmax(0,6.8rem)}html:lang(ru) .ledger-row .pill{max-width:100%}html:lang(ru) .ledger-row .metric{max-width:7rem}html:lang(ru) .detail{padding:1.15rem}html:lang(ru) .topline{padding-right:1.85rem}}
+@media(max-width:460px){.topbar{padding-inline:14px}.topbar .brand{gap:8px;max-width:calc(100% - 76px)}.topbar .brand small{font-size:.65rem;letter-spacing:0}.topbar .brand strong{font-size:.86rem}.topbar>.language-switch{right:13px;font-size:.81rem;padding:.35rem .55rem}.topbar .brand-mark{width:32px;height:32px;flex-shrink:0}html:lang(ru) .ledger-search,html:lang(ru) .evidence-tools{grid-template-columns:minmax(0,1fr)}}
+@media print{.language-switch,.version-link{display:none!important}.guide article{break-inside:avoid}}
+.recovery-reading .recovery-updated{white-space:normal;max-width:22rem;line-height:1.45;letter-spacing:.01em;font-size:.92rem;color:#475c73}
+.recovery-reading>div{min-width:0}
+@media(min-width:851px){html:lang(ru) .hero h1{font-size:clamp(2.1rem,3.7vw,3.125rem)}}
+@media(max-width:850px){html:lang(ru) .observatory-status #statusEvidence{width:100%}}
+#threshold .section-head h2{color:#fff}
+#threshold .section-head .kicker{color:#afd8fb}
+#threshold .threshold-card small{font-size:.85rem;line-height:1.35}
+.recovery-divider span{color:#4c687f}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

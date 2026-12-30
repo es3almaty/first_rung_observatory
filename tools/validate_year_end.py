@@ -74,7 +74,7 @@ for name in ['release.json','data/evidence.csv','data/evidence.json','data/trend
     assert digest(audit+Path(name).name)==prior[name],name
 pdf = release['quarterly_pdf']
 assert digest(pdf)==prior[pdf]=='8e82b5876218de9951ac2ca0c032ccf82918a95807922e50db332beaa844b370'
-assert digest('november-2026-synthesis.html')==prior['november-2026-synthesis.html']
+assert hashlib.sha256(re.sub('<!--languages-->.*?<!--/languages-->','',read('november-2026-synthesis.html'),flags=re.S).encode('utf-8')).hexdigest()==prior['november-2026-synthesis.html']
 comp = doc('data/comparisons.json')
 uk = comp['england']
 same_csv('data/england_apprenticeships.csv',uk)
@@ -109,7 +109,7 @@ for a,b in [('Q2','Q3'),('Aug','Oct'),('Sep','Oct')]:
         u,v=gaps[name,a],gaps[name,b]
         if None not in (u,v):
             co['wider' if v>u else 'narrower' if v<u else 'unchanged']+=1
-    pairs[a+' to '+b]=dict(co)
+    pairs[a+' to '+b]={k: co[k] for k in ('wider','narrower','unchanged') if k in co}
 assert pairs['Q2 to Q3']==dict(wider=19,narrower=14,unchanged=2)
 assert pairs['Sep to Oct']==dict(wider=12,narrower=13,unchanged=3)
 
@@ -165,6 +165,7 @@ for name,p in pages.items():
         if link.netloc or link.scheme:
             continue
         dest=link.path or name
+        if dest.endswith('/'): dest+='index.html'
         if dest==report and save:
             continue
         assert (root/dest).is_file(),(dest,name)
@@ -173,7 +174,7 @@ for name,p in pages.items():
 roles=re.findall(r"'([\w-]+)':",js.split('const roles={')[1].split('};')[0])
 assert len(roles)==3 and set(roles)<=ids
 assert set(re.findall(r"\$\('#([\w-]+)'\)",js))<=pages['index.html'].ids
-assert len(ET.parse(root/'sitemap.xml').getroot())==3
+assert len(ET.parse(root/'sitemap.xml').getroot())==6
 subprocess.run(['node','--check',str(root/'app.js')],check=True)
 result=dict(release=release['release'],status='passed',observations=len(data),prior_preserved=len(base),
             added=len(new),source_labels=94,december_publications_or_versions=24,earlier_additions=10,

@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Первая ступень | First Rung Observatory</title>
+  <meta name="description" content="Как молодые люди находят первую работу и приобретают опыт. Данные по странам, исследования роли ИИ, занятости выпускников и обучения на рабочем месте.">
+  <link rel="canonical" href="https://firstrung.ewansimpson.org/ru/">
+  <meta property="og:site_name" content="First Rung Observatory">
+  <meta property="og:title" content="Первая ступень | Где получить первый опыт работы?">
+  <meta property="og:url" content="https://firstrung.ewansimpson.org/ru/">
+  <link rel="stylesheet" href="../styles.css?v=20261230">
+<link rel="alternate" hreflang="en" href="https://firstrung.ewansimpson.org/"><link rel="alternate" hreflang="ru" href="https://firstrung.ewansimpson.org/ru/"><link rel="alternate" hreflang="x-default" href="https://firstrung.ewansimpson.org/"><link rel="stylesheet" href="../languages.css?v=20261230ru1"><script defer src="../languages.js?v=20261230ru1"></script></head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#overview" aria-label="Первая ступень, главная страница">
+      <span class="brand-mark">FR</span>
+      <span><strong>First Rung Observatory</strong><small>Первая работа · Обучение · ИИ</small></span>
+    </a>
+
+    <nav aria-label="Главные разделы">
+      <a href="#year-end">Итоги года</a><a href="#international">Страны</a><a href="#trends">Динамика</a>
+      <a href="#recovery">Британия</a><a href="#attribution">Роль ИИ</a><a href="#evidence">Данные</a>
+      <a href="#sources">Источники</a><a href="#archive">Архив</a>
+    </nav>
+  <a class="language-switch" lang="en" hreflang="en" href="../" aria-label="English version">English</a></header>
+  <main>
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>Итоги года</span><span>30 декабря 2026 года</span></div>
+        <h1>Где получить первый опыт работы?</h1>
+        <p class="lede">В Англии выросло число начатых программ ученичества. В Великобритании снизилась молодёжная безработица. Стало ли проще найти первую работу? «Первая ступень» исследует, кого работодатели принимают на оплачиваемые должности, чему учат новичков и что меняется с внедрением ИИ.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="december-2026-synthesis.html">Читать обзор за год</a>
+          <a class="btn" href="#evidence" data-release="new">34 новые записи</a>
+        </div>
+      </div>
+      <div class="hero-banner-wrap"><img class="hero-banner" width="800" height="450" src="steps.svg" alt="Англия, 2025/26 учебный год. До 25 лет начато на 1 290 программ ученичества меньше, от 25 лет на 26 210 больше. Общий прирост за год составил 24 920."></div>
+      <div class="observatory-status"><span id="statusEvidence">130 наблюдений</span>
+       <a href="#briefing">О чём бюллетень</a><a href="../data/evidence.csv" download class="original-file" hreflang="en" title="Оригинал на английском языке">Реестр (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../data/evidence.json" download class="original-file" hreflang="en" title="Оригинал на английском языке">Реестр (JSON)<span class="file-lang" aria-label="на английском языке">EN</span></a>
+       <a href="../downloads/first-rung-quarterly-november-2026.pdf" download class="original-file" hreflang="en" title="Оригинал на английском языке">Ноябрьский бюллетень (PDF)<span class="file-lang" aria-label="на английском языке">EN</span></a>
+       <a href="#method">Методика</a>
+      </div>
+    </section>
+    <section class="section lead-study" id="year-end">
+      <div class="story">
+        <div class="kicker">Англия / Ученичество</div>
+        <h2>Сколько из этих мест досталось новичкам?</h2>
+        <p>В 2025/26 учебном году в Англии зарегистрировали 378 420 случаев начала обучения по программам ученичества, на 7% больше, чем годом ранее. В возрасте от 25 лет их число выросло на 26 210. Среди тех, кому ещё нет 25, оно сократилось на 1 290.</p>
+        <p>Если брать только случаи с известным стажем, 47,5% учеников уже работали у того же работодателя больше года. Сколько человек благодаря программе впервые получили оплачиваемую работу?</p>
+        <p class="byline"><a href="https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2025-26" target="_blank" rel="noopener">Министерство образования Англии · 10 декабря 2026 г.</a></p>
+      </div>
+      <div class="start-chart">
+       <div class="chart-top"><h3>Изменение по возрастным группам</h3>
+       <label>Сравнить 2025/26 с <select id="compareStart"><option value="7">2024/25</option><option value="0">2017/18</option></select></label></div>
+       <div id="ageBars" aria-live="polite"></div>
+       <div class="chart-footer"><span>Англия · Начало обучения</span><a href="../data/england_apprenticeships.csv" download class="original-file" hreflang="en" title="Оригинал на английском языке">За девять лет (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a></div>
+       <details class="numbers"><summary>Начатые программы по возрастам</summary><div id="startTable" class="table-scroll"></div></details>
+      </div>
+    </section>
+    <section id="december" class="section yearread">
+      <div class="section-head split"><div><span class="kicker">Данные декабря</span><h2>Что изменилось в нашей оценке?</h2></div><p>У нас больше свидетельств того, что молодым людям трудно найти первую работу. Между странами и профессиями есть серьёзные различия. Данных достаточно, чтобы обосновать сохранение оплачиваемой практики. Долю потерь рабочих мест, вызванных ИИ, пока оценить нельзя.</p></div>
+      <div class="insights">
+       <article><span>Канада / Уровень занятости</span><h3>Молодёжь отстаёт</h3><p>С ноября 2025 по ноябрь 2026 года доля работающих среди 15–24-летних снизилась на 1,1 процентного пункта. В возрасте 25–54 лет она выросла на 0,3 пункта. В обоих случаях долю рассчитывают от численности соответствующей возрастной группы.</p><a href="#evidence" data-entry="canada-lfs-nov2026">Посмотреть данные по Канаде</a></article>
+       <article><span>США / Данные об оплате труда</span><h3>Снижение затронуло все пять групп профессий</h3><p>В ноябре занятость 22–25-летних в выборке ADP сократилась на 3,1% за год. Спад затронул и профессии с низкой применимостью ИИ. Отдельное исследование не выявило значимого относительного скачка безработицы среди молодых выпускников летом.</p><a href="#trends">Динамика занятости</a><a href="#evidence" data-entry="fairlie-wu-graduates-2026">Исследование выпускников</a></article>
+       <article><span>Сингапур / Опрос работодателей</span><h3>Вакансий меньше, но часть компаний ждёт роста</h3><p>С июня по сентябрь число вакансий для молодых выпускников среди специалистов, руководителей и технических работников упало с 31 700 до 30 000. Среди применяющих ИИ компаний 30,9% ждут роста спроса на новичков в ближайшие три года, 14,8% ожидают снижения.</p><a href="#evidence" data-entry="mom-sg-employers-ai-2026q3">Результаты опроса</a></article>
+      </div>
+      <div class="question"><h3>Вопросы к работодателям на 2027 год</h3><p>Для скольких людей работа у вас стала первой оплачиваемой работой? Кто их обучал и что они смогли делать самостоятельно через год? Если программа теперь выполняет задания, на которых прежде учились новички, что пришло им на смену и кто оплачивает время наставника?</p></div>
+      <details class="checks"><summary>Какие выводы потребовали оговорок и что не вошло в реестр</summary><div id="checks"></div></details>
+    </section>
+    <section class="section" id="international">
+     <div class="section-head split"><div><span class="kicker">Сравнение стран / ОЭСР</span><h2>Улучшается ли положение молодёжи?</h2></div>
+     <p>Сравните безработицу в возрасте 15–24 лет и от 25 лет в одной стране. Разрыв может сократиться и при росте безработицы у старшей группы. Поэтому важно видеть оба показателя.</p></div>
+     <div class="explorer">
+      <div class="explorer-tools">
+       <label>Страна или группа стран<select id="area"></select></label>
+       <label>Период 2026 года<select id="window"><option value="0">II и III кварталы</option><option value="1">Август и октябрь</option><option value="2">Сентябрь и октябрь</option></select></label>
+       <p>Уровень безработицы в процентах от рабочей силы каждой возрастной группы</p>
+      </div>
+      <div class="explore-body"><div id="countryChart" aria-live="polite"></div><div id="countryRead" aria-live="polite"></div></div>
+      <details class="numbers"><summary>Сравнить все страны за выбранный период</summary><div class="table-scroll" id="allCountries"></div></details>
+      <div class="chart-footer"><span><a href="https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf#page=7" target="_blank" rel="noopener">ОЭСР · Таблица 4 · 10 декабря 2026 г.</a> · Разрыв в процентных пунктах</span><a href="../data/oecd_age_gaps.csv" download class="original-file" hreflang="en" title="Оригинал на английском языке">Данные по странам (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a></div>
+     </div>
+     <p class="era-note">В таблице все 38 стран ОЭСР и четыре сводных показателя. В подсчёт стран входят только полные пары с сезонной поправкой. Израиль публикует здесь данные без поправки. Чили, Коста-Рика и Великобритания используют скользящие кварталы. Для Бельгии и Словении в каждом месяце повторяется квартальная оценка по молодёжи. Расчёты основаны на значениях, округлённых до десятых. Статистическую значимость различий не проверяли.</p>
+    </section>
+    <section class="section pulse" id="trends">
+      <div class="section-head split">
+        <div><span class="kicker">Динамика показателей · Проверено 30 декабря 2026 года</span><h2>Как меняется положение новичков</h2></div>
+        <p>Положение выпускников в США, занятость молодёжи по профессиям и спрос на труд в Великобритании измеряются по-разному. Для каждого графика указаны период наблюдения и дата публикации. Можно посмотреть и более ранние оценки.</p>
+      </div>
+      <div class="signature-grid">
+        <article class="signature-card fed-feature">
+          <div class="signature-topline"><div><span class="micro">США · III квартал 2026 года</span><h3>Недавние выпускники вузов</h3></div><span class="evidence-role">Результаты</span></div>
+          <div class="fed-feature-metrics">
+            <div class="fed-feature-metric"><b id="fedUnemp">5,2%</b><span>безработица</span><small id="fedUnempMove"></small></div>
+            <div class="fed-feature-metric"><b id="fedUnder">42,5%</b><span>работа без требования диплома</span><small id="fedUnderMove"></small></div>
+          </div>
+          <label class="chart-control">Показатель <select id="fedMeasure"><option value="Unemployment">Безработица</option><option value="Underemployment">Работа, обычно не требующая диплома</option></select></label>
+          <svg id="fedChart" class="stat-chart" viewbox="0 0 560 240" role="img" aria-label="Занятость недавних выпускников"></svg>
+          <p id="fedChartDetail" class="point-detail" aria-live="polite"></p>
+          <p id="fedNote" class="signature-note"></p>
+          <details class="data-detail"><summary>Данные, определения и пересмотры</summary><div id="fedTable"></div><p id="fedRevision"></p><p>Первоначальные данные</p><div id="fedArchiveTable"></div></details>
+          <div class="signature-footer"><span>ФРБ Нью-Йорка · 2 ноября 2026 г.</span><a id="fedSource" target="_blank" rel="noopener">Первоисточник</a></div>
+        </article>
+        <article class="signature-card adp-feature">
+          <div class="signature-topline"><div><span class="micro">США · Изменение за год к ноябрю 2026 г.</span><h3>Занятость в возрасте 22–25 лет</h3></div><span class="evidence-role ai">Применимость ИИ</span></div>
+          <div class="fed-feature-metrics"><div class="fed-feature-metric"><b id="adpHigh">−4,2%</b><span>высокая применимость ИИ</span></div><div class="fed-feature-metric"><b id="adpLow">−1,3%</b><span>наименьшая применимость ИИ</span></div></div>
+          <div class="chart-legend"><span class="legend-high">Высокая применимость ИИ</span><span class="legend-low">Наименьшая применимость ИИ</span></div>
+          <svg id="adpChart" class="stat-chart" viewbox="0 0 560 240" role="img" aria-label="Изменение за год в группах профессий, возраст 22–25 лет"></svg>
+          <p id="adpChartDetail" class="point-detail" aria-live="polite"></p>
+          <p id="adpNote" class="signature-note"></p>
+          <details class="data-detail"><summary>Данные по выпускам</summary><div id="adpTable"></div><p id="adpVintage"></p><p>Выборка ADP по частным компаниям США, возраст 22–25 лет. В исследовании Стэнфорда ниже используются связанные данные.</p></details>
+          <div class="signature-footer"><span>ADP и Стэнфорд · 17 декабря 2026 г.</span><a id="adpSource" target="_blank" rel="noopener">Первоисточник</a></div>
+        </article>
+      </div>
+      <details class="historical-panel" id="stanfordCard">
+        <summary>Стэнфорд · Отставание от расчётного уровня выросло с 15% до 19% к июню 2026 года</summary>
+        <div class="historical-body"><span class="micro">Отдельный показатель · Исследование за август 2026 г.</span><h3>Накопленное отставание от расчётной траектории</h3>
+        <div class="stanford-feature-metric"><span id="stanfordStart">15%</span><i>→</i><b id="stanfordEnd">19%</b></div>
+        <p id="stanfordNote"></p><div id="stanfordTable"></div><p>Более позднюю сопоставимую оценку подтвердить не удалось. Годовые изменения занятости по данным ADP нельзя добавлять к этому ряду.</p><a id="stanfordSource" target="_blank" rel="noopener">Исследование Стэнфордского университета</a></div>
+      </details>
+      <article class="context-strip">
+        <div class="context-copy"><span class="micro">Рынок труда в целом · Великобритания</span><h3 id="ukVacTitle">Вакансии в Великобритании</h3>
+          <p><strong id="ukVacLatest">704 тыс.</strong> за период <span id="ukVacPeriod">сентябрь–ноябрь 2026 г.</span> · <span id="ukVacDelta">−3,7% за год</span></p>
+          <p id="ukVacNote"></p><a id="ukVacSource" target="_blank" rel="noopener">ONS · Ряд AP2Y</a>
+        </div>
+        <div class="context-chart-wrap">
+          <label class="chart-control">Версия данных <select id="ukVintage"><option value="current">AP2Y от 15 декабря 2026 г.</option><option value="nov">AP2Y от 17 ноября 2026 г.</option><option value="archive">Августовский график</option></select></label>
+          <p id="ukVintageCaption" class="chart-caption"></p>
+          <svg id="ukVacChart" class="stat-chart" viewbox="0 0 560 240" role="img" aria-label="Вакансии в Великобритании, тыс."></svg>
+          <p id="ukChartDetail" class="point-detail" aria-live="polite"></p>
+        </div>
+      </article>
+      <details class="data-detail"><summary>Вакансии в Великобритании, пересмотры и расхождения</summary><p id="ukRevision"></p><div id="ukTable"></div><p>В ряду AP2Y каждый трёхмесячный период обозначен средним месяцем. Соседние периоды перекрываются. Последняя оценка предварительная. Вертикальная ось дана в тысячах и начинается выше нуля.</p></details>
+      <div class="reading-strip"><span class="micro">Что видно сейчас</span><p>Среди выпускников в США безработица снизилась, но выросла доля работающих на должностях, обычно не требующих диплома. В ноябре занятость 22–25-летних снизилась во всех пяти группах профессий. В Великобритании спрос на труд оставался слабым. Первый наём здесь отдельно не выделен.</p></div>
+      <div class="hero-actions" aria-label="Скачать ряды данных"><a class="btn original-file" href="../data/trends.csv" download hreflang="en" title="Оригинал на английском языке">Данные по выпускам (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a><a class="btn original-file" href="../data/trend_revisions.csv" download hreflang="en" title="Оригинал на английском языке">Пересмотры (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a><a class="btn original-file" href="../data/trends.json" hreflang="en" title="Оригинал на английском языке">Данные (JSON)<span class="file-lang" aria-label="на английском языке">EN</span></a><a class="btn original-file" href="../YEAR_END_2026.md" hreflang="en" title="Оригинал на английском языке">Методика расчётов<span class="file-lang" aria-label="на английском языке">EN</span></a></div>
+      <details class="data-detail"><summary>Первоисточники статистических данных</summary><div id="statSources"></div><a href="../STATISTICAL_UPDATE_SOURCES.json" class="original-file" hreflang="en" title="Оригинал на английском языке">Реестр источников (JSON)<span class="file-lang" aria-label="на английском языке">EN</span></a></details>
+    </section>
+
+    <section class="section recovery" id="recovery">
+      <div class="section-head split">
+        <div><span class="kicker">Восстановление рынка труда</span><h2>Успевает ли наём новичков за рынком в целом?</h2></div>
+        <p>Ряд британских показателей улучшился, хотя в сообщениях о найме преобладают плохие новости. В двух колонках собраны разные свидетельства. Рассчитывать разрыв можно только для сопоставимых определений, источников и периодов.</p>
+      </div>
+      <div class="recovery-reading">
+        <div><span class="micro">Великобритания · Проверено 30 декабря 2026 года</span><h3 id="recoveryReading">Загрузка данных…</h3></div>
+        <div class="recovery-updated" id="recoveryUpdated"></div>
+      </div>
+      <div class="recovery-lanes">
+        <div class="recovery-lane">
+          <div class="lane-head"><span>01</span><div><b>Рынок труда в целом</b><small>Стабилизируется ли наём?</small></div></div>
+          <div id="broadMarketLane" class="lane-items"></div>
+        </div>
+        <div class="recovery-divider"><span>Сравнение</span></div>
+        <div class="recovery-lane first-rung-lane">
+          <div class="lane-head"><span>02</span><div><b>Первая работа</b><small>Открываются ли возможности для выпускников и новичков?</small></div></div>
+          <div id="firstRungLane" class="lane-items"></div>
+        </div>
+      </div>
+      <p id="recoveryLimit" class="monitor-limit"></p><p id="recoveryRequirement" class="monitor-limit"></p>
+      <details class="historical-panel"><summary>Оценка на август 2026 года и исходные показатели</summary><div class="historical-body"><p id="recoveryHistoryReading"></p><div id="recoveryHistory"></div><a href="../audit/2026-12-02/baseline_recovery.json" class="original-file" hreflang="en" title="Оригинал на английском языке">Августовские данные (JSON)<span class="file-lang" aria-label="на английском языке">EN</span></a> · <a href="../audit/2026-12-30/baseline_recovery.json" class="original-file" hreflang="en" title="Оригинал на английском языке">Версия от 2 декабря (JSON)<span class="file-lang" aria-label="на английском языке">EN</span></a></div></details>
+      <div class="falsification-strip">
+        <article><span>Если</span><h3>Общий наём растёт, а у новичков по-прежнему мало возможностей</h3><p>Вероятнее, что препятствия на входе носят структурный характер.</p><b>В пользу структурных причин</b></article>
+        <article><span>Если</span><h3>Наём начинающих восстанавливается вместе с рынком</h3><p>Больше оснований связать спад с экономическим циклом. Роль ИИ придётся переоценить.</p><b>В пользу циклических причин</b></article>
+        <article><span>Если</span><h3>Связь с ИИ сохраняется после учёта организации труда</h3><p>Если разрыв между возрастами в зависимости от применимости ИИ повторяется и после учёта удалённой работы, доводы в пользу влияния ИИ становятся весомее.</p><b>Больше оснований изучать роль ИИ</b></article>
+      </div>
+    </section>
+
+    <section class="section attribution" id="attribution">
+      <div class="section-head split">
+        <div><span class="kicker">Проверка причин</span><h2>Что можно связать с ИИ?</h2></div>
+        <p>В Швейцарии сопоставили профессии внутри отраслей. В США выпускников сравнили с другими группами работников. Ещё одно исследование показывает, как новички учатся у коллег. Эти работы отвечают на разные вопросы.</p>
+      </div>
+      <div class="attribution-grid" id="attributionGrid"></div>
+      <div class="attribution-synthesis">
+        <span>Что видно сейчас</span>
+        <p>ИИ может изменить и критерии найма, и задания для новичков. Так же могут действовать удалённая работа, слабый спрос и затраты на наставничество. Нужно проследить, какой инструмент компания внедрила, какие задачи перераспределила и как после этого изменила наём или обучение.</p>
+      </div>
+    </section>
+
+    <section class="section threshold" id="threshold">
+      <div class="section-head split">
+        <div>
+          <span class="kicker">Когда пора действовать</span>
+          <h2>Достаточно ли оснований для действий?</h2>
+        </div>
+        <p>Когда стоит вмешаться работодателю, учебному заведению или государству? В пользу сохранения доступа к первой оплачиваемой работе сегодня больше данных, чем в пользу какого-либо одного объяснения спада.</p>
+      </div>
+      <div class="threshold-track">
+        <div class="threshold-line"></div>
+        <article class="threshold-card met">
+          <span class="status-dot"></span><b>01 · Ухудшение</b>
+          <h3>Результаты неоднородны</h3><p>В Канаде доля работающих среди молодёжи за год упала. В Великобритании число наёмных работников младше 25 лет выросло. Важны оба результата.</p>
+          <small>Есть признаки ухудшения</small>
+        </article>
+        <article class="threshold-card partial">
+          <span class="status-dot"></span><b>02 · Механизм</b>
+          <h3>Возможны разные сценарии</h3><p>ИИ, удалённая работа, отбор кандидатов и организация обучения могут как облегчить, так и затруднить приобретение опыта. Мы пока не знаем, что перевешивает.</p>
+          <small>Объяснение правдоподобно</small>
+        </article>
+        <article class="threshold-card partial">
+          <span class="status-dot"></span><b>03 · Другие причины</b>
+          <h3>Вклад факторов не установлен</h3><p>Одновременно меняются спрос, состав отраслей, удалённая работа и технологии. По набору задач профессии трудно судить о внедрении ИИ в конкретной компании.</p>
+          <small>Важно учитывать</small>
+        </article>
+        <article class="threshold-card partial">
+          <span class="status-dot"></span><b>04 · Цена ожидания</b>
+          <h3>Практику легко потерять</h3><p>Возможностей учиться может стать меньше и без громких увольнений. ИИ способен улучшить обратную связь. Проверять нужно оба предположения.</p>
+          <small>Объяснение правдоподобно</small>
+        </article>
+      </div>
+      <p class="threshold-caption">По нашей оценке, имеющихся данных достаточно, чтобы сохранять оплачиваемые пути в профессию. Какая доля упущенных возможностей связана с ИИ, пока неизвестно.</p>
+    </section>
+
+    <section class="section ladder" id="ladder">
+      <div class="section-head split">
+        <div><span class="kicker">Профессиональное развитие</span><h2>Как новичок становится специалистом</h2></div>
+        <p>На первой работе человек приносит пользу работодателю и сам приобретает опыт. Сохранится ли эта возможность, когда обязанности перераспределят?</p>
+      </div>
+      <div class="ladder-wrap">
+        <div class="ladder-stage normal"><b>Образование</b><span>знания и навыки</span></div>
+        <div class="ladder-arrow">→</div>
+        <div class="ladder-stage pressure"><b>Первая работа</b><span>риск нехватки задач и общения с коллегами</span><em>↓</em></div>
+        <div class="ladder-arrow">→</div>
+        <div class="ladder-stage normal"><b>Развитие</b><span>наставничество и практика</span></div>
+        <div class="ladder-arrow">→</div>
+        <div class="ladder-stage normal"><b>Специалист</b><span>опыт и самостоятельные решения</span></div>
+        <div class="ladder-arrow">→</div>
+        <div class="ladder-stage strong"><b>Эксперт</b><span>профессиональное суждение и ИИ</span></div>
+      </div>
+      <div class="ladder-callout"><span>Что показывают эксперименты</span><p>В Германии ИИ помог учащимся ИТ-специальностей справиться с незнакомыми заданиями. В США младшие юристы в среднем не стали лучше проверять документы самостоятельно. Где новички смогут практиковаться, получать обратную связь и учиться принимать решения?</p><p><a href="#evidence" data-entry="brosch-apprentices-2026">Будущие ИТ-специалисты</a> · <a href="#evidence" data-entry="autor-patent-lawyers-2026">Патентные юристы</a></p></div>
+    </section>
+
+    <section class="section evidence" id="evidence">
+      <div class="section-head split">
+        <div><span class="kicker">Реестр исследований и данных</span><h2>Что показывают источники</h2></div>
+        <p>К 96 прежним наблюдениям добавились 34. Из них 24 относятся к декабрьским публикациям или редакциям, ещё 10 к более ранним работам. Одни и те же опросы и административные данные могут использоваться в нескольких исследованиях. Откройте запись, чтобы увидеть результаты, ограничения и ссылки.</p>
+      </div>
+      <p class="language-note">Результаты и ограничения всех 130 наблюдений изложены по-русски. Имена авторов и названия организаций сохранены для поиска. Первоисточники открываются на языке публикации. Файлы с пометкой EN, включая выгрузку вашей выборки, содержат исходные данные на английском языке.</p><div class="ledger-search">
+      <label>Поиск по реестру<input id="query" type="search" placeholder="Страна, автор или тема на русском или английском"></label>
+      <label>Выпуск<select id="edition"><option value="all">Все наблюдения</option><option value="new">Добавлено в декабре</option><option value="dec">Публикации и версии декабря</option><option value="earlier">Ранние работы, добавленные в декабре</option><option value="prior">Прежние 96 записей</option></select></label>
+      <button id="exportSelection" class="btn" type="button">Скачать выборку (CSV, EN)</button>
+      </div><div class="evidence-tools">
+        <label>Страна или охват<select id="geoFilter"><option value="all">Все страны и группы</option></select></label>
+        <label>Тип данных<select id="streamFilter"><option value="all">Все типы</option></select></label>
+        <label>Характер результата<select id="signalFilter"><option value="all">Все результаты</option><option value="strain">Ухудшение</option><option value="ai-signal">Связь с ИИ</option><option value="mixed">Неоднозначно</option><option value="context">Контекст</option><option value="recovery">Восстановление</option><option value="mechanism">Механизм</option></select></label>
+        <label>Изучается ли ИИ<select id="aiFilter"><option value="all">Все</option><option value="Yes">Да</option><option value="Mixed">Частично</option><option value="No">Нет</option></select></label>
+        <button id="resetFilters" class="btn small">Сбросить</button>
+      </div>
+      <div class="evidence-meta"><span id="evidenceCount" role="status">Загрузка…</span><span>Выберите запись, чтобы увидеть сравнение, оговорки и источник.</span></div>
+      <div class="ledger" id="ledger"></div>
+      <div class="page-controls"><button id="prevPage" class="btn">Назад</button><span id="pageNumber"></span><button class="btn" id="nextPage">Далее</button></div>
+      <div class="byline downloads"><a href="../data/evidence.csv" download class="original-file" hreflang="en" title="Оригинал на английском языке">Все 130 записей (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../data/evidence.json" download class="original-file" hreflang="en" title="Оригинал на английском языке">Все 130 записей (JSON)<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../data/december_2026_additions.csv" download class="original-file" hreflang="en" title="Оригинал на английском языке">34 новые записи (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../data/december_2026_metadata.json" download class="original-file" hreflang="en" title="Оригинал на английском языке">Методика и источники (JSON)<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../DECEMBER_2026_RECONCILIATION.csv" download class="original-file" hreflang="en" title="Оригинал на английском языке">Решения по материалам (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a></div>
+    </section>
+
+    <section class="section sources" id="sources">
+      <div class="section-head split">
+        <div><span class="kicker">Реестр источников</span><h2>На чём основан анализ</h2></div>
+        <p>Мы добавляем источники, когда они расширяют охват, повышают сопоставимость или качество данных. Одному исследованию могут соответствовать несколько записей. Количество названий источников и наблюдений не равно числу независимых проверок.</p>
+      </div>
+      <div class="source-summary" id="sourceSummary"></div>
+      <details class="numbers"><summary>Все источники по издателям и исследовательским группам</summary><div class="source-list" id="sourceList"></div></details>
+    </section>
+
+    <section class="section method" id="method">
+      <div class="section-head split">
+        <div><span class="kicker">Методика</span><h2>Как работает «Первая ступень»</h2></div>
+        <p>Мы сохраняем источники, прежние версии данных и обоснования редакционных решений. Охват избирательный. Пустой раздел может означать лишь, что сопоставимых данных пока нет.</p>
+      </div>
+      <div class="method-grid">
+        <article><span>01</span><h3>Следим за обновлениями</h3><p>Проверяем сведения о доступе к работе, организации труда, применении ИИ и решениях работодателей. Отдельно ищем исследования о том, как новички приобретают опыт.</p></article>
+        <article><span>02</span><h3>Проверяем перед публикацией</h3><p>Уточняем выборку, период, базу сравнения, поправки и ограничения метода. Комментарий и исходное исследование учитываем раздельно.</p></article>
+        <article><span>03</span><h3>Различаем типы данных</h3><p>К первой категории относим официальные и административные данные, ко второй сведения отраслей и платформ, к третьей исследования и обзоры. Категория указывает на происхождение материала.</p></article>
+        <article><span>04</span><h3>Сохраняем ссылки и даты</h3><p>Указываем источник, дату, сравнение и ограничения. Проверяем, какие ещё изменения могли совпасть с применением ИИ.</p></article>
+        <article><span>05</span><h3>Ищем опровергающие данные</h3><p>Учитываем и улучшения. Без них невозможно проверить, сохраняются ли трудности новичков при восстановлении общего спроса на труд.</p></article>
+        <article><span>06</span><h3>Разделяем выводы и решения</h3><p>Отличаем наблюдения от объяснений. Сохранять доступ к оплачиваемой практике можно и до того, как удастся оценить вклад каждого фактора.</p></article>
+      </div>
+      <p class="method-note">Выводы зависят от местных условий. Решение поддерживать доступ к первой работе отражает нашу оценку имеющихся данных. Ситуация различается между странами, отраслями и возрастными группами.</p>
+    <p class="byline downloads"><a href="../YEAR_END_2026.md" class="original-file" hreflang="en" title="Оригинал на английском языке">Описание выпуска и расчёты<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../YEAR_END_VALIDATION.json" class="original-file" hreflang="en" title="Оригинал на английском языке">Результаты проверки<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../data/december_review.json" class="original-file" hreflang="en" title="Оригинал на английском языке">Редакционные примечания<span class="file-lang" aria-label="на английском языке">EN</span></a></p></section>
+<section id="briefing" class="section briefing">
+<div class="section-head split"><div><span class="kicker">Бюллетень № 1 · Ноябрь 2026 года</span><h2>О чём первый выпуск</h2>
+</div><p>Выпуск Signals Without Certainty посвящён тому, как молодые люди переходят от учёбы к работе. Ниже можно прочитать краткое содержание на русском языке. В оригинале на 17 страницах есть графики, комментарии автора и ссылки на исследования.</p></div>
+<div class="guide">
+<article><span>Стр. 2–6</span><h3>Кому достаются новые места?</h3><p>Рост общей занятости может сочетаться с сокращением найма новичков. Вакансия инженера по ИИ с требованием пяти лет стажа мало поможет вчерашнему выпускнику. Важно знать, сколько людей компания приняла на первую оплачиваемую работу.</p></article>
+<article><span>Стр. 7–11</span><h3>Кто учит начинающих?</h3><p>Применимость ИИ к задачам профессии ещё не означает внедрения в компании. ИИ может давать подсказки или забирать задания, на которых раньше учились. Обучение требует времени опытных коллег. Его стоимость стоит учитывать при изменении работы.</p></article>
+<article><span>Стр. 12–13</span><h3>Что заложено в прогноз?</h3><p>В США прогноз занятости до 2035 года и классификация 831 профессии по применимости ИИ выпущены отдельно. Категория применимости не показывает вероятность автоматизации или число рабочих мест, которые исчезнут.</p></article>
+<article><span>Стр. 14–17</span><h3>Что может изменить выводы?</h3><p>Если набор новичков восстановится вместе с остальным рынком, объяснение через экономический цикл станет убедительнее. Если отставание сохранится, стоит выяснить, что изменилось в отборе, обязанностях и практике наставничества. На последних двух страницах приведены источники.</p></article>
+</div><div class="hero-actions"><a class="btn primary" href="../downloads/first-rung-quarterly-november-2026.pdf" download hreflang="en">Скачать оригинал (PDF, 17 стр., EN)</a><a class="btn" href="november-2026-synthesis.html">Ноябрьский обзор на русском</a></div>
+<details class="numbers"><summary>Какие файлы стоит скачать?</summary>
+<p>В реестре CSV одна строка соответствует одному наблюдению. Вы можете отобрать записи по-русски и выгрузить выбранные строки на английском. JSON содержит те же записи в формате для программной обработки. В таблицах по странам и ученичеству приведены числа, по которым построены графики.</p>
+<p>В сведениях о декабрьских материалах указаны выборка, период, метод и ограничения. Журнал пересмотров позволяет отделить исправления старых данных от новых наблюдений. Файл проверки фиксирует результаты сверки расчётов, ссылок и версий.</p>
+<div class="byline downloads"><a href="#evidence">Выбрать записи</a><a href="#international">Данные ОЭСР</a><a href="#trends">Графики и пересмотры</a><a href="#method">Методика</a></div></details>
+</section><section class="section" id="archive"><div class="section-head"><span class="kicker">История публикаций</span><h2>Предыдущие выпуски</h2>
+<p>В архиве сохранены выводы на дату публикации каждого материала. Актуальные оценки см. выше, историю исправлений можно проследить в таблице пересмотров.</p></div>
+<div class="byline downloads"><a href="november-2026-synthesis.html">Ноябрьский обзор</a><a href="../downloads/first-rung-quarterly-november-2026.pdf" download class="original-file" hreflang="en" title="Оригинал на английском языке">Бюллетень за ноябрь (PDF)<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../audit/2026-12-30/baseline_evidence.csv" download class="original-file" hreflang="en" title="Оригинал на английском языке">Предыдущий реестр (CSV)<span class="file-lang" aria-label="на английском языке">EN</span></a><a href="../audit/2026-12-30/baseline_trends.json" download class="original-file" hreflang="en" title="Оригинал на английском языке">Данные на 2 декабря (JSON)<span class="file-lang" aria-label="на английском языке">EN</span></a></div>
+<details id="previous" class="numbers"><summary>Открыть августовскую оценку и обновления за октябрь и ноябрь</summary><!-- CONSOLIDATED_NOV2026_BEGIN -->
+<section class="section research-update november-update" id="november-consolidated" aria-labelledby="consolidated-headline">
+<div class="section-head split"><div><span class="kicker">30 ноября 2026 года · Сводное обновление</span><h2 id="consolidated-headline">Как получить работу, научиться и продвинуться дальше</h2></div><p>В рамках инициативы First Rung Compact мы изучили доступ к работе и способы его улучшить. К 76 записям добавили 20 наблюдений из 17 групп источников. Семь наблюдений относятся к ноябрьским публикациям, 13 к более ранним. Они не представляют собой независимые проверки влияния ИИ.</p></div>
+<div class="research-update-grid"><article class="research-update-card"><span class="micro">Расчётный сценарий</span><strong class="research-metric">≈1,5 млн</strong><h3>Отставание от прежней траектории роста</h3><p>Burning Glass сопоставляет занятость в офисных отраслях с продолжением роста 2005–2019 годов. В расчёт входят все возрасты. Причины расхождения остаются открытым вопросом.</p><a href="https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf" target="_blank" rel="noopener">Первоисточник</a></article><article class="research-update-card"><span class="micro">Объявления о работе</span><strong class="research-metric">+19,2% / ≈−4%</strong><h3>Разрыв в спросе растёт</h3><p>С января 2025 по сентябрь 2026 года на Indeed стало больше объявлений для старших специалистов и меньше для начинающих и среднего звена. Число объявлений не показывает, сколько человек наняли.</p><a href="https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/" target="_blank" rel="noopener">Первоисточник</a></article><article class="research-update-card"><span class="micro">Уточнение источника</span><strong class="research-metric">98 / 232</strong><h3>У двух перечней разные критерии</h3><p>На сайте Burning Glass описано 98 вариантов перехода. В PDF из 2 741 перехода выделено 232 с устойчивым ростом популярности. Цифры относятся к разным перечням.</p><a href="https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf" target="_blank" rel="noopener">Первоисточник</a></article><article class="research-update-card"><span class="micro">Меры государственной политики</span><strong class="research-metric">17 ноября</strong><h3>Как проверить предложения по поддержке молодёжи</h3><p>В докладе Милберна предлагается координировать работу служб поддержки. Расширение Jobs Guarantee предусматривает оплачиваемые места, но долгосрочных результатов пока нет.</p><a href="https://www.gov.uk/government/publications/from-a-welfare-state-to-a-working-state-a-new-settlement-for-the-next-generation" target="_blank" rel="noopener">Первоисточник</a></article><article class="research-update-card"><span class="micro">Оценка программ</span><strong class="research-metric">Семь лет наблюдения</strong><h3>Что происходит после практики?</h3><p>Экспериментальная оценка Year Up показала устойчивый прирост заработков. В других программах результаты отличаются. Важно учитывать и возможное вытеснение остальных соискателей.</p><a href="https://acf.gov/sites/default/files/documents/opre/year%20up%20long-term%20impact%20report_apr2022.pdf" target="_blank" rel="noopener">Первоисточник</a></article><article class="research-update-card"><span class="micro">Организация труда</span><strong class="research-metric">Профессиональный рост</strong><h3>Чему учится новичок?</h3><p>В службе поддержки ИИ оказался особенно полезен менее опытным сотрудникам. Долгосрочный результат зависит и от того, какие задания, помощь и ответственность они получают.</p><a href="https://doi.org/10.1093/qje/qjae044" target="_blank" rel="noopener">Первоисточник</a></article></div>
+<div class="research-update-caution"><div><span class="micro">Вывод редакции</span><h3>Финансировать доступ к работе и отслеживать дальнейший рост</h3></div><p>Трудности с первой работой оправдывают меры, результаты которых можно проверить. Вклад ИИ остаётся неопределённым. Предложения First Rung Compact ещё требуют оценки.</p><a href="november-2026-synthesis.html">Читать полный обзор</a></div>
+<p class="research-update-freshness">Даты публикаций указаны отдельно от периодов наблюдения. <a href="../NOVEMBER_2026_CONSOLIDATED_RECONCILIATION.csv" download class="original-file" hreflang="en" title="Оригинал на английском языке">Сверка записей<span class="file-lang" aria-label="на английском языке">EN</span></a> · <a href="../NOVEMBER_2026_CONSOLIDATED_SOURCE_MANIFEST.json" download class="original-file" hreflang="en" title="Оригинал на английском языке">Реестр источников<span class="file-lang" aria-label="на английском языке">EN</span></a> · <a href="../data/november_2026_metadata.json" download class="original-file" hreflang="en" title="Оригинал на английском языке">Классификация<span class="file-lang" aria-label="на английском языке">EN</span></a> · <a href="../NOVEMBER_2026_CONSOLIDATED_VALIDATION.json" download class="original-file" hreflang="en" title="Оригинал на английском языке">Проверка<span class="file-lang" aria-label="на английском языке">EN</span></a>. Здесь сохранены выводы на соответствующие даты. Графики и сравнение темпов восстановления рынка отдельно обновлялись 2 декабря.</p>
+</section>
+<!-- CONSOLIDATED_NOV2026_END -->
+
+    <section class="section reading">
+      <div class="section-head">
+        <span class="kicker">Исходная оценка · Август 2026 года</span>
+        <h2>С чего мы начинали</h2>
+        <p>Августовская оценка сохранена, чтобы можно было проследить изменение выводов. Дальнейшие выпуски доступны в архиве.</p>
+      </div>
+      <div class="reading-grid">
+        <article><span>01</span><h3>Первую работу получить трудно</h3><p>Показатели занятости молодёжи, перехода от учёбы к работе и найма новичков указывают на проблемы в начале карьеры.</p></article>
+        <article><span>02</span><h3>Изменилась сама организация труда</h3><p>Удалённая и гибридная работа получили распространение раньше генеративного ИИ. Новичкам может не хватать общения с коллегами, наблюдения за их работой и обратной связи.</p></article>
+        <article><span>03</span><h3>Влияние ИИ возможно</h3><p>Различия по возрасту и характеру задач заслуживают внимания. Но многие из тех же профессий подходят для работы из дома, что осложняет выводы.</p></article>
+        <article><span>04</span><h3>Главный вопрос касается накопления опыта</h3><p>Вместе с числом доступных мест могут сократиться возможности приобретать профессиональные навыки и учиться принимать решения.</p></article>
+      </div>
+    </section>
+
+
+    <!-- CLOSING_AUDIT_NOV2026_BEGIN: 18 supplied sources screened, 17 eligible new observations; August charts unchanged -->
+    <section class="section research-update closing-update" id="closing-audit" aria-labelledby="closing-audit-heading">
+      <div class="section-head split">
+        <div><span class="kicker">10 ноября 2026 года · Итоговая проверка</span><h2 id="closing-audit-heading">Разные механизмы требуют разных измерений</h2></div>
+        <p>Из 18 рассмотренных материалов в реестр вошли 17 наблюдений. По возможности мы обратились к оригиналам исследований и включили данные, противоречащие исходным предположениям. На 10 ноября в реестре было 76 записей. Некоторые используют общие данные.</p>
+      </div>
+      <div class="research-update-grid">
+        <article class="research-update-card"><span class="micro">Наём, возраст и сроки</span><strong class="research-metric">2022 <em>≠</em> ИИ</strong><h3>Спад местами начался до ChatGPT</h3><p>Фрэнк и соавторы, ФРБ Нью-Йорка и Economic Innovation Group обнаружили более раннее ослабление спроса. Если набор сокращается, численность работников 22–25 лет может снизиться по мере их взросления даже без массовых увольнений.</p><small>Часть данных в этих работах совпадает. Использовались административные записи, вакансии и профили работников.</small><a href="https://arxiv.org/abs/2601.02554" target="_blank" rel="noopener">Фрэнк и соавторы · Статья ↗</a><a href="https://libertystreeteconomics.newyorkfed.org/2026/05/do-job-postings-show-early-labor-market-effects-of-ai/" target="_blank" rel="noopener">ФРБ Нью-Йорка · Анализ вакансий ↗</a></article>
+        <article class="research-update-card"><span class="micro">Отдельные компании и рынок в целом</span><strong class="research-metric">Неоднозначно</strong><h3>В отдельных фирмах изменения заметнее</h3><p>В двух исследованиях обнаружен более слабый наём новичков в компаниях, где ИИ широко применим или внедряется. В октябре Йельский университет не нашёл явного эффекта для рынка в целом. В анализе Anthropic также не выявили общего роста безработицы в таких профессиях.</p><small>Исследователи изучали разные группы и по-разному измеряли внедрение. Общего вывода о причине изменений пока нет.</small><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5425555" target="_blank" rel="noopener">Hosseini Maasoum и Lichtinger ↗</a><a href="https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market" target="_blank" rel="noopener">Йельский университет · Мониторинг ↗</a></article>
+        <article class="research-update-card"><span class="micro">Наставничество и обучение</span><strong class="research-metric">+18,3%</strong><h3>Общение с коллегами помогает учиться</h3><p>По данным Эмануэль, Харрингтон и Палле, работа рядом с коллегами даёт молодым инженерам больше обратной связи, но отнимает часть времени наставника. Модели Гарикано и Райо, а также Идэ показывают, как автоматизация может нарушить передачу знаний без немедленного сокращения штата.</p><small>Первый результат основан на наблюдениях и не касается ИИ напрямую. Два других описывают теоретические возможности.</small><a href="https://doi.org/10.1093/qje/qjag027" target="_blank" rel="noopener">Эмануэль и соавторы · Статья ↗</a><a href="https://arxiv.org/abs/2507.16078" target="_blank" rel="noopener">Идэ · Рабочая версия ↗</a></article>
+        <article class="research-update-card"><span class="micro">Сначала могут измениться требования</span><strong class="research-metric">26% <em>и</em> 7%</strong><h3>Работодатели пересматривают ожидания от новичков</h3><p>Среди участников опроса Северо-Восточного университета, отметивших влияние ИИ на набор, 26% нанимали меньше новичков, 7% больше. PwC фиксирует повышение требований. В Дании задачи изменились без заметного сдвига в заработках и часах работы.</p><small>В американском опросе доли относятся к подгруппе респондентов. Его нельзя использовать для подсчёта потерь рабочих мест в стране.</small><a href="https://www.nuinfoinstitute.org/publications-1/ai-in-the-hiring-room" target="_blank" rel="noopener">Северо-Восточный университет · Доклад ↗</a><a href="https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/research/our-faculty-research/2026/still-waters-rapid-currents" target="_blank" rel="noopener">Humlum и Vestergaard ↗</a></article>
+      </div>
+      <div class="research-update-caution"><div><span class="micro">Вывод на дату проверки</span><h3>Доступ к работе, обучение и продвижение могут меняться по-разному</h3></div><p>Трудности с первой работой реальны. Молодых сотрудников может стать меньше из-за сокращения набора. Вакансии могут исчезать и без внедрения ИИ. Состав задач может измениться раньше численности или оплаты. Чтобы понять последствия для обучения, нужно <em>измерять каждый из этих процессов отдельно</em>. Долю безработицы, вызванную ИИ, по этим данным определить нельзя.</p><a href="#evidence">Открыть реестр с фильтрами ↗</a></div>
+      <p class="research-update-freshness"><strong>Порядок учёта.</strong> Семнадцать наблюдений используют в том числе общие данные LinkedIn, Lightcast и CPS. Повторный обзор уже учтённых исследований не добавляет независимого подтверждения. Более ранние записи и версии графиков сохранены.</p>
+    </section>
+    <!-- CLOSING_AUDIT_NOV2026_END -->
+
+    <!-- NOV2026_BEGIN: current research interpretation; August chart series preserved -->
+    <section class="section research-update november-update" id="november-update" aria-labelledby="november-headline">
+      <div class="section-head split">
+        <div><span class="kicker">Ноябрь 2026 года · Новые данные и открытые вопросы</span><h2 id="november-headline">Свидетельств становится больше. Какие выводы они позволяют сделать?</h2></div>
+        <p>Объявления, приём на работу, безработица, оплата, требования к навыкам и обучение отражают разные этапы. Похожие изменения могут возникать по разным причинам.</p>
+      </div>
+      <div class="research-update-grid">
+        <article class="research-update-card"><span class="micro">Официальные данные США · 6 ноября</span><strong class="research-metric">+165 тыс. <em>/</em> 7,5%</strong><h3>Рост числа рабочих мест не снимает трудностей на старте</h3><p>В октябре число рабочих мест по платёжным ведомостям выросло на 165 тыс. Безработица среди 20–24-летних снизилась с 8,0% до 7,5%, при этом общий показатель составил 4,1%.</p><small>Данные получены из разных обследований. Рост занятости в целом не гарантирует улучшения для выпускников.</small><a href="https://www.bls.gov/news.release/archives/empsit_11062026.htm" target="_blank" rel="noopener">Бюро трудовой статистики США · Публикация ↗</a></article>
+        <article class="research-update-card"><span class="micro">Вакансии для начинающих · Lightcast</span><strong class="research-metric">100 <em>и</em> 127</strong><h3>Начальные позиции отстают от рынка</h3><p>При базе 100 в 2019 году индекс вакансий начального уровня оставался около 100, а общий индекс достиг 127. В здравоохранении ситуация была лучше, чем в ИТ.</p><small>Объявления отражают спрос. Применимость ИИ и возможность удалённой работы часто совпадают.</small><a href="https://lightcast.io/resources/blog/entry-level-jobs-otj" target="_blank" rel="noopener">Lightcast · 14 октября ↗</a></article>
+        <article class="research-update-card"><span class="micro">Требования к навыкам ИИ · Lightcast</span><strong class="research-metric">1 : 4</strong><h3>Чаще ищут специалистов с опытом</h3><p>Среди объявлений с требованиями к навыкам ИИ на одну начальную позицию приходилось 2,5 старших в 2022 году и четыре в первой половине 2026 года. Абсолютное число начальных позиций тоже выросло.</p><small>Требование навыка не доказывает внедрение ИИ в компании. Это лишь часть вакансий.</small><a href="https://lightcast.io/resources/blog/tracking-ai-workforce-trends-october-2026-update" target="_blank" rel="noopener">Lightcast · 19 октября ↗</a></article>
+        <article class="research-update-card"><span class="micro">Оплата и стаж · Indeed</span><strong class="research-metric">17 п. п. <em>/</em> 2 п. п.</strong><h3>Различия в оплате зависят от уровня должности</h3><p>С 2021 года разрыв в темпах роста предлагаемых зарплат между профессиями с высокой и низкой применимостью ИИ в США составил около 17 п. п. у старших специалистов и 2 п. п. у начинающих.</p><small>В объявлениях указана предлагаемая оплата. Это не оценка персональной прибавки к заработку.</small><a href="https://hiringlab.indeed.com/2026/09/17/ai-exposure-isnt-squeezing-advertised-pay-in-the-us-its-boosting-it/" target="_blank" rel="noopener">Indeed Hiring Lab ↗</a></article>
+        <article class="research-update-card"><span class="micro">Великобритания · Спрос на труд</span><strong class="research-metric">981 тыс. <em>/</em> 691 тыс.</strong><h3>Трудный переход от учёбы к работе имеет много причин</h3><p>По оценке ONS, во II квартале 2026 года 981 тыс. молодых людей не работали и не учились. В июле–сентябре по первой оценке было 691 тыс. вакансий.</p><small>Периоды и группы различаются. Поделив одно число на другое, нельзя получить уровень конкуренции за первую работу.</small><a href="https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/august2026" target="_blank" rel="noopener">ONS · Данные о молодёжи ↗</a></article>
+        <article class="research-update-card"><span class="micro">Обучение на работе · NFER, Ada и IFOW</span><strong class="research-metric">?</strong><h3>Кто подготовит завтрашних специалистов?</h3><p>NFER выделяет ключевые навыки. Обзор Писсаридеса обращает внимание на решения компаний. Хиллман спрашивает, сохранит ли ИИ задачи, на которых учатся новички. Прямых проверок развития навыков на работе мало.</p><small>У этих исследований и обзоров есть общие источники. Требования к навыкам и их фактическое освоение нужно различать.</small><a href="https://www.adalovelaceinstitute.org/blog/preparing-young-people-for-work-in-the-ai-era/" target="_blank" rel="noopener">Институт Ады Лавлейс · 9 ноября ↗</a></article>
+      </div>
+      <div class="research-update-caution">
+        <div><span class="micro">Как проверить разные объяснения</span><h3>У одного результата может быть несколько причин</h3></div>
+        <p>Наём новичков может ослабнуть из-за экономического спада, низкой текучести, удалённой работы, автоматизации или повышения требований. ИИ также может облегчить обучение и доступ к сложным задачам. В LinkedIn виден рост найма начинающих инженеров по ИИ при слабом общем спросе. Эти объяснения стоит проверять по отдельности.</p>
+        <a href="https://news.linkedin.com/2026/linkedin-data-shows-where-opportunity-is-emerging-as-work-changes" target="_blank" rel="noopener">LinkedIn · Данные о росте найма ↗</a>
+      </div>
+      <p class="research-update-freshness"><strong>Период наблюдения.</strong> Раздел отражает материалы на 10 ноября 2026 года. Графики позже обновлялись отдельно.</p>
+    </section>
+    <!-- NOV2026_END -->
+
+
+    <!-- SUPPLEMENTARY_NOV2026_BEGIN: selective evidence intake; no alterations to August trends -->
+    <section class="section research-update supplementary-update" id="supplementary-evidence" aria-labelledby="supplementary-heading">
+      <div class="section-head split">
+        <div><span class="kicker">Ноябрь 2026 года · Дополнение</span><h2 id="supplementary-heading">Что меняется внутри компании</h2></div>
+        <p>Четыре публикации позволяют сопоставить наблюдения работников, оценку руководителей и предположения моделей. Они по-разному описывают последствия автоматизации.</p>
+      </div>
+      <div class="research-update-grid">
+        <article class="research-update-card"><span class="micro">Eurofound · Опрос работников 2024 года</span><strong class="research-metric">79% <em>и</em> 65%</strong><h3>Больше возможностей учиться и больше нагрузки</h3><p>Среди сотрудников, которым задания распределяет программа, о возможностях обучения говорили 79%. Среди остальных эту возможность отметили 65%. Автоматизированный контроль также связан с большей нагрузкой.</p><small>Это ответы работников на момент опроса. Причинная связь не установлена.</small><a href="https://www.eurofound.europa.eu/en/publications/all/algorithmic-management-in-european-workplaces" target="_blank" rel="noopener">Eurofound · Исследование ↗</a></article>
+        <article class="research-update-card"><span class="micro">ОЭСР · Руководители в шести странах</span><strong class="research-metric">60%</strong><h3>Кто ощущает преимущества, о которых говорят руководители?</h3><p>В опросе 2025 года участвовало свыше 6 тыс. работодателей. Около 60% руководителей, использующих такие инструменты, отметили повышение качества решений. Остались вопросы об ответственности и здоровье сотрудников.</p><small>Руководители оценивали результат сами. Отдельной проверки последствий для работников не проводилось.</small><a href="https://doi.org/10.1787/287c13c4-en" target="_blank" rel="noopener">ОЭСР · Рабочий доклад ↗</a></article>
+        <article class="research-update-card"><span class="micro">Две аналитические модели</span><strong class="research-metric">57% <em>≠</em> рабочих мест</strong><h3>Что технически возможно и что произойдёт с занятостью</h3><p>Оценка McKinsey в 57% относится к рабочему времени в США, которое занимают технически автоматизируемые задачи. В модели Имаса, Ко и Легга выводы зависят от того, насколько хорошо системы ИИ взаимодействуют между собой.</p><small>В расчётах McKinsey использованы экспертные допущения и сопоставление задач с помощью ИИ. Экономическая модель предполагает разные сценарии.</small><a href="https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai" target="_blank" rel="noopener">McKinsey · Исследование и приложение ↗</a><a href="https://arxiv.org/abs/2611.05417" target="_blank" rel="noopener">Imas, Koh и Legg · Рабочий доклад ↗</a></article>
+      </div>
+      <div class="research-update-caution"><div><span class="micro">Интерпретация</span><h3>Автоматизация может одновременно усиливать нагрузку и расширять доступ к обучению</h3></div><p>Eurofound обнаружил оба явления. Мы не знаем, какую роль играют отбор участников, исходные условия работы и обратное влияние. Для нас главный вопрос в том, получают ли <em>начинающие сотрудники</em> устойчивые навыки и возможности для продвижения. Эти четыре работы не измеряют данный результат напрямую. Для алгоритмического управления бывает достаточно обычного ПО.</p><a href="#evidence">Перейти к данным четырёх исследований ↗</a></div>
+      <p class="research-update-freshness"><strong>Об источниках.</strong> В отчёте Eurofound 2026 года использованы ответы за 2024 год. ОЭСР в 2025 году опрашивала руководителей. McKinsey в 2025 году моделировала технический потенциал. Имас, Ко и Легг в 2026 году предложили теоретическую модель. Эти материалы нельзя складывать в единый статистический ряд.</p>
+    </section>
+    <!-- SUPPLEMENTARY_NOV2026_END -->
+
+    <!-- OCT2026_BEGIN: Evidence research update, not a refreshed trends series -->
+    <section class="section research-update" id="new-evidence">
+      <div class="section-head split">
+        <div><span class="kicker">Октябрь 2026 года · Архив исследований</span><h2>Что показали октябрьские данные</h2></div>
+        <p>Административные записи, платёжные ведомости, вакансии и данные компаний помогают понять, что происходит с наймом. Эти источники охватывают разные группы работников.</p>
+      </div>
+      <div class="research-update-grid">
+        <article class="research-update-card">
+          <span class="micro">Anthropic · Октябрь</span><strong class="research-metric">27% → 9%</strong>
+          <h3>В растущей компании снизилась доля новичков</h3>
+          <p>Доля начинающих среди принятых технических специалистов Anthropic сократилась с 27% до 9%. Общий набор технических специалистов при этом рос.</p>
+          <small>У одной компании необычные условия. По доле нельзя определить число принятых сотрудников или причину изменений.</small>
+          <a href="https://www.anthropic.com/research/employment-at-anthropic" target="_blank" rel="noopener">Wilmers и соавторы (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Занятость по ведомостям · Сентябрь 2026 г.</span><strong class="research-metric">−3,7%</strong>
+          <h3>Молодёжь в профессиях с широкой применимостью ИИ отстаёт</h3>
+          <p>По данным ADP, за год занятость в возрасте 22–25 лет в этих профессиях снизилась на 3,7%. В группе с наименьшей применимостью ИИ рост составил 0,2%.</p>
+          <small>Исходные данные пересекаются со стэнфордским исследованием. Это описательное сравнение.</small>
+          <a href="https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-in-september" target="_blank" rel="noopener">ADP и Стэнфорд (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Британские выпускники · Признаки улучшения</span><strong class="research-metric">+4%</strong>
+          <h3>Крупные работодатели сообщают о стабилизации</h3>
+          <p>В выборке ISE за 2025/26 год наём вырос на 4%. Без самых крупных изменений рост составил 0,8%. У медианного работодателя объём найма не изменился.</p>
+          <small>Формальные программы найма представлены лучше малого бизнеса и неформальных способов трудоустройства.</small>
+          <a href="https://ise.org.uk/knowledge/insights/617/what_the_stabilised_graduate_market_really_looks_like" target="_blank" rel="noopener">ISE (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Великобритания · Октябрь 2026 г.</span><strong class="research-metric">691 тыс.</strong>
+          <h3>Общий спад спроса остаётся важным объяснением</h3>
+          <p>По октябрьской оценке ONS, в июле–сентябре вакансий в Великобритании было на 5,1% меньше, чем годом ранее. Это показатель всего рынка труда.</p>
+          <small>Трёхмесячные скользящие оценки зависят от выборки.</small>
+          <a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/october2026" target="_blank" rel="noopener">ONS (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Начало карьеры · США</span><strong class="research-metric">−12%</strong>
+          <h3>Сначала компании могут замедлить наём</h3>
+          <p>В отраслях и штатах с наибольшей применимостью ИИ занятость 22–24-летних снизилась на 12% за десять кварталов после выхода ChatGPT. Значительную часть изменений объясняет сокращение набора.</p>
+          <small>Важны предшествующие тенденции и удалённая работа.</small>
+          <a href="https://lehd.ces.census.gov/applications/creat/paper-profile/1415" target="_blank" rel="noopener">Tucker (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Выпускники · США</span><strong class="research-metric">−5 п. п. <em>/</em> −13%</strong>
+          <h3>Какую работу находит выпускник?</h3>
+          <p>У выпускников наиболее затронутых специальностей снизились вероятность трудоустройства и стартовые заработки. Часть снижения связана с уходом в менее оплачиваемые отрасли.</p>
+          <small>Среди этих специальностей много ИТ-направлений. В отрасли в целом сокращался наём.</small>
+          <a href="https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html" target="_blank" rel="noopener">Orr, Tucker и Warren (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Действующие работодатели · Техас</span><strong class="research-metric">−8–9%</strong>
+          <h3>Меняются требования компаний</h3>
+          <p>Число объявлений относительно сильнее упало у техасских компаний, ранее искавших сотрудников для задач, которые можно автоматизировать с помощью ИИ.</p>
+          <small>Вакансии отражают заявленный спрос. Установить по ним масштабы замещения работников нельзя.</small>
+          <a href="https://www.dallasfed.org/research/economics/2026/0901" target="_blank" rel="noopener">Dodini и Smith (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Выбор специальности · Техас</span><strong class="research-metric">−4,8%</strong>
+          <h3>Изменения заметны и в вузах</h3>
+          <p>В 2024–2025 годах набор на специальности с большей долей автоматизируемых задач снизился относительно других направлений. Выпускники чаще продолжали учёбу.</p>
+          <small>Сравнение относится к разнице в 10 процентных пунктов по доле задач. Мотивы выбора не измерялись.</small>
+          <a href="https://www.dallasfed.org/research/economics/2026/0922" target="_blank" rel="noopener">Dodini и Smith (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Внедрение ИИ · США</span><strong class="research-metric">1–6%</strong>
+          <h3>Возможности применения слабо предсказывают внедрение</h3>
+          <p>Четырнадцать показателей применимости ИИ к профессиям объясняли лишь небольшую долю различий между компаниями, использующими и не использующими ИИ.</p>
+          <small>В выборке фирмы с одной площадкой. Факт использования не говорит об изменении занятости.</small>
+          <a href="https://www.bls.gov/osmr/research-papers/2026/ec260040.htm" target="_blank" rel="noopener">Dey и соавторы (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Перечни рабочих задач · США</span><strong class="research-metric">79 новых задач</strong>
+          <h3>Результат зависит от полноты описания работы</h3>
+          <p>В ходе интервью TaskNet выявил 79 дополнительных задач в шести профессиях по сравнению с O*NET. Более полный список меняет оценку применимости ИИ.</p>
+          <small>Распределение задач по стажу и их роль в обучении не измерялись.</small>
+          <a href="https://digitaleconomy.stanford.edu/project/tasknet/" target="_blank" rel="noopener">Wang и соавторы (2026) · Источник ↗</a>
+        </article>
+        <article class="research-update-card">
+          <span class="micro">Европейский союз · JRC</span><strong class="research-metric">ρ −0,14</strong>
+          <h3>Применимость ИИ слабо связана со спросом на труд</h3>
+          <p>Для 101 профессии в ЕС связь возможностей ИИ и динамики объявлений была слабой и статистически незначимой. В некоторых группах с высокой применимостью ИИ занятость росла.</p>
+          <small>Исследование охватывает более ранний период. Вакансии в интернете не позволяют отдельно оценить наём начинающих.</small>
+          <a href="https://publications.jrc.ec.europa.eu/repository/handle/JRC148616" target="_blank" rel="noopener">JRC, AI and Skills (2026) · Источник ↗</a>
+        </article>
+      </div>
+      <div class="research-update-caution">
+        <div><span class="micro">Проверка объяснений</span><h3>Возможность автоматизации ещё не означает замещения работников</h3></div>
+        <p>В опросе Бонни и соавторов за 2025–2026 годы лишь 2% компаний США сообщили о связанных с ИИ сокращениях. При широком внедрении сокращения встречались чаще. Следует различать возможность применения, внедрение, наём и качество работы. Два исследования ФРБ Далласа используют связанные данные. Действовать можно и до окончательного установления причин.</p>
+        <a href="https://www.nber.org/papers/w35141" target="_blank" rel="noopener">Bonney и соавторы (2026) · Источник ↗</a>
+      </div>
+      <p class="research-update-freshness"><strong>Образовательные программы.</strong> По данным JRC, в каталоге Studyportals темы ИИ встречаются в 10,6% англоязычных магистерских программ ЕС и 7,1% коротких курсов. У этих долей разные основания расчёта. О качестве обучения они не говорят.</p>
+      <p class="research-update-freshness">Реестр сверяли 28 октября 2026 года. Статистические графики обновлялись отдельно 2 декабря. Здесь сохранены октябрьские выводы.</p>
+    </section>
+    <!-- OCT2026_END -->
+
+</details></section>  </main>
+
+  <footer>
+    <div><strong>First Rung Observatory</strong><span>Независимый исследовательский проект · Данные проверены 30 декабря 2026 года. Прошлые выпуски доступны в архиве.</span></div>
+    <div>Первая работа · Организация труда · ИИ · Навыки</div>
+    <div id="parent-site-link"><a href="https://ewansimpson.org/" target="_blank" rel="noopener">ewansimpson.org ↗</a></div>
+  </footer>
+
+  <dialog id="detailDialog" aria-label="Сведения об исследовании">
+    <button class="dialog-close" aria-label="Закрыть">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <script src="app.js?v=20261230ru1"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">Англия. Изменение числа начатых программ ученичества за год</title>
+<desc id="d">В 2025/26 учебном году по сравнению с 2024/25 годом в группе до 25 лет число начатых программ сократилось на 1 290, а от 25 лет выросло на 26 210. В сумме прирост составил 24 920.</desc>
+<defs><linearGradient id="back" x2="1" y2=".6"><stop stop-color="#071e36"/><stop offset="1" stop-color="#0e3e62"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#back)"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="white">
+<g font-size="18" font-weight="600" fill="#9ecdea" letter-spacing="1.5">
+<text x="42" y="49">ПЕРВАЯ СТУПЕНЬ</text><text x="755" y="49" text-anchor="end">АНГЛИЯ · 2025/26</text>
+</g>
+<text x="40" y="107" font-size="38" font-weight="700" letter-spacing="-1">Кто начал обучение?</text>
+<text x="42" y="145" font-size="22" fill="#d3e8f6">Изменение числа начатых программ за год</text>
+<path d="M194 176V366M354 176V366M514 176V366" stroke="#c6e2f9" opacity=".16" stroke-dasharray="3 5"/>
+<path d="M194 176V366" stroke="#c6e2f9" opacity=".78"/>
+<path d="M42 298H755" stroke="#b4d0e3" opacity=".3"/>
+<g font-size="23"><text x="42" y="215">До 25 лет</text><text x="42" y="273">От 25 лет</text><text x="42" y="345" font-weight="700">Всего</text></g>
+<rect x="173.36" width="20.64" height="27" y="194" fill="#ffaf76"/>
+<rect x="194" width="419.36" height="27" y="252" fill="#68b5e8"/>
+<rect x="194" width="398.72" height="27" y="324" fill="#e2f4ff"/>
+<g font-size="28" font-weight="700" text-anchor="end"><text x="755" y="217" fill="#ffbc8d">−1 290</text><text x="755" y="275">+26 210</text><text x="755" y="347">+24 920</text></g>
+<text x="42" y="413" font-size="19" fill="#bcd6ea">Программы ученичества · Данные DfE за 2024/25 и 2025/26</text>
+</g></svg>
