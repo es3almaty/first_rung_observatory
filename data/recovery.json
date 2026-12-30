@@ -1,57 +1,123 @@
 {
   "title": "UK relative-recovery test",
-  "updated": "2026-12-02",
-  "status": "Recovery unconfirmed; relative test unresolved",
-  "reading": "The August stabilization reading is no longer a sufficient summary. Official vacancies and recruiter placements weakened, while online postings give mixed and more recent signs of improvement. Graduate recruitment is broadly stable in the ISE sample, but work-experience routes are under pressure. A sustained wider-market recovery against which to test first-rung divergence is not yet established.",
-  "comparison_limit": "These are different populations, periods and measures: vacancies, postings, placements and annual employer recruitment. They cannot be subtracted to form a recovery gap or a causal AI estimate. Recent-graduate outcomes in the US are not evidence of UK relative recovery.",
-  "test_requirement": "Look for sustained broad-demand improvement and matched junior-versus-all hiring within the same source, geography and observation period. Then test sector mix, economic conditions, remote work and AI adoption. The current display is a qualitative monitoring framework, not a statistical identification test.",
+  "updated": "2026-12-30",
+  "status": "Mixed evidence on entry. No sustained recovery in hiring.",
+  "reading": "The youth unemployment rate fell and more young people appeared on payrolls. Yet the share of 16–24-year-olds in work barely moved and inactivity rose. Hiring remains weak across the market.",
+  "comparison_limit": "The unemployment rate uses the labor force. Employment and inactivity rates use the population. A rise in student numbers can affect all three. The national benchmarks include younger people, and the payroll series counts employees at all experience levels.",
+  "test_requirement": "For 2027, compare junior and experienced starts at the same employers over successive recruitment cycles. Follow new starters into sustained paid work, and record what they learn and who supervises them.",
   "broad_market": [
     {
-      "label": "ONS vacancies",
-      "metric": "690k",
-      "change": "−5.0% YoY",
-      "status": "strain",
-      "detail": "The August–October estimate is below a year earlier; the November bulletin reports a 3.0% fall against May–July.",
-      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/november2026",
+      "label": "UK household survey",
+      "metric": "4.7%",
+      "change": "−0.4 pp YoY",
+      "status": "mixed",
+      "detail": "Unemployment among those aged 16+ fell. The employment rate at ages 16–64 rose 0.4 points to 75.3%.",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
       "observation_period": "Aug–Oct 2026",
-      "source_date": "2026-11-17",
-      "caveat": "Rolling, overlapping, seasonally adjusted estimates. Small changes have sampling uncertainty; the chart documents a comparator discrepancy between bulletin and AP2Y table."
+      "source_date": "2026-12-15",
+      "caveat": "The two rates have different denominators."
     },
     {
-      "label": "REC / Lightcast postings",
-      "metric": "1,787,430",
-      "change": "+3.2% YoY; −6.2% MoM",
+      "label": "All payrolled employees",
+      "metric": "30.3m",
+      "change": "−34,000 YoY",
       "status": "mixed",
-      "detail": "October active postings remained above a year earlier. New postings were 770,962, down 9.1% on the month and 0.2% on the year.",
-      "url": "https://www.rec.uk.com/our-view/news/press-releases/labour-market-tracker-hiring-stalls-early-christmas-recruitment-boost-fails-materialise-says-rec",
-      "observation_period": "Oct 2026",
-      "source_date": "2026-11-23",
-      "caveat": "Postings are not hires. Active stock and new flow differ; these raw monthly comparisons are seasonal and the provider reclassifies historical data."
+      "detail": "The provisional count fell 0.1% over the year. The monthly estimate was broadly flat.",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/earningsandemploymentfrompayasyouearnrealtimeinformationuk/december2026",
+      "observation_period": "Nov 2026",
+      "source_date": "2026-12-15",
+      "caveat": "Excludes the self-employed."
+    },
+    {
+      "label": "UK vacancies",
+      "metric": "704k",
+      "change": "−3.7% YoY",
+      "status": "strain",
+      "detail": "The ONS bulletin reports 3,000 fewer vacancies than in June–August.",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/december2026",
+      "observation_period": "Sep–Nov 2026",
+      "source_date": "2026-12-15",
+      "caveat": "See the separate AP2Y revision note in Trends."
     },
     {
       "label": "Permanent placements",
       "metric": "Fell again",
-      "change": "Oct 2026",
+      "change": "Second month",
       "status": "strain",
-      "detail": "Permanent placements declined for the first time in four months; temp billings also fell. The survey’s overall vacancy decline was its slowest in over two years.",
-      "url": "https://kpmg.com/uk/en/media/press-releases/2026/11/kpmg-and-rec-uk-report-on-jobs-november-2026.html",
-      "observation_period": "12–26 Oct 2026 survey",
-      "source_date": "2026-11-09",
-      "caveat": "Directional survey of around 400 recruitment consultancies; no invented numerical index and no economy-wide hiring count."
+      "detail": "Recruiters reported a slower decline than in October. Temporary billings also fell.",
+      "url": "https://www.rec.uk.com/our-view/news/press-releases/report-jobs-hiring-activity-falls-again-november-while-pay-trends-weaken/",
+      "observation_period": "Nov 2026",
+      "source_date": "2026-12-07",
+      "caveat": "Survey direction, no count of hires."
     },
     {
-      "label": "Indeed overall postings",
-      "metric": "+4.1%",
-      "change": "Four weeks to 13 Nov",
-      "status": "mixed",
-      "detail": "Postings picked up from a low base but remained 5.8% below a year earlier and about 28% below February 2020.",
-      "url": "https://hiringlab.indeed.com/uk/blog/2026/11/24/uk-labour-market-snapshot-november-2026/",
-      "observation_period": "As of 13 Nov 2026",
-      "source_date": "2026-11-24",
-      "caveat": "Seasonally adjusted seven-day average for one platform. Later reference period than the October REC and placements releases; not a graduate-specific measure."
+      "label": "REC / Lightcast",
+      "metric": "1,591,797",
+      "change": "Active postings",
+      "status": "strain",
+      "detail": "Active postings fell 10.9% from October. New postings fell 10.1% to 693,218.",
+      "url": "https://www.rec.uk.com/our-view/news/press-releases/labour-market-tracker-slowdown-overall-hiring-job-postings-fall-10-percent-rec",
+      "observation_period": "Nov 2026",
+      "source_date": "2026-12-18",
+      "caveat": "Raw monthly comparisons can reflect seasonal hiring."
+    },
+    {
+      "label": "Indeed postings",
+      "metric": "−6.6%",
+      "change": "Year over year",
+      "status": "strain",
+      "detail": "The posting index fell 2.3% in four weeks to 72, against 100 in February 2020.",
+      "url": "https://hiringlab.indeed.com/uk/blog/2026/12/21/uk-labour-market-snapshot-december-2026/",
+      "observation_period": "Dec 11, 2026",
+      "source_date": "2026-12-21",
+      "caveat": "This update covers all postings. Use the earlier paired report for graduate comparisons."
     }
   ],
   "first_rung": [
+    {
+      "label": "Ages 16–24",
+      "metric": "14.9%",
+      "change": "−1.0 pp YoY",
+      "status": "mixed",
+      "detail": "Youth unemployment fell. The employment rate slipped from 51.6% to 51.4% and inactivity rose from 38.6% to 39.7%.",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgwy/lms",
+      "observation_period": "Aug–Oct 2026",
+      "source_date": "2026-12-15",
+      "caveat": "Many inactive young people are studying. See the ledger for links to each rate."
+    },
+    {
+      "label": "Under-25s on payrolls",
+      "metric": "+28,000",
+      "change": "Year over year",
+      "status": "recovery",
+      "detail": "The increase contrasts with a fall of 34,000 across all ages in the same release.",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/earningsandemploymentfrompayasyouearnrealtimeinformationuk/december2026",
+      "observation_period": "Nov 2026",
+      "source_date": "2026-12-15",
+      "caveat": "The provisional count includes established staff."
+    },
+    {
+      "label": "Apprentices under 25",
+      "metric": "170,940",
+      "change": "−1,290 starts",
+      "status": "strain",
+      "detail": "Under-19 starts fell and starts at ages 19–24 grew. Total starts across all ages rose 7%.",
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2025-26",
+      "observation_period": "England · 2025/26",
+      "source_date": "2026-12-10",
+      "caveat": "England only. Starting an apprenticeship may involve an existing employee."
+    },
+    {
+      "label": "Indeed graduate adverts",
+      "metric": "About −4%",
+      "change": "Year over year",
+      "status": "mixed",
+      "detail": "All UK adverts were down 6% in the same report. Graduate postings were about a fifth below their pre-pandemic level.",
+      "url": "https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/",
+      "observation_period": "Year-on-year comparison",
+      "source_date": "2026-12-01",
+      "caveat": "Exact observation day unspecified. Both figures refer to the December 1 article."
+    },
     {
       "label": "ISE graduate recruitment",
       "metric": "+4%",
@@ -75,18 +141,6 @@
       "source_date": "2026-12-01",
       "caveat": "Same ISE recruitment survey family as the hiring card, not independent corroboration. Applications are not unique applicants.",
       "study_family": "ISE Student Recruitment Report 2026"
-    },
-    {
-      "label": "Indeed graduate postings",
-      "metric": "−7%",
-      "change": "Historical: 10 Jul 2026",
-      "status": "strain",
-      "detail": "The last verified graduate-specific figure in this series remains about 7% below a year earlier. It is retained as dated context, not a November observation.",
-      "url": "https://hiringlab.indeed.com/uk/blog/2026/08/03/mid-year-uk-jobs-hiring-trends-report/",
-      "observation_period": "As of 10 Jul 2026",
-      "source_date": "2026-08-03",
-      "caveat": "Graduate-labelled postings on Indeed only. The newer November snapshot does not publish a replacement graduate-specific growth rate.",
-      "freshness": "historical; no replacement verified"
     }
   ],
   "historical_snapshot": {

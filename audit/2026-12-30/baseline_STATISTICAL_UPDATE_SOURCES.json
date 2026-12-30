@@ -1,0 +1,272 @@
+{
+  "checked_on": "2026-12-02",
+  "cutoff_timezone": "Asia/Almaty",
+  "scope": "Trend and recovery panels only; evidence ledger and quarterly PDF preserved",
+  "sources": [
+    {
+      "id": "ons-ap2y",
+      "publisher": "ONS",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
+      "release_date": "2026-11-17",
+      "observation_period": "May–Jul 2025 to Aug–Oct 2026",
+      "locator": "AP2Y monthly HTML table: 2025 JUN through 2026 SEP; monthly labels are middle months",
+      "verified_values": [
+        727,
+        738,
+        728,
+        726,
+        730,
+        739,
+        734,
+        725,
+        718,
+        713,
+        710,
+        711,
+        711,
+        708,
+        697,
+        690
+      ],
+      "used_in": [
+        "ukVacancies"
+      ],
+      "limitation": "Primary table inspected through web retrieval. ONS XLSX/CSV download failed with HTTP 403; discrepancy with bulletin comparators retained."
+    },
+    {
+      "id": "ons-nov-bulletin",
+      "publisher": "ONS",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/november2026",
+      "release_date": "2026-11-17",
+      "observation_period": "Aug–Oct 2026",
+      "locator": "Main points; sampling variability",
+      "facts": {
+        "vacancies": 690000,
+        "quarterly_change": -22000,
+        "quarterly_percent": -3,
+        "approximate_95_percent_level_uncertainty": 32000
+      },
+      "used_in": [
+        "recovery"
+      ],
+      "limitation": "Bulletin comparators differ from AP2Y display; a confidence interval for a level is not a test of the difference between two periods."
+    },
+    {
+      "id": "ons-nov-overview",
+      "publisher": "ONS",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/november2026",
+      "release_date": "2026-11-17",
+      "observation_period": "Aug–Oct 2026",
+      "locator": "Vacancies",
+      "facts": {
+        "annual_percent": -5,
+        "annual_change": -37000
+      },
+      "used_in": [
+        "ukVacancies",
+        "recovery"
+      ]
+    },
+    {
+      "id": "ons-sept",
+      "publisher": "ONS",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/september2026",
+      "release_date": "2026-09-15",
+      "observation_period": "Jun–Aug 2026",
+      "locator": "Main points",
+      "facts": {
+        "initial_estimate": 702000
+      },
+      "used_in": [
+        "revision register"
+      ]
+    },
+    {
+      "id": "ons-oct",
+      "publisher": "ONS",
+      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/october2026",
+      "release_date": "2026-10-20",
+      "observation_period": "Jul–Sep 2026",
+      "locator": "Vacancies for July to September",
+      "facts": {
+        "initial_estimate": 691000,
+        "annual_percent": -5.1
+      },
+      "used_in": [
+        "revision register"
+      ]
+    },
+    {
+      "id": "nyfed",
+      "publisher": "Federal Reserve Bank of New York",
+      "url": "https://www.newyorkfed.org/research/college-labor-market",
+      "release_date": "2026-11-02",
+      "observation_period": "2026 Q3",
+      "locator": "Q3 highlights; CSV Recent graduates column at March, June, September; metadata releaseDateInfo",
+      "download_urls": [
+        "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-unemployment-data.csv",
+        "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-underemployment-data.csv",
+        "https://www.newyorkfed.org/medialibrary/research/interactives/data/college-labor-market/college-labor-chart-meta.json"
+      ],
+      "used_in": [
+        "fedGraduates"
+      ],
+      "limitation": "Quarter-end values of a three-month smoothed series; do not average the three already-smoothed monthly rows. Earlier website values preserved separately."
+    },
+    {
+      "id": "stanford-aug",
+      "publisher": "Stanford Digital Economy Lab",
+      "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+      "release_date": "2026-08-12",
+      "observation_period": "Jul 2025 and Jun 2026",
+      "locator": "Six main facts, items 2–3",
+      "facts": {
+        "kept_pace_shortfall_percent": [
+          15,
+          19
+        ]
+      },
+      "used_in": [
+        "stanfordGap"
+      ],
+      "limitation": "No compatible later kept-pace point verified; annual ADP rates are a separate measure."
+    },
+    {
+      "id": "adp-jul",
+      "publisher": "ADP Research",
+      "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-rose-slightly-in-july",
+      "release_date": "2026-08-19",
+      "observation_period": "Jul 2026",
+      "locator": "Early-career workers, ages 22–25",
+      "facts": {
+        "high_exposure_yoy": -3,
+        "least_exposed_yoy": 0
+      },
+      "used_in": [
+        "adpYoungEmployment"
+      ],
+      "limitation": "As-released rates; proprietary sample. No causal interpretation."
+    },
+    {
+      "id": "adp-aug",
+      "publisher": "ADP Research",
+      "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-slowed-in-august",
+      "release_date": "2026-09-23",
+      "observation_period": "Aug 2026",
+      "locator": "Early-career workers, ages 22–25",
+      "facts": {
+        "high_exposure_yoy": -4.4,
+        "least_exposed_yoy": -2
+      },
+      "used_in": [
+        "adpYoungEmployment"
+      ],
+      "limitation": "As-released rates; proprietary sample. No causal interpretation."
+    },
+    {
+      "id": "adp-sep",
+      "publisher": "ADP Research",
+      "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-in-september",
+      "release_date": "2026-10-21",
+      "observation_period": "Sep 2026",
+      "locator": "Early-career workers, ages 22–25",
+      "facts": {
+        "high_exposure_yoy": -3.7,
+        "least_exposed_yoy": 0.2
+      },
+      "used_in": [
+        "adpYoungEmployment"
+      ],
+      "limitation": "As-released rates; proprietary sample. No causal interpretation."
+    },
+    {
+      "id": "adp-oct",
+      "publisher": "ADP Research",
+      "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank",
+      "release_date": "2026-11-18",
+      "observation_period": "Oct 2026",
+      "locator": "Early-career workers, ages 22–25",
+      "facts": {
+        "high_exposure_yoy": -4.2,
+        "least_exposed_yoy": -1.3
+      },
+      "used_in": [
+        "adpYoungEmployment"
+      ],
+      "limitation": "As-released rates; proprietary sample. No causal interpretation."
+    },
+    {
+      "id": "rec",
+      "publisher": "REC / Lightcast postings",
+      "url": "https://www.rec.uk.com/our-view/news/press-releases/labour-market-tracker-hiring-stalls-early-christmas-recruitment-boost-fails-materialise-says-rec",
+      "release_date": "2026-11-23",
+      "observation_period": "Oct 2026",
+      "locator": "Headline findings / named measure in article",
+      "used_in": [
+        "recovery"
+      ],
+      "limitation": "Postings are not hires. Active stock and new flow differ; these raw monthly comparisons are seasonal and the provider reclassifies historical data."
+    },
+    {
+      "id": "kpmg",
+      "publisher": "Permanent placements",
+      "url": "https://kpmg.com/uk/en/media/press-releases/2026/11/kpmg-and-rec-uk-report-on-jobs-november-2026.html",
+      "release_date": "2026-11-09",
+      "observation_period": "12–26 Oct 2026 survey",
+      "locator": "Headline findings / named measure in article",
+      "used_in": [
+        "recovery"
+      ],
+      "limitation": "Directional survey of around 400 recruitment consultancies; no invented numerical index and no economy-wide hiring count."
+    },
+    {
+      "id": "indeed-nov",
+      "publisher": "Indeed overall postings",
+      "url": "https://hiringlab.indeed.com/uk/blog/2026/11/24/uk-labour-market-snapshot-november-2026/",
+      "release_date": "2026-11-24",
+      "observation_period": "As of 13 Nov 2026",
+      "locator": "Headline findings / named measure in article",
+      "used_in": [
+        "recovery"
+      ],
+      "limitation": "Seasonally adjusted seven-day average for one platform. Later reference period than the October REC and placements releases; not a graduate-specific measure."
+    },
+    {
+      "id": "ise-hiring",
+      "publisher": "ISE graduate recruitment",
+      "url": "https://ise.org.uk/knowledge/insights/617/what_the_stabilised_graduate_market_really_looks_like",
+      "release_date": "2026-10-19",
+      "observation_period": "2025/26 recruitment cycle",
+      "locator": "Headline findings / named measure in article",
+      "used_in": [
+        "recovery"
+      ],
+      "limitation": "Structured programmes, mainly larger employers; limited SME coverage. Annual recruitment cannot be directly compared with monthly vacancy changes. Next-year forecasts are not realized hiring.",
+      "date_locator": "ISE archive https://ise.org.uk/knowledge/archive/?c=108&page=2 lists this article under 19 October 2026."
+    },
+    {
+      "id": "ise-experience",
+      "publisher": "ISE work experience",
+      "url": "https://ise.org.uk/knowledge/insights/637/university_work_experience_pressure_grows_in_talent_pipeline",
+      "release_date": "2026-12-01",
+      "observation_period": "2025/26 recruitment cycle; December commentary",
+      "locator": "Headline findings / named measure in article",
+      "used_in": [
+        "recovery"
+      ],
+      "limitation": "Same ISE recruitment survey family as the hiring card, not independent corroboration. Applications are not unique applicants."
+    },
+    {
+      "id": "indeed-jul",
+      "publisher": "Indeed graduate postings",
+      "url": "https://hiringlab.indeed.com/uk/blog/2026/08/03/mid-year-uk-jobs-hiring-trends-report/",
+      "release_date": "2026-08-03",
+      "observation_period": "As of 10 Jul 2026",
+      "locator": "Headline findings / named measure in article",
+      "used_in": [
+        "recovery"
+      ],
+      "limitation": "Graduate-labelled postings on Indeed only. The newer November snapshot does not publish a replacement graduate-specific growth rate."
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+﻿area,group,year,period,youth_rate_pct,rate_25plus_pct,gap_pp,seasonally_adjusted,note,vintage,table,source
+OECD,Aggregate,2026,Q2,11.4,4.2,7.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+OECD,Aggregate,2026,Q3,11.3,4.2,7.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+OECD,Aggregate,2026,Aug,11.3,4.2,7.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+OECD,Aggregate,2026,Sep,11.6,4.2,7.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+OECD,Aggregate,2026,Oct,11.4,4.2,7.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+G7,Aggregate,2026,Q2,10.7,3.8,6.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+G7,Aggregate,2026,Q3,10.4,3.7,6.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+G7,Aggregate,2026,Aug,10.3,3.7,6.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+G7,Aggregate,2026,Sep,10.8,3.7,7.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+G7,Aggregate,2026,Oct,10.5,3.7,6.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+European Union,Aggregate,2026,Q2,15.7,5.2,10.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+European Union,Aggregate,2026,Q3,15.7,5.3,10.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+European Union,Aggregate,2026,Aug,15.7,5.3,10.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+European Union,Aggregate,2026,Sep,15.8,5.3,10.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+European Union,Aggregate,2026,Oct,15.9,5.3,10.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Euro area,Aggregate,2026,Q2,15.3,5.5,9.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Euro area,Aggregate,2026,Q3,15.5,5.6,9.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Euro area,Aggregate,2026,Aug,15.4,5.6,9.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Euro area,Aggregate,2026,Sep,15.6,5.6,10.0,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Euro area,Aggregate,2026,Oct,15.7,5.6,10.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Australia,Country,2026,Q2,10.7,3.2,7.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Australia,Country,2026,Q3,10.8,3.4,7.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Australia,Country,2026,Aug,10.9,3.4,7.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Australia,Country,2026,Sep,11.1,3.5,7.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Australia,Country,2026,Oct,11.3,3.6,7.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Austria,Country,2026,Q2,9.7,5.5,4.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Austria,Country,2026,Q3,12.8,5.6,7.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Austria,Country,2026,Aug,13.1,5.8,7.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Austria,Country,2026,Sep,13.3,5.5,7.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Austria,Country,2026,Oct,13.2,5.7,7.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Belgium,Country,2026,Q2,19.1,5,14.1,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Belgium,Country,2026,Q3,21.1,4.9,16.2,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Belgium,Country,2026,Aug,21.1,4.9,16.2,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Belgium,Country,2026,Sep,21.1,5,16.1,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Belgium,Country,2026,Oct,,4.9,,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Canada,Country,2026,Q2,13.5,5.6,7.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Canada,Country,2026,Q3,12.8,5.5,7.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Canada,Country,2026,Aug,12.9,5.4,7.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Canada,Country,2026,Sep,13,5.5,7.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Canada,Country,2026,Oct,13.7,5.6,8.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Chile,Country,2026,Q2,23.5,8.2,15.3,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Chile,Country,2026,Q3,24.8,8.4,16.4,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Chile,Country,2026,Aug,24.8,8.4,16.4,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Chile,Country,2026,Sep,25.6,8.6,17.0,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Chile,Country,2026,Oct,,,,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Colombia,Country,2026,Q2,17.2,7,10.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Colombia,Country,2026,Q3,17.8,7.3,10.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Colombia,Country,2026,Aug,19.3,8,11.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Colombia,Country,2026,Sep,18.2,7,11.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Colombia,Country,2026,Oct,,,,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Costa Rica,Country,2026,Q2,15.7,5.9,9.8,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Costa Rica,Country,2026,Q3,16.9,5.3,11.6,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Costa Rica,Country,2026,Aug,16.9,5.3,11.6,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Costa Rica,Country,2026,Sep,17,4.8,12.2,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Costa Rica,Country,2026,Oct,,,,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Czechia,Country,2026,Q2,10.5,2.6,7.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Czechia,Country,2026,Q3,11,2.6,8.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Czechia,Country,2026,Aug,11.8,2.6,9.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Czechia,Country,2026,Sep,8.9,2.5,6.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Czechia,Country,2026,Oct,10.9,2.5,8.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Denmark,Country,2026,Q2,14.3,5.5,8.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Denmark,Country,2026,Q3,14.4,4.8,9.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Denmark,Country,2026,Aug,15.3,3.9,11.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Denmark,Country,2026,Sep,16.9,4.8,12.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Denmark,Country,2026,Oct,13.8,5.3,8.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Estonia,Country,2026,Q2,22.7,5.1,17.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Estonia,Country,2026,Q3,25.1,6.4,18.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Estonia,Country,2026,Aug,24.3,6.4,17.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Estonia,Country,2026,Sep,23.1,6.8,16.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Estonia,Country,2026,Oct,23.2,6.9,16.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Finland,Country,2026,Q2,23.7,8.8,14.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Finland,Country,2026,Q3,23.9,8.7,15.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Finland,Country,2026,Aug,22.8,8.3,14.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Finland,Country,2026,Sep,25.3,9,16.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Finland,Country,2026,Oct,26,8.5,17.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+France,Country,2026,Q2,21.6,6.8,14.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+France,Country,2026,Q3,21.2,6.7,14.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+France,Country,2026,Aug,20.9,6.7,14.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+France,Country,2026,Sep,21.7,6.7,15.0,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+France,Country,2026,Oct,21.5,6.7,14.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Germany,Country,2026,Q2,7.7,3.5,4.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Germany,Country,2026,Q3,7.6,3.6,4.0,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Germany,Country,2026,Aug,7.6,3.6,4.0,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Germany,Country,2026,Sep,7.6,3.6,4.0,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Germany,Country,2026,Oct,7.6,3.7,3.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Greece,Country,2026,Q2,18.8,7.7,11.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Greece,Country,2026,Q3,17.9,7.5,10.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Greece,Country,2026,Aug,17.2,7.3,9.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Greece,Country,2026,Sep,18,7.5,10.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Greece,Country,2026,Oct,14.7,7.3,7.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Hungary,Country,2026,Q2,13,3.9,9.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Hungary,Country,2026,Q3,15.1,4,11.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Hungary,Country,2026,Aug,15.4,4.1,11.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Hungary,Country,2026,Sep,14.6,4,10.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Hungary,Country,2026,Oct,12.6,3.9,8.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Iceland,Country,2026,Q2,12.4,4.5,7.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Iceland,Country,2026,Q3,12.4,4.8,7.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Iceland,Country,2026,Aug,12.4,4.8,7.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Iceland,Country,2026,Sep,12.5,4.9,7.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Iceland,Country,2026,Oct,12.6,4.9,7.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Ireland,Country,2026,Q2,11.4,4,7.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Ireland,Country,2026,Q3,11.3,3.8,7.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Ireland,Country,2026,Aug,11.2,3.8,7.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Ireland,Country,2026,Sep,11.4,3.8,7.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Ireland,Country,2026,Oct,11.5,3.8,7.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Israel,Country,2026,Q2,4.2,2.6,1.6,False,Unadjusted. Excluded from the seasonally adjusted comparison.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Israel,Country,2026,Q3,5.5,2.7,2.8,False,Unadjusted. Excluded from the seasonally adjusted comparison.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Israel,Country,2026,Aug,4.8,2.5,2.3,False,Unadjusted. Excluded from the seasonally adjusted comparison.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Israel,Country,2026,Sep,5.9,2.6,3.3,False,Unadjusted. Excluded from the seasonally adjusted comparison.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Israel,Country,2026,Oct,5,2.8,2.2,False,Unadjusted. Excluded from the seasonally adjusted comparison.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Italy,Country,2026,Q2,19,5.1,13.9,True,No matching 25+ rate after Q2 in this table.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Italy,Country,2026,Q3,21,,,True,No matching 25+ rate after Q2 in this table.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Italy,Country,2026,Aug,21.4,,,True,No matching 25+ rate after Q2 in this table.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Italy,Country,2026,Sep,21,,,True,No matching 25+ rate after Q2 in this table.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Italy,Country,2026,Oct,21.8,,,True,No matching 25+ rate after Q2 in this table.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Japan,Country,2026,Q2,4,2.4,1.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Japan,Country,2026,Q3,3.5,2.3,1.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Japan,Country,2026,Aug,3.5,2.4,1.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Japan,Country,2026,Sep,3.5,2.3,1.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Japan,Country,2026,Oct,3.2,2.3,0.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Korea,Country,2026,Q2,6.9,2.6,4.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Korea,Country,2026,Q3,6.6,2.6,4.0,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Korea,Country,2026,Aug,6.4,2.6,3.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Korea,Country,2026,Sep,6.1,2.4,3.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Korea,Country,2026,Oct,5.6,2.4,3.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Latvia,Country,2026,Q2,13.6,6.4,7.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Latvia,Country,2026,Q3,16.2,6,10.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Latvia,Country,2026,Aug,16.6,6,10.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Latvia,Country,2026,Sep,16.1,5.9,10.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Latvia,Country,2026,Oct,16.3,6,10.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Lithuania,Country,2026,Q2,12.2,5.9,6.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Lithuania,Country,2026,Q3,15.8,6,9.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Lithuania,Country,2026,Aug,15.7,6,9.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Lithuania,Country,2026,Sep,16.5,6,10.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Lithuania,Country,2026,Oct,15.9,6,9.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Luxembourg,Country,2026,Q2,20.5,6.1,14.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Luxembourg,Country,2026,Q3,21.8,6.2,15.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Luxembourg,Country,2026,Aug,21.6,6.3,15.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Luxembourg,Country,2026,Sep,22.7,6.2,16.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Luxembourg,Country,2026,Oct,22.3,6.2,16.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Mexico,Country,2026,Q2,5.9,2.2,3.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Mexico,Country,2026,Q3,6,2.2,3.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Mexico,Country,2026,Aug,6.2,2.2,4.0,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Mexico,Country,2026,Sep,5.6,2.1,3.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Mexico,Country,2026,Oct,6.2,2.3,3.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Netherlands,Country,2026,Q2,8.6,2.9,5.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Netherlands,Country,2026,Q3,8.7,3,5.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Netherlands,Country,2026,Aug,8.8,3,5.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Netherlands,Country,2026,Sep,8.8,3,5.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Netherlands,Country,2026,Oct,9.2,3,6.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+New Zealand,Country,2026,Q2,17.9,3.5,14.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+New Zealand,Country,2026,Q3,17.5,3.7,13.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+New Zealand,Country,2026,Aug,,,,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+New Zealand,Country,2026,Sep,,,,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+New Zealand,Country,2026,Oct,,,,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Norway,Country,2026,Q2,13.3,3,10.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Norway,Country,2026,Q3,14.2,2.9,11.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Norway,Country,2026,Aug,14.3,2.9,11.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Norway,Country,2026,Sep,16.6,2.9,13.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Norway,Country,2026,Oct,13.9,3,10.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Poland,Country,2026,Q2,12.1,2.8,9.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Poland,Country,2026,Q3,12.3,2.9,9.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Poland,Country,2026,Aug,12.4,2.9,9.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Poland,Country,2026,Sep,12.3,3,9.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Poland,Country,2026,Oct,12.3,3,9.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Portugal,Country,2026,Q2,19.2,4.7,14.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Portugal,Country,2026,Q3,20,4.6,15.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Portugal,Country,2026,Aug,19.9,4.6,15.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Portugal,Country,2026,Sep,19.2,4.6,14.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Portugal,Country,2026,Oct,19.3,4.7,14.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovak Republic,Country,2026,Q2,18.6,5.1,13.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovak Republic,Country,2026,Q3,18.3,5.1,13.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovak Republic,Country,2026,Aug,18.2,5.1,13.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovak Republic,Country,2026,Sep,18.2,5.1,13.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovak Republic,Country,2026,Oct,18.4,5.1,13.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovenia,Country,2026,Q2,14.6,3,11.6,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovenia,Country,2026,Q3,15.3,2.5,12.8,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovenia,Country,2026,Aug,15.3,2.4,12.9,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovenia,Country,2026,Sep,15.3,2.4,12.9,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Slovenia,Country,2026,Oct,,2.5,,True,Quarterly youth rates are repeated for months in each quarter.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Spain,Country,2026,Q2,23.9,9,14.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Spain,Country,2026,Q3,22.9,9.2,13.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Spain,Country,2026,Aug,22.8,9.2,13.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Spain,Country,2026,Sep,22.9,9.2,13.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Spain,Country,2026,Oct,23.3,9.2,14.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Sweden,Country,2026,Q2,24.8,6.5,18.3,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Sweden,Country,2026,Q3,22.5,6.7,15.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Sweden,Country,2026,Aug,22.9,6.8,16.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Sweden,Country,2026,Sep,21.7,6.7,15.0,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Sweden,Country,2026,Oct,23.6,6.1,17.5,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Switzerland,Country,2026,Q2,9.1,4.5,4.6,True,Only Q2 is available in this selection.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Switzerland,Country,2026,Q3,,,,True,Only Q2 is available in this selection.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Switzerland,Country,2026,Aug,,,,True,Only Q2 is available in this selection.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Switzerland,Country,2026,Sep,,,,True,Only Q2 is available in this selection.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Switzerland,Country,2026,Oct,,,,True,Only Q2 is available in this selection.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Türkiye,Country,2026,Q2,14,6.9,7.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Türkiye,Country,2026,Q3,14.2,7.1,7.1,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Türkiye,Country,2026,Aug,13.3,6.9,6.4,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Türkiye,Country,2026,Sep,14.9,7.2,7.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+Türkiye,Country,2026,Oct,14.4,7.2,7.2,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United Kingdom,Country,2026,Q2,16.2,3.3,12.9,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United Kingdom,Country,2026,Q3,15.1,3.1,12.0,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United Kingdom,Country,2026,Aug,15.1,3.1,12.0,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United Kingdom,Country,2026,Sep,,,,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United Kingdom,Country,2026,Oct,,,,True,Rolling quarters labeled by their middle month.,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United States,Country,2026,Q2,9.4,3.5,5.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United States,Country,2026,Q3,9.2,3.4,5.8,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United States,Country,2026,Aug,9.1,3.4,5.7,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United States,Country,2026,Sep,9.9,3.3,6.6,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+United States,Country,2026,Oct,9.3,3.4,5.9,True,,2026-12-10,4,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf

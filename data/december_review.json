@@ -1,0 +1,43 @@
+[
+  {
+    "id": "northeastern-ai-in-hiring-room-2026",
+    "date": "2026-12-02",
+    "label": "One survey, two denominators",
+    "status": "Related analysis",
+    "note": "The original report identified 8,174 people with hiring influence. Of the 8,163 answering the AI screening question, 12% reported hiring fewer entry-level staff and 3% more. Among the 47% asked the follow-up, the corresponding figures were 26% and 7%. The remaining 53% skipped that question. Both reports use the same summer survey.",
+    "url": "https://www.nuinfoinstitute.org/publications-1/ai-and-job-loss"
+  },
+  {
+    "id": "reed-december",
+    "date": "2026-12-29",
+    "label": "Reed graduate adverts",
+    "status": "Watch only",
+    "note": "Reed cited around 180,000 and 50,000 in July. December coverage reported a fall from 180,000 to 40,000 over about four years. The counting period, duplicate handling, coverage and matched market benchmark remain unclear. No national decline or AI attribution is inferred.",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+    "other": "https://www.reed.com/articles/how-to-get-a-job-in-a-tough-market"
+  },
+  {
+    "id": "iab-apprenticeships",
+    "date": "Undated",
+    "label": "German apprenticeship exposure study",
+    "status": "Await full paper",
+    "note": "IAB describes a 3.5% relative fall in vacancies in more exposed occupations using 2019–24 data. The project summary gives no paper date or complete diagnostics. The BIBB 3.5% national fall in new contracts refers to another outcome and period.",
+    "url": "https://iab.de/en/project/?id=14727412"
+  },
+  {
+    "id": "bgi-fewer-rungs-shortfall-2026",
+    "date": "2026-11",
+    "label": "The US employment shortfall",
+    "status": "Already counted",
+    "note": "The 1.5 million figure compares employment at all levels with an extrapolated pre-pandemic trend. Commentary on that estimate adds no independent observation.",
+    "url": "https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf"
+  },
+  {
+    "id": "korea-detail",
+    "date": "2026-12-11",
+    "label": "South Korean five-year age cells",
+    "status": "Wider age band used",
+    "note": "The public summary supports the change for ages 20–29. The more detailed 20–24 table could not be checked against the full attachment, so that estimate is excluded.",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793334"
+  }
+]

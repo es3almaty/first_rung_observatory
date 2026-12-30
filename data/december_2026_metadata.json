@@ -1,0 +1,694 @@
+[
+  {
+    "id": "dfe-apprenticeships-age-2025-26",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-10",
+    "observation_period": "2017/18 to 2025/26, with 2024/25 as annual comparator",
+    "population": "All apprenticeship starts in England by age at start",
+    "source_title": "Apprenticeships, academic year 2025/26",
+    "evidence_kind": "Administrative counts by age",
+    "study_family": "dfe-ilr",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2025-26"
+    ],
+    "source_locator": "Starts, participation and achievements by level and age. See also length of employment.",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "bibb-dual-contracts-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-09",
+    "observation_period": "Reporting year to September 30, 2026 vs 2025",
+    "population": "Entrants to dual vocational training and training applicants",
+    "source_title": "Ausbildungsmarkt 2026: Weniger Verträge",
+    "evidence_kind": "New contracts and training market balance",
+    "study_family": "bibb-dual-contracts-2026",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.bibb.de/de/pressemitteilung_231959.php"
+    ],
+    "source_locator": "BIBB release 39/2026, paragraphs on contracts, company supply and applicants still seeking a place",
+    "verification_level": "Official BIBB summary of contract survey and Federal Employment Agency data.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "ccrc-foothold-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12",
+    "observation_period": "Students first leaving college in 2005–2022, followed after exit",
+    "population": "Main sample entered at age 20 or younger. The 39% refers only to the qualifying BA subgroup.",
+    "source_title": "Finding a Foothold: Mapping Early Post-College Labor Market Transitions",
+    "evidence_kind": "Linked education and quarterly earnings records",
+    "study_family": "ccrc-foothold-2026",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://ccrc.tc.columbia.edu/wp-content/uploads/2026/12/finding-foothold-post-college-labor-transitions.pdf"
+    ],
+    "source_locator": "Research brief, pp. 1–3, first significant job definition and Figure 1 discussion",
+    "verification_level": "Primary brief checked. A historical association, with no causal placement estimate.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "ise-placements-2025-26",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-01",
+    "observation_period": "2025/26 vs 2024/25 recruitment cycles",
+    "population": "Employers offering structured work experience and recruitment",
+    "source_title": "University work experience pressure grows in talent pipeline",
+    "evidence_kind": "Structured employer survey",
+    "study_family": "ise-student-recruitment-2026",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://ise.org.uk/knowledge/insights/637/university_work_experience_pressure_grows_in_talent_pipeline",
+      "https://ise.org.uk/knowledge/insights/617/what_the_stabilised_graduate_market_really_looks_like"
+    ],
+    "source_locator": "ISE work experience analysis, opening results. Companion graduate analysis, hiring distribution.",
+    "verification_level": "Publisher’s survey results checked. Respondents describe their own experience or expectations.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "ise-student-recruitment-2026-recovery",
+      "ise-recruitment-assessment-2026"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "indeed-uk-experience-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-01",
+    "observation_period": "Q2 2025 and Q2 2026",
+    "population": "UK adults aged 18–24 and 25–64, plus a separate active jobseeker subsample",
+    "source_title": "Young UK Jobseekers Lose Confidence About Finding Work",
+    "evidence_kind": "Weighted Indeed and YouGov survey",
+    "study_family": "indeed-yougov-workforce-2026",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/"
+    ],
+    "source_locator": "Experience is the biggest hurdle and methodology",
+    "verification_level": "Publisher’s survey results checked. Respondents describe their own experience or expectations.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "ons-young-activity-aug-oct-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-15",
+    "observation_period": "August–October 2025 and 2026",
+    "population": "Ages 16–24, with wider UK comparators",
+    "source_title": "UK Labour Force Survey, unemployment, employment and economic inactivity by age",
+    "evidence_kind": "Seasonally adjusted household survey",
+    "study_family": "uk-lfs",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgwy/lms",
+      "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/aivz/lms",
+      "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/aiyl/lms",
+      "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+      "https://commonslibrary.parliament.uk/research-briefings/SN05871/"
+    ],
+    "source_locator": "ONS MGWY, AIVZ and AIYL, September middle-month rows. UK overview, section 5.",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "ons-hmrc-rti-2026-11",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-15",
+    "observation_period": "November 2026 vs November 2025",
+    "population": "Payrolled employees under 25 and all ages",
+    "source_title": "Earnings and employment from Pay As You Earn Real Time Information, UK: December 2026",
+    "evidence_kind": "Administrative payroll stock, early estimate",
+    "study_family": "uk-paye-rti",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/earningsandemploymentfrompayasyouearnrealtimeinformationuk/december2026",
+      "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+    ],
+    "source_locator": "Main points and age breakdown, payrolled employees",
+    "verification_level": "Primary ONS and HMRC bulletin checked. Provisional.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "ons-uk-neet-2026-q3",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-11-26",
+    "observation_period": "Q3 2026 vs Q2 2026 and Q3 2025",
+    "population": "All UK residents aged 16–24",
+    "source_title": "Young people not in education, employment or training (NEET), UK: November 2026",
+    "evidence_kind": "Household survey estimates",
+    "study_family": "uk-lfs",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/bulletins/youngpeoplenotineducationemploymentortrainingneet/november2026",
+      "https://commonslibrary.parliament.uk/research-briefings/SN05871/"
+    ],
+    "source_locator": "Main points",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "ons-uk-neet-2026-q2"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "ons-uk-vacancies-dec2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-15",
+    "observation_period": "September–November 2026 vs June–August 2026 and September–November 2025",
+    "population": "Vacancies across covered UK industries",
+    "source_title": "Vacancies and jobs in the UK: December 2026",
+    "evidence_kind": "Seasonally adjusted vacancy survey",
+    "study_family": "ons-vacancy-survey",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/december2026",
+      "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms"
+    ],
+    "source_locator": "Main points and AP2Y, October 2025, July, September and October 2026 rows",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "ons-uk-vacancies-oct2026"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "bls-age-nov2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-04",
+    "observation_period": "November 2025, October and November 2026",
+    "population": "Labor force aged 20–24 and 25–54",
+    "source_title": "The Employment Situation, November 2026",
+    "evidence_kind": "Current Population Survey (CPS), seasonally adjusted",
+    "study_family": "us-cps",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+    ],
+    "source_locator": "Table A-10, age and sex, both sexes",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "bls-employment-oct2026-youth"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "bls-jolts-oct2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-01",
+    "observation_period": "October 2026 and revised September 2026",
+    "population": "Covered nonfarm establishments, all career stages",
+    "source_title": "Job Openings and Labor Turnover, October 2026",
+    "evidence_kind": "Seasonally adjusted establishment survey",
+    "study_family": "bls-jolts",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
+    ],
+    "source_locator": "Summary, hires, September revisions",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "bls-jolts-sep2026"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "canada-lfs-nov2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-04",
+    "observation_period": "November 2025 to November 2026",
+    "population": "People aged 15–24 and 25–54",
+    "source_title": "Labour Force Survey, November 2026",
+    "evidence_kind": "Seasonally adjusted household survey",
+    "study_family": "canada-lfs",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/t001a-eng.htm"
+    ],
+    "source_locator": "Table 1, both genders combined, rows for ages 15–24 and 25–54",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "oecd-age-gaps-oct2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-10",
+    "observation_period": "Q2, Q3 and August through October 2026",
+    "population": "Each age group’s labor force, 15–24 vs 25+",
+    "source_title": "Unemployment rates, October 2026",
+    "evidence_kind": "Harmonized unemployment rates by age",
+    "study_family": "oecd-infra-annual",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf",
+      "https://www.oecd.org/en/data/insights/statistical-releases/2026/12/unemployment-rates-updated-december-2026.html",
+      "https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/11/unemployment-rates-oecd-11-2026.pdf"
+    ],
+    "source_locator": "December release, Table 4, p. 7, including country footnotes",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "mom-sg-entry-vacancies-2026q3",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-21",
+    "observation_period": "June and September 2026",
+    "population": "Graduate-suitable PMET postings vs broader PMET survey vacancies",
+    "source_title": "Labour Market Report Third Quarter 2026",
+    "evidence_kind": "Portal data and vacancy survey",
+    "study_family": "sg-mom-lmr-2026q3",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/labour-market-report-third-quarter-2026.pdf",
+      "https://stats.mom.gov.sg/publications/report-labour-market-third-quarter-2026/"
+    ],
+    "source_locator": "Printed p. 6, note 6 and p. 19, note 10",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "korea-jobs-admin-2025",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-11",
+    "observation_period": "2024 to 2025",
+    "population": "Employment positions by age, including ages 20–29",
+    "source_title": "2025년 일자리행정통계 결과 (2025 administrative statistics on jobs)",
+    "evidence_kind": "Administrative employment positions",
+    "study_family": "kr-positions",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793334",
+      "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156793334&pWise=mSub&pWiseSub=C3"
+    ],
+    "source_locator": "Official Korean release, changes by age and total positions",
+    "verification_level": "Rounded figures in the ministry release and government summary checked. Detailed five-year age cells excluded.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "india-plfs-2026-11",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-15",
+    "observation_period": "October and November 2026",
+    "population": "Ages 15–29 and ages 15+, both sexes",
+    "source_title": "Periodic Labour Force Survey, Monthly Bulletin, November 2026",
+    "evidence_kind": "Household survey, current weekly status",
+    "study_family": "india-plfs",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://mospi.gov.in/uploads/publications_reports/publications_reports1797330065513_2b33cfec-5b9e-4518-8091-9a50c8b04506_Monthly_Bulletin_Nov_2026.pdf#page=11",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&lang=1&reg=3"
+    ],
+    "source_locator": "Statements 2 and 3, rural + urban, persons",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "kazakhstan-lfs-2026q3",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-11-12",
+    "observation_period": "Q3 2025 vs Q3 2026",
+    "population": "Labor force ages 15–34 and 15+",
+    "source_title": "The situation on the labor market (III quarter 2026)",
+    "evidence_kind": "National employment survey",
+    "study_family": "kz-lfs",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://stat.gov.kz/en/industries/labor-andincome/stat-empt-unempl/publications/520687/",
+      "https://stat.gov.kz/en/news/t%D0%B5%D0%B5he-situation-in-the-labor-market/"
+    ],
+    "source_locator": "Main labor market indicators, third-quarter rows",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "statssa-qlfs-2026q3",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-11-10",
+    "observation_period": "Q3 2016 and Q3 2026",
+    "population": "Ages 15–34 vs 35–64 and separate cross-section for 15–24",
+    "source_title": "Quarterly Labour Force Survey, Q3 2026",
+    "evidence_kind": "National household survey",
+    "study_family": "za-qlfs",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://www.statssa.gov.za/publications/P0211/Presentation%20QLFS%20Q3%202026.pdf#page=23"
+    ],
+    "source_locator": "Presentation pp. 23–24, official unemployment by age group",
+    "verification_level": "Primary statistical table checked. Descriptive estimates only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "stanford-adp-nov2026-exposure-age",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-17",
+    "observation_period": "November 2026 vs November 2025. October annual rates shown separately.",
+    "population": "US employees aged 22–25, 26–30 and all ages",
+    "source_title": "Canaries Dashboard: Employment in AI-exposed occupations shrank",
+    "evidence_kind": "Private payroll sample linked to occupation exposure",
+    "study_family": "adp-stanford-canaries",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-2",
+      "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank"
+    ],
+    "source_locator": "Early-career workers and full-sample summary. October release checked separately.",
+    "verification_level": "Primary monthly releases checked. No independent analysis of payroll microdata.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "stanford-adp-sep2026-exposure-age",
+      "stanford-canaries-2026"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "oecd-employment-ai-2026-12",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-01",
+    "observation_period": "2026 OECD AI surveys, employer reports over the preceding year",
+    "population": "AI-adopting employers and the subset attributing a reduction partly or mainly to AI",
+    "source_title": "The employment impact of AI",
+    "evidence_kind": "Cross-country employer survey",
+    "study_family": "oecd-ai-2026",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+    ],
+    "source_locator": "Key messages and section on employment reductions, early-career impact and hiring freezes",
+    "verification_level": "Publisher’s survey results checked. Respondents describe their own experience or expectations.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "mom-sg-employers-ai-2026q3",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-21",
+    "observation_period": "Q1 and Q3 2026, with a three-year outlook from Q3",
+    "population": "AI-adopting firms responding to the ministry survey",
+    "source_title": "Labour Market Report Third Quarter 2026, AI adoption among firms",
+    "evidence_kind": "Official employer survey, multiple responses on current changes",
+    "study_family": "sg-mom-lmr-2026q3",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/labour-market-report-third-quarter-2026.pdf",
+      "https://stats.mom.gov.sg/publications/report-labour-market-third-quarter-2026/"
+    ],
+    "source_locator": "Printed pp. 22–24, note 12, Figure 4 and following paragraphs",
+    "verification_level": "Publisher’s survey results checked. Respondents describe their own experience or expectations.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "mom-sg-entry-vacancies-2026q3"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "dorn-swiss-unemployment-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-11",
+    "observation_period": "November 2022 to October 2026 within a longer administrative panel",
+    "population": "Swiss occupation–industry cells with identifiable prior work",
+    "source_title": "Generative AI and Unemployment",
+    "evidence_kind": "Within-industry event study of unemployment insurance records",
+    "study_family": "ch-ui-dorn",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.rfberlin.com/wp-content/uploads/2026/12/26338.pdf"
+    ],
+    "source_locator": "December 11 manuscript, abstract and introduction, pp. 1–3. The series cover is dated November.",
+    "verification_level": "Original working paper checked. Conditional estimates, no replication.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "cleveland-job-finding-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-11-09",
+    "observation_period": "2015–19 vs May 2025–April 2026 for rates and January 2024–April 2026 for flows",
+    "population": "US workers aged 23–54 with a 23–30 subgroup",
+    "source_title": "Job Finding and Unemployment in the Age of AI",
+    "evidence_kind": "CPS occupational comparisons and linked monthly transitions",
+    "study_family": "us-cps",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai"
+    ],
+    "source_locator": "Economic Commentary 2026-26, data and Figure 1 onward",
+    "verification_level": "Original Federal Reserve commentary and methods checked.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "boc-job-finding-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-08",
+    "observation_period": "2015–19 average vs 2025",
+    "population": "Workers classified by occupational exposure",
+    "source_title": "Early signs of AI-driven adjustments in Canada’s labour market",
+    "evidence_kind": "Occupation-level exposure regressions",
+    "study_family": "canada-lfs",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://www.bankofcanada.ca/2026/08/sparks-at-bank-article-2026-19/"
+    ],
+    "source_locator": "Table 2 and discussion of bounds",
+    "verification_level": "Primary central bank analysis checked. Results depend on the exposure mapping.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "fairlie-wu-graduates-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-09",
+    "observation_period": "CPS 2022–26 with summer 2026 follow-up through August",
+    "population": "Ages 22–25, bachelor’s as highest degree, out of school",
+    "source_title": "The Early Impacts of AI on Employment among Recent College Graduates",
+    "evidence_kind": "Difference-in-differences and event studies",
+    "study_family": "us-cps",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://docs.iza.org/dp18945.pdf",
+      "https://laborhub.ilr.cornell.edu/publications/85/"
+    ],
+    "source_locator": "IZA DP 18945, abstract, introduction and Tables 1–3. Cornell listing dated December 17.",
+    "verification_level": "Original discussion paper checked. The December listing is not a new study.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "yale-budget-lab-nov2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-17",
+    "observation_period": "Through November 2026",
+    "population": "US workforce, occupational comparisons",
+    "source_title": "AI Labor Market Tracker",
+    "evidence_kind": "Repeated CPS comparisons, occupational change and matched groups",
+    "study_family": "us-cps",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://interactives.budgetlab.yale.edu/tools/ai-labor-market-tracker/?tab=current-update"
+    ],
+    "source_locator": "Current Update, December 17, 2026",
+    "verification_level": "Dated tracker summary checked. This entry is a release update.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "yale-budget-lab-sdid-oct2026"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "anthropic-undercurrents-dec2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-15",
+    "observation_period": "Post-pandemic CPS comparison through 2026, user survey April–October 2026",
+    "population": "US workers with a current or previous occupation. Separate Claude survey respondents.",
+    "source_title": "Anthropic Economic Index report: Undercurrents",
+    "evidence_kind": "Usage-weighted occupational comparison and separate user survey",
+    "study_family": "us-cps",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.anthropic.com/research/economic-index-december-2026-report"
+    ],
+    "source_locator": "Sections 5 and 6, unemployment by occupation and hiring expectations",
+    "verification_level": "Published study and scope limitation checked. Overlaps US CPS analyses.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "anthropic-massenkoff-mccrory-observed-exposure-2026"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "google-atlas-2026-12",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-15",
+    "observation_period": "August 29–September 25, 2026 for apps and AI Mode. September 12–October 9 for the API.",
+    "population": "Gemini App, AI Mode and Gemini API interactions in 151 countries",
+    "source_title": "Useful, Ubiquitous, Uneven: Findings from Google’s AI & Economy ATLAS 2.0",
+    "evidence_kind": "Platform use mapped to occupations",
+    "study_family": "google-atlas2",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://arxiv.org/abs/2612.24667",
+      "https://ai.google/static/documents/GoogleATLAS2.0.pdf#page=6"
+    ],
+    "source_locator": "Abstract and ATLAS 2.0 report, sample description",
+    "verification_level": "Author abstract and report sampling frame checked.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "bgi-consequence-gap-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-11",
+    "observation_period": "2020 to mid-2026",
+    "population": "Entry-level postings in 32 technology occupations",
+    "source_title": "The Consequence Gap",
+    "evidence_kind": "Postings analysis and practitioner interviews",
+    "study_family": "bgi-consequence-gap",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://www.burningglassinstitute.org/research/the-consequence-gap"
+    ],
+    "source_locator": "Publisher’s research summary, code review result",
+    "verification_level": "Publisher summary checked. The linked technical PDF was unavailable. Scope limited to the publisher’s wording.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "autor-patent-lawyers-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-10",
+    "observation_period": "Three-month experiment with assessments at 10 and 90 days. September paper revised in October 2026.",
+    "population": "133 practicing patent lawyers in 11 US firms",
+    "source_title": "Does AI Assistance Enhance or Erode Expertise? Evidence from a Three-Month Field Experiment in Patent Drafting",
+    "evidence_kind": "Preregistered randomized field experiment",
+    "study_family": "autor-patent-trial",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://www.nber.org/papers/w35720"
+    ],
+    "source_locator": "NBER Working Paper 35720, October revision, abstract",
+    "verification_level": "Author abstract and revision date checked. Randomization supports task-specific inference.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "brosch-apprentices-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-10",
+    "observation_period": "October 2025 to January 2026",
+    "population": "Final-year IT apprentices in Germany",
+    "source_title": "Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers",
+    "evidence_kind": "Randomized task experiment",
+    "study_family": "brosch-apprentices",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://www.ifo.de/en/cesifo/publications/2026/working-paper/task-expansion-generative-ai-experimental-evidence-middle-skilled",
+      "https://www.ifo.de/DocDL/cesifo1_wp13045.pdf"
+    ],
+    "source_locator": "CESifo Working Paper 13045, abstract and section 3.1",
+    "verification_level": "Paper, sample and collection period checked. Causal evidence is limited to the tested tasks.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  },
+  {
+    "id": "indeed-graduate-uk-dec2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-01",
+    "observation_period": "Year-over-year posting comparison published December 1, 2026. Exact cutoff unspecified.",
+    "population": "UK graduate postings and all Indeed UK postings",
+    "source_title": "Young UK Jobseekers Lose Confidence About Finding Work",
+    "evidence_kind": "Commercial recruitment platform",
+    "study_family": "indeed-uk-postings",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://hiringlab.indeed.com/uk/blog/2026/12/01/young-uk-jobseekers-lose-confidence-about-finding-work/",
+      "https://hiringlab.indeed.com/uk/blog/2026/12/21/uk-labour-market-snapshot-december-2026/"
+    ],
+    "source_locator": "Paragraph beginning with the UK job market, before the experience section",
+    "verification_level": "Original platform summary checked. Distinct from the YouGov survey in the same article.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "indeed-uk-2026",
+      "indeed-uk-snapshot-oct2026"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "fed-grads-2026-q3",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-11-02",
+    "observation_period": "Q2 and Q3 2026, June and September three-month averages",
+    "population": "Recent college graduates aged 22–27, with the labor force and employed graduates as distinct denominators",
+    "source_title": "The Labor Market for Recent College Graduates",
+    "evidence_kind": "Seasonally adjusted CPS-based series",
+    "study_family": "us-cps",
+    "accession_class": "Earlier evidence added in December",
+    "source_urls": [
+      "https://www.newyorkfed.org/research/college-labor-market"
+    ],
+    "source_locator": "Q3 highlights and archived November extracts",
+    "verification_level": "New York Fed Q3 release checked against the preserved December 2 chart data.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [
+      "fed-grads-2026"
+    ],
+    "independent_replication": false
+  },
+  {
+    "id": "anthropic-interview-perspectives-2026",
+    "added_on": "2026-12-30",
+    "publication_date": "2026-12-10",
+    "observation_period": "September 29 to October 7, 2026",
+    "population": "Claude users giving interviews across countries",
+    "source_title": "What Half a Million People Want from AI",
+    "evidence_kind": "Voluntary interviews with AI users",
+    "study_family": "anthropic-interviewer",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/",
+      "https://www.anthropic.com/institute/your-thoughts-on-ai/about/"
+    ],
+    "source_locator": "Figure 6, accounts of economic effects, and research design",
+    "verification_level": "Original interview analysis and study dates checked. Interpretive context only.",
+    "verified_on": "2026-12-30",
+    "related_existing_ids": [],
+    "independent_replication": false
+  }
+]

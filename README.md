@@ -1,8 +1,16 @@
-# Current replacement package · 2 December 2026
+# First Rung Observatory | December 30, 2026
 
-Statistical trends and relative recovery refreshed from verified primary releases. The 96-observation ledger and restored quarterly PDF are unchanged. This package has not been deployed.
+[Year-end review](december-2026-synthesis.html) · [Evidence ledger](data/evidence.csv) · [Methods and changes](YEAR_END_2026.md) · [Validation record](YEAR_END_VALIDATION.json)
 
-Start with [update notes](STATISTICAL_UPDATE_NOTES.md), [source register](STATISTICAL_UPDATE_SOURCES.json), [validation](STATISTICAL_UPDATE_VALIDATION.json), and [revision register](data/trend_revisions.csv). Unzip and copy all contents to the existing repository root when ready to publish; retain the existing no-build Netlify configuration. Earlier notes below describe historical releases and their then-current vintages.
+The year-end edition contains 130 observations. The site is static and has no build step. Serve the repository root via HTTP so the browser can load the data files. Netlify uses the existing root configuration.
+
+Run `python3 tools/validate_year_end.py` to check this release. The dated notes and scripts below refer to earlier releases.
+
+## Archived release notes for December 2, 2026
+
+Statistical trends and relative recovery refreshed from verified primary releases. The 96-observation ledger and restored quarterly PDF are unchanged.
+
+[Notes](STATISTICAL_UPDATE_NOTES.md) · [Previous sources](audit/2026-12-30/baseline_STATISTICAL_UPDATE_SOURCES.json) · [Validation](STATISTICAL_UPDATE_VALIDATION.json)
 
 ## Quarterly PDF restored · 1 December 2026
 

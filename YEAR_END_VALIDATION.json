@@ -1,0 +1,45 @@
+{
+  "release": "2026-12-30-year-end",
+  "status": "passed",
+  "observations": 130,
+  "prior_preserved": 96,
+  "added": 34,
+  "source_labels": 94,
+  "december_publications_or_versions": 24,
+  "earlier_additions": 10,
+  "related_or_excluded_reviews": 5,
+  "metadata_groups": 26,
+  "country_periods": 210,
+  "country_moves": {
+    "Q2 to Q3": {
+      "wider": 19,
+      "narrower": 14,
+      "unchanged": 2
+    },
+    "Aug to Oct": {
+      "wider": 15,
+      "narrower": 13
+    },
+    "Sep to Oct": {
+      "wider": 12,
+      "narrower": 13,
+      "unchanged": 3
+    }
+  },
+  "apprenticeship_years": 9,
+  "annual_change_under25": -1290,
+  "annual_change_all": 24920,
+  "trend_rows": 72,
+  "revision_rows": 14,
+  "attribution_ids": [
+    "dorn-swiss-unemployment-2026",
+    "fairlie-wu-graduates-2026",
+    "emanuel-harrington-pallais-proximity-2026"
+  ],
+  "local_references": "passed",
+  "ledger_csv_json": "equal",
+  "javascript_syntax": "passed",
+  "ledger_sha256": "91b8572d6b42ecd4e9848e26aa03d53839be6ed11e97f2eeab5855051fe9b9d9",
+  "november_pdf_sha256": "8e82b5876218de9951ac2ca0c032ccf82918a95807922e50db332beaa844b370",
+  "scope": "Local files and calculations. No source microdata replication, remote link testing or deployment test in this script."
+}

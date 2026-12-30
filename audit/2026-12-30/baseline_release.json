@@ -1,0 +1,15 @@
+{
+  "project": "First Rung Observatory",
+  "release": "2026-12-02-statistical-update",
+  "expected_source_count": 96,
+  "previous_source_count": 96,
+  "files_at_repository_root": true,
+  "netlify_publish_directory": ".",
+  "canonical_site": "https://firstrung.ewansimpson.org/",
+  "source_documentation": "STATISTICAL_UPDATE_NOTES.md",
+  "preserved_vintage": "Original August trends and recovery retained in audit/2026-12-02 and separate displayed vintages",
+  "note": "Statistical panels only; 96 ledger observations and restored November PDF unchanged. Complete local replacement package; no repository write or deployment.",
+  "expected_observation_count": 96,
+  "baseline_commit": "6b84bd7a165c289f9b3b77ff1a28f6e583c7c5dd",
+  "statistics_checked_on": "2026-12-02"
+}

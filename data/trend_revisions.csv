@@ -1,4 +1,4 @@
-series,period,previous_value,current_value,previous_vintage,current_vintage,classification,url
+﻿series,period,previous_value,current_value,previous_vintage,current_vintage,classification,url
 UK vacancies,Jun–Aug 2025,737,738,2026-08-18,2026-11-17,Difference from inherited chart; not asserted to be solely a statistical revision,https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
 UK vacancies,Jul–Sep 2025,729,728,2026-08-18,2026-11-17,Difference from inherited chart; not asserted to be solely a statistical revision,https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
 UK vacancies,Aug–Oct 2025,728,726,2026-08-18,2026-11-17,Difference from inherited chart; not asserted to be solely a statistical revision,https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
@@ -7,3 +7,9 @@ Unemployment,2026 Q1,5.7,5.6,2026-Q2,2026-11-02,Difference from inherited chart;
 Underemployment,2026 Q1,41.5,41.4,2026-Q2,2026-11-02,Difference from inherited chart; not asserted to be solely a statistical revision,https://www.newyorkfed.org/research/college-labor-market
 UK vacancies,Jun–Aug 2026,702,708,2026-09-15,2026-11-17,Later published estimate versus initial bulletin,https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
 UK vacancies,Jul–Sep 2026,691,697,2026-10-20,2026-11-17,Later published estimate versus initial bulletin,https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
+UK vacancies,Sep–Nov 2025,730,732,2026-11-17,2026-12-15,"Published AP2Y revision, thousands",https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
+UK vacancies,Jun–Aug 2026,708,707,2026-11-17,2026-12-15,"Published AP2Y revision, thousands",https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
+UK vacancies,Jul–Sep 2026,697,700,2026-11-17,2026-12-15,"Published AP2Y revision, thousands",https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
+UK vacancies,Aug–Oct 2026,690,695,2026-11-17,2026-12-15,"Published AP2Y revision, thousands",https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms
+"OECD unemployment, ages 15–24",Sep 2026,11.5,11.6,2026-11-10,2026-12-10,Percent of youth labor force. Previous release: https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/11/unemployment-rates-oecd-11-2026.pdf,https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf
+US JOLTS hires,Sep 2026,5.4,5.5,2026-11-03,2026-12-01,"Millions, rounded. BLS reports an upward revision of 67,000 hires.",https://www.bls.gov/news.release/archives/jolts_12012026.htm

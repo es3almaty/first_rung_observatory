@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>First Rung Observatory</title>
-  <meta name="description" content="An auditable evidence baseline tracking pressure at the point where young people enter the labour market." />
+  <meta name="description" content="First Rung Observatory tracks access to paid work, graduate hiring, apprenticeships and the development of expertise as employers adopt AI." />
   <link rel="canonical" href="https://firstrung.ewansimpson.org/" />
   <meta property="og:site_name" content="First Rung Observatory" />
   <meta property="og:title" content="First Rung Observatory | Evidence on Early-Career Work" />
   <meta property="og:url" content="https://firstrung.ewansimpson.org/" />
-  <link rel="stylesheet" href="styles.css?v=20261202" />
+  <link rel="stylesheet" href="styles.css?v=20261230" />
 </head>
 <body>
   <header class="topbar">
@@ -17,39 +17,271 @@
       <span class="brand-mark">FR</span>
       <span><strong>First Rung Observatory</strong><small>Entry · Work design · AI · Capability</small></span>
     </a>
-    <nav>
-      <a href="#overview">Overview</a>
-      <a href="#trends">Trends</a>
-      <a href="#recovery">Recovery</a><a href="#attribution">Attribution</a>
-      <a href="#threshold">Threshold</a>
-      <a href="#ladder">First rung</a>
-      <a href="#evidence">Evidence</a>
-      <a href="#sources">Sources</a>
-      <a href="#method">Method</a>
+
+    <nav aria-label="Main navigation">
+      <a href="#year-end">Year-end</a><a href="#international">Countries</a><a href="#trends">Trends</a>
+      <a href="#recovery">UK recovery</a><a href="#attribution">AI &amp; work</a><a href="#evidence">Evidence</a>
+      <a href="#sources">Sources</a><a href="#archive">Archive</a>
     </nav>
   </header>
-
   <main>
     <section class="hero" id="overview">
-      <div class="hero-banner-wrap">
-        <img class="hero-banner" src="assets/first-rung-hero.png" alt="First Rung Observatory banner showing a pathway from education to work with early signals, accumulating evidence, and an action threshold." />
-      </div>
-      <div class="hero-copy hero-copy-below">
-        <div class="eyebrow"><span>INDEPENDENT RESEARCH OBSERVATORY</span><span>Evidence ledger · Consolidated 30 November 2026</span></div>
-        <h1>When is the evidence enough?</h1>
-        <p class="lede">The Observatory tracks how young people enter work, develop competence and progress as AI and workplace practices change. We see multiple, sometimes contradictory signals; we cannot yet establish how much, if any, of the change AI has caused. The purpose is to make uncertainty visible before it becomes an excuse for inaction.</p>
+      <div class="hero-copy">
+        <div class="eyebrow"><span>Year-end review</span><span>30 December 2026</span></div>
+        <h1>Who gets the chance to gain experience?</h1>
+        <p class="lede">More apprenticeships, lower unemployment and rising payrolls can each tell a different story about young people’s prospects. The First Rung Observatory follows who gets into paid work, what they learn and how they progress as employers adopt AI.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#november-consolidated">November evidence update</a>
-          <a class="btn" href="downloads/first-rung-quarterly-november-2026.pdf" download title="Signals Without Certainty · Issue 01, November 2026 · 17 pages, 1.4 MB">Quarterly briefing · Nov 2026 (PDF)</a>
-          <a class="btn" href="#evidence">Explore the evidence</a>
-          <a class="btn" href="data/evidence.csv" download>Download evidence CSV</a>
+          <a class="btn primary" href="december-2026-synthesis.html">Read the year-end review</a>
+          <a class="btn" href="#evidence" data-release="new">Explore 34 additions</a>
         </div>
-        <p class="guardrail">No composite score. Labour-market outcomes, work-organization mechanisms, AI-exposure signals and counter-evidence stay visibly distinct.</p>
-        <div class="observatory-status"><span id="statusEvidence">Loading evidence baseline…</span><span>Ledger · 96 observations; statistics checked · 2 Dec 2026</span></div>
+      </div>
+      <div class="hero-banner-wrap"><img class="hero-banner" width="1672" height="941" src="assets/first-rung-hero.png" alt="First Rung Observatory. A broken step between education and work connects the early signals to the decision to act." /></div>
+      <div class="observatory-status"><span id="statusEvidence">130 observations</span>
+       <a href="data/evidence.csv" download>Full ledger (CSV)</a><a href="data/evidence.json" download>Full ledger (JSON)</a>
+       <a href="downloads/first-rung-quarterly-november-2026.pdf" download>Signals Without Certainty · November quarterly (PDF)</a>
+       <a href="#method">How we assess evidence</a>
+      </div>
+    </section>
+    <section class="section lead-study" id="year-end">
+      <div class="story">
+        <div class="kicker">England &nbsp; / &nbsp; Apprenticeship starts</div>
+        <h2>24,920 more starts. Who took them up?</h2>
+        <p>England recorded 378,420 apprenticeship starts in 2025/26, up 7% on the previous year. The number of starts among people aged 25 and over grew by 26,210. For those under 25, the total fell by 1,290.</p>
+        <p>There is a further distinction. Where length of service was known, 47.5% of those starting an apprenticeship had already worked for their employer for more than a year. How many places took someone into paid work for the first time?</p>
+        <p class="byline"><a href="https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2025-26" target="_blank" rel="noopener">Department for Education · 10 Dec 2026</a></p>
+      </div>
+      <div class="start-chart">
+       <div class="chart-top"><h3>Change in starts by age</h3>
+       <label>Compare 2025/26 with <select id="compareStart"><option value="7">2024/25</option><option value="0">2017/18</option></select></label></div>
+       <div id="ageBars" aria-live="polite"></div>
+       <div class="chart-footer"><span>England · Number of starts</span><a href="data/england_apprenticeships.csv" download>All nine years (CSV)</a></div>
+       <details class="numbers"><summary>See counts for each age group</summary><div id="startTable" class="table-scroll"></div></details>
+      </div>
+    </section>
+    <section id="december" class="section yearread">
+      <div class="section-head split"><div><span class="kicker">December evidence</span><h2>What changed in the assessment?</h2></div><p>There is more evidence of pressure on the routes into work. It varies considerably across countries and occupations. The case for protecting paid learning opportunities remains stronger than the case for attributing a particular share of job losses to AI.</p></div>
+      <div class="insights">
+       <article><span>Canada &nbsp; / &nbsp; Employment rates</span><h3>Young people lost ground</h3><p>In the year to November, the share of 15–24-year-olds in employment fell 1.1 percentage points. At ages 25–54 it rose 0.3 points. The two rates use the population in each age group as their denominator.</p><a href="#evidence" data-entry="canada-lfs-nov2026">Inspect the Canadian figures</a></article>
+       <article><span>United States &nbsp; / &nbsp; Payrolls</span><h3>Weakness extended beyond the most exposed jobs</h3><p>In November, payroll employment at ages 22–25 fell 3.1% on the year across the ADP sample. All five AI exposure groups shrank. A separate study found no significant relative spike in unemployment for young graduates over the summer.</p><a href="#trends">View the payroll series</a><a href="#evidence" data-entry="fairlie-wu-graduates-2026">Check the graduate study</a></article>
+       <article><span>Singapore &nbsp; / &nbsp; Employer survey</span><h3>Openings fell while some employers expected growth</h3><p>Advertised openings suitable for new graduates in professional, managerial, executive and technical roles fell from 31,700 in June to 30,000 in September. Among AI adopters, 30.9% expected to need more entry-level workers over three years and 14.8% fewer. Those expectations remain untested.</p><a href="#evidence" data-entry="mom-sg-employers-ai-2026q3">Read the survey evidence</a></article>
+      </div>
+      <div class="question"><h3>What to ask employers in 2027</h3><p>How many people did you take on in their first paid role? Who supervised them, and what could they do independently after a year? If software took over the work on which previous recruits learned, which tasks replaced it and who paid for the time to teach them?</p></div>
+      <details class="checks"><summary>Claims we qualified or kept outside the ledger</summary><div id="checks"></div></details>
+    </section>
+    <section class="section" id="international">
+     <div class="section-head split"><div><span class="kicker">Country comparison &nbsp; / &nbsp; OECD</span><h2>Are young people gaining ground?</h2></div>
+     <p>Compare unemployment rates for ages 15–24 and 25 and over within each country. The gap can narrow when unemployment rises for older workers. Check the two rates before interpreting the change.</p></div>
+     <div class="explorer">
+      <div class="explorer-tools">
+       <label>Economy or area<select id="area"></select></label>
+       <label>Period in 2026<select id="window"><option value="0">Q2 to Q3</option><option value="1">August to October</option><option value="2">September to October</option></select></label>
+       <p>Unemployment as a share of each age group’s labor force</p>
+      </div>
+      <div class="explore-body"><div id="countryChart" aria-live="polite"></div><div id="countryRead" aria-live="polite"></div></div>
+      <details class="numbers"><summary>Compare all countries for this period</summary><div class="table-scroll" id="allCountries"></div></details>
+      <div class="chart-footer"><span><a href="https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/12/unemployment-rates-oecd-12-2026.pdf#page=7" target="_blank" rel="noopener">OECD · Table 4 · 10 Dec 2026</a> · Gaps in percentage points</span><a href="data/oecd_age_gaps.csv" download>Download country data (CSV)</a></div>
+     </div>
+     <p class="era-note">Coverage includes all 38 OECD members and four aggregates. The comparison omits periods without both age groups and excludes Israel’s unadjusted rates from the counts. Chile, Costa Rica and the UK use rolling quarters. Belgium and Slovenia repeat quarterly youth data for monthly observations. Changes use published rates rounded to one decimal and do not test statistical significance.</p>
+    </section>
+    <section class="section pulse" id="trends">
+      <div class="section-head split">
+        <div><span class="kicker">STATISTICAL UPDATE · CHECKED 30 DECEMBER 2026</span><h2>Different measures, different signals</h2></div>
+        <p>US graduate outcomes, young-worker exposure groups and UK labor demand have different populations and denominators. Each panel shows its observation period and release date. Historical values remain available by vintage.</p>
+      </div>
+      <div class="signature-grid">
+        <article class="signature-card fed-feature">
+          <div class="signature-topline"><div><span class="micro">FIRST-RUNG OUTCOME · US · Q3 2026</span><h3>Recent-graduate outcomes</h3></div><span class="evidence-role">Outcome</span></div>
+          <div class="fed-feature-metrics">
+            <div class="fed-feature-metric"><b id="fedUnemp">5.2%</b><span>unemployment</span><small id="fedUnempMove"></small></div>
+            <div class="fed-feature-metric"><b id="fedUnder">42.5%</b><span>underemployment</span><small id="fedUnderMove"></small></div>
+          </div>
+          <label class="chart-control">Chart measure <select id="fedMeasure"><option value="Unemployment">Unemployment</option><option value="Underemployment">Underemployment</option></select></label>
+          <svg id="fedChart" class="stat-chart" viewBox="0 0 560 240" role="img" aria-label="Recent-graduate outcomes"></svg>
+          <p id="fedChartDetail" class="point-detail" aria-live="polite"></p>
+          <p id="fedNote" class="signature-note"></p>
+          <details class="data-detail"><summary>Data, definitions and revisions</summary><div id="fedTable"></div><p id="fedRevision"></p><p>Original chart:</p><div id="fedArchiveTable"></div></details>
+          <div class="signature-footer"><span>New York Fed · released 2 Nov 2026</span><a id="fedSource" target="_blank" rel="noopener">Primary source</a></div>
+        </article>
+        <article class="signature-card adp-feature">
+          <div class="signature-topline"><div><span class="micro">ANNUAL EMPLOYMENT CHANGE · US · NOVEMBER 2026</span><h3>Young workers by AI exposure</h3></div><span class="evidence-role ai">Exposure signal</span></div>
+          <div class="fed-feature-metrics"><div class="fed-feature-metric"><b id="adpHigh">−4.2%</b><span>high exposure</span></div><div class="fed-feature-metric"><b id="adpLow">−1.3%</b><span>least exposed</span></div></div>
+          <div class="chart-legend"><span class="legend-high">High AI exposure</span><span class="legend-low">Least AI exposure</span></div>
+          <svg id="adpChart" class="stat-chart" viewBox="0 0 560 240" role="img" aria-label="Annual employment growth by AI exposure for ages 22 to 25"></svg>
+          <p id="adpChartDetail" class="point-detail" aria-live="polite"></p>
+          <p id="adpNote" class="signature-note"></p>
+          <details class="data-detail"><summary>Data and release vintages</summary><div id="adpTable"></div><p id="adpVintage"></p><p>US private-employer payroll sample, ages 22–25. Related to the Stanford research below, not independent confirmation.</p></details>
+          <div class="signature-footer"><span>ADP / Stanford · released 17 Dec 2026</span><a id="adpSource" target="_blank" rel="noopener">Primary source</a></div>
+        </article>
+      </div>
+      <details class="historical-panel" id="stanfordCard">
+        <summary>Historical Stanford kept-pace shortfall: 15% to 19% · through June 2026</summary>
+        <div class="historical-body"><span class="micro">DISTINCT MEASURE · AUGUST 2026 RESEARCH RELEASE</span><h3>Cumulative relative shortfall, not annual growth</h3>
+        <div class="stanford-feature-metric"><span id="stanfordStart">15%</span><i>→</i><b id="stanfordEnd">19%</b></div>
+        <p id="stanfordNote"></p><div id="stanfordTable"></div><p>No compatible later kept-pace estimate was verified. The monthly annual growth rates above are not joined to this comparison.</p><a id="stanfordSource" target="_blank" rel="noopener">Stanford primary source</a></div>
+      </details>
+      <article class="context-strip">
+        <div class="context-copy"><span class="micro">WIDER-MARKET CONTEXT · UK</span><h3 id="ukVacTitle">UK vacancies</h3>
+          <p><strong id="ukVacLatest">704k</strong> in <span id="ukVacPeriod">Sep–Nov 2026</span> · <span id="ukVacDelta">−3.7% YoY</span></p>
+          <p id="ukVacNote"></p><a id="ukVacSource" target="_blank" rel="noopener">ONS AP2Y series</a>
+        </div>
+        <div class="context-chart-wrap">
+          <label class="chart-control">Data vintage <select id="ukVintage"><option value="current">15 Dec 2026 AP2Y table</option><option value="nov">17 Nov 2026 AP2Y table</option><option value="archive">Original August chart</option></select></label>
+          <p id="ukVintageCaption" class="chart-caption"></p>
+          <svg id="ukVacChart" class="stat-chart" viewBox="0 0 560 240" role="img" aria-label="UK vacancies, thousands"></svg>
+          <p id="ukChartDetail" class="point-detail" aria-live="polite"></p>
+        </div>
+      </article>
+      <details class="data-detail"><summary>UK data, revisions and source discrepancy</summary><p id="ukRevision"></p><div id="ukTable"></div><p>AP2Y identifies each rolling period by its middle month. The latest point is provisional; adjacent three-month periods overlap. The chart’s vertical axis is truncated and labelled in thousands.</p></details>
+      <div class="reading-strip"><span class="micro">CURRENT READING</span><p>US graduate unemployment improved while underemployment rose. In November, payroll employment at ages 22–25 fell across all five exposure groups. UK vacancies remained subdued. Neither measure counts first hires.</p></div>
+      <div class="hero-actions" aria-label="Trend data downloads"><a class="btn" href="data/trends.csv" download>Download data and vintages</a><a class="btn" href="data/trend_revisions.csv" download>Revision register</a><a class="btn" href="data/trends.json">View JSON</a><a class="btn" href="YEAR_END_2026.md">Year-end methods</a></div>
+      <details class="data-detail"><summary>Primary sources for the statistical update</summary><div id="statSources"></div><a href="STATISTICAL_UPDATE_SOURCES.json">Download source register</a></details>
+    </section>
+
+    <section class="section recovery" id="recovery">
+      <div class="section-head split">
+        <div><span class="kicker">RELATIVE-RECOVERY MONITOR</span><h2>Is the first rung recovering with the wider market?</h2></div>
+        <p>The UK has stronger evidence of improvement on some measures than the hiring headlines suggest. Read the two columns as separate checks. Only comparisons with a common source, period and definition support a numerical gap.</p>
+      </div>
+      <div class="recovery-reading">
+        <div><span class="micro">UK READING · CHECKED 30 DECEMBER 2026</span><h3 id="recoveryReading">Loading…</h3></div>
+        <div class="recovery-updated" id="recoveryUpdated"></div>
+      </div>
+      <div class="recovery-lanes">
+        <div class="recovery-lane">
+          <div class="lane-head"><span>01</span><div><b>Wider labour market</b><small>Is broad hiring stabilizing?</small></div></div>
+          <div id="broadMarketLane" class="lane-items"></div>
+        </div>
+        <div class="recovery-divider"><span>RELATIVE
+RECOVERY</span></div>
+        <div class="recovery-lane first-rung-lane">
+          <div class="lane-head"><span>02</span><div><b>First rung</b><small>Are graduate and entry routes keeping pace?</small></div></div>
+          <div id="firstRungLane" class="lane-items"></div>
+        </div>
+      </div>
+      <p id="recoveryLimit" class="monitor-limit"></p><p id="recoveryRequirement" class="monitor-limit"></p>
+      <details class="historical-panel"><summary>Original August recovery assessment and observations</summary><div class="historical-body"><p id="recoveryHistoryReading"></p><div id="recoveryHistory"></div><a href="audit/2026-12-02/baseline_recovery.json">August recovery JSON</a> · <a href="audit/2026-12-30/baseline_recovery.json">December 2 snapshot</a></div></details>
+      <div class="falsification-strip">
+        <article><span>IF</span><h3>Broad hiring recovers; junior hiring remains weak</h3><p>Structural entry-level pressure becomes more plausible.</p><b>Strengthens the case</b></article>
+        <article><span>IF</span><h3>Junior hiring recovers in parallel</h3><p>Cyclical explanations gain weight and the AI interpretation should narrow.</p><b>Weakens the case</b></article>
+        <article><span>IF</span><h3>The AI signal survives work-organization controls</h3><p>Repeated age × exposure gaps that remain after accounting for working-from-home exposure would materially raise causal confidence.</p><b>Raises causal confidence</b></article>
       </div>
     </section>
 
-<!-- CONSOLIDATED_NOV2026_BEGIN -->
+    <section class="section attribution" id="attribution">
+      <div class="section-head split">
+        <div><span class="kicker">ATTRIBUTION CHECK</span><h2>What can we attribute to AI?</h2></div>
+        <p>The Swiss study compares occupations within industries. The US graduate study compares young graduates with other groups. The proximity study asks how juniors learn at work. Together they show why a single explanation is inadequate.</p>
+      </div>
+      <div class="attribution-grid" id="attributionGrid"></div>
+      <div class="attribution-synthesis">
+        <span>CURRENT READING</span>
+        <p>AI can change who gets hired and what beginners are expected to do. Remote work, weak demand and the cost of supervision can also change hiring. Look for evidence that employers adopted a tool, reassigned specific tasks and altered recruitment or training as a result.</p>
+      </div>
+    </section>
+
+    <section class="section threshold" id="threshold">
+      <div class="section-head split">
+        <div>
+          <span class="kicker">SIGNATURE MONITOR</span>
+          <h2>The action threshold</h2>
+        </div>
+        <p>When should an employer, a college or a government intervene? The evidence for preserving routes into work is stronger than the evidence for any single explanation of their decline.</p>
+      </div>
+      <div class="threshold-track">
+        <div class="threshold-line"></div>
+        <article class="threshold-card met">
+          <span class="status-dot"></span><b>01 · Deterioration</b>
+          <h3>Mixed outcomes</h3><p>Employment rates for young Canadians fell over the year. UK payrolls for younger workers rose. Both findings matter.</p>
+          <small>READING · MET</small>
+        </article>
+        <article class="threshold-card partial">
+          <span class="status-dot"></span><b>02 · Mechanism</b>
+          <h3>Several plausible pathways</h3><p>AI, remote work, recruitment design and employer training choices can weaken or improve how newcomers gain experience. Which pathways dominate is unmeasured.</p>
+          <small>READING · PLAUSIBLE</small>
+        </article>
+        <article class="threshold-card partial">
+          <span class="status-dot"></span><b>03 · Alternatives</b>
+          <h3>Attribution unresolved</h3><p>Weak demand, sector shifts, remote work and AI are entangled. An occupation’s exposure tells us little about which employers actually use AI.</p>
+          <small>READING · MATERIAL</small>
+        </article>
+        <article class="threshold-card partial">
+          <span class="status-dot"></span><b>04 · Delay cost</b>
+          <h3>Development deserves protection</h3><p>Learning opportunities may disappear without a headline layoff. AI could also improve feedback. Both possibilities need direct measurement.</p>
+          <small>READING · PLAUSIBLE</small>
+        </article>
+      </div>
+      <p class="threshold-caption">We judge that the evidence warrants protecting paid routes into work. The proportion of lost opportunities attributable to AI remains unknown.</p>
+    </section>
+
+    <section class="section ladder" id="ladder">
+      <div class="section-head split">
+        <div><span class="kicker">FIRST-RUNG MONITOR</span><h2>The capability ladder</h2></div>
+        <p>Entry-level work produces output, but it also produces experienced workers. The central question is whether new role designs preserve or replace that developmental function.</p>
+      </div>
+      <div class="ladder-wrap">
+        <div class="ladder-stage normal"><b>Education</b><span>degree + capability formation</span></div>
+        <div class="ladder-arrow">→</div>
+        <div class="ladder-stage pressure"><b>Entry role</b><span>less proximity + fewer junior tasks</span><em>↓</em></div>
+        <div class="ladder-arrow">→</div>
+        <div class="ladder-stage normal"><b>Developing</b><span>mentoring + learning-by-doing</span></div>
+        <div class="ladder-arrow">→</div>
+        <div class="ladder-stage normal"><b>Mid-career</b><span>tacit knowledge + judgment</span></div>
+        <div class="ladder-arrow">→</div>
+        <div class="ladder-stage strong"><b>Senior</b><span>experience + AI complementarity</span></div>
+      </div>
+      <div class="ladder-callout"><span>WORKING INTERPRETATION</span><p>In a German trial, IT apprentices with AI performed better on unfamiliar tasks. In a US legal trial, junior lawyers showed no average improvement on a later unaided review. What opportunities will new recruits have to practice, receive feedback and exercise judgment?</p><p><a href="#evidence" data-entry="brosch-apprentices-2026">IT apprentices</a> · <a href="#evidence" data-entry="autor-patent-lawyers-2026">Patent lawyers</a></p></div>
+    </section>
+
+    <section class="section evidence" id="evidence">
+      <div class="section-head split">
+        <div><span class="kicker">AUDITABLE EVIDENCE LEDGER</span><h2>Explore the evidence</h2></div>
+        <p>The 96 earlier observations are preserved. Of the 34 additions, 24 refer to December publications or versions and 10 bring in earlier work. Studies using the same survey or payroll records often overlap. Select an observation to inspect its limits and sources.</p>
+      </div>
+      <div class="ledger-search">
+      <label>Search observations<input id="query" type="search" placeholder="Country, topic, author or keyword" /></label>
+      <label>Edition<select id="edition"><option value="all">All observations</option><option value="new">December additions</option><option value="dec">December publications or versions</option><option value="earlier">Earlier work added in December</option><option value="prior">Previous 96</option></select></label>
+      <button id="exportSelection" class="btn" type="button">Download selection (CSV)</button>
+      </div><div class="evidence-tools">
+        <label>Geography<select id="geoFilter"><option value="all">All geographies</option></select></label>
+        <label>Evidence stream<select id="streamFilter"><option value="all">All streams</option></select></label>
+        <label>Signal<select id="signalFilter"><option value="all">All signals</option><option value="strain">Strain</option><option value="ai-signal">AI signal</option><option value="mixed">Mixed</option><option value="context">Context</option><option value="recovery">Recovery</option><option value="mechanism">Mechanism</option></select></label>
+        <label>AI specificity<select id="aiFilter"><option value="all">All</option><option value="Yes">Yes</option><option value="Mixed">Mixed</option><option value="No">No</option></select></label>
+        <button id="resetFilters" class="btn small">Reset</button>
+      </div>
+      <div class="evidence-meta"><span id="evidenceCount" role="status">0 observations</span><span>Select any row for comparator, caveat and why it matters.</span></div>
+      <div class="ledger" id="ledger"></div>
+      <div class="page-controls"><button id="prevPage" class="btn">Previous</button><span id="pageNumber"></span><button class="btn" id="nextPage">Next</button></div>
+      <div class="byline downloads"><a href="data/evidence.csv" download>All 130 (CSV)</a><a href="data/evidence.json" download>All 130 (JSON)</a><a href="data/december_2026_additions.csv" download>34 additions (CSV)</a><a href="data/december_2026_metadata.json" download>Methods and sources (JSON)</a><a href="DECEMBER_2026_RECONCILIATION.csv" download>Review decisions (CSV)</a></div>
+    </section>
+
+    <section class="section sources" id="sources">
+      <div class="section-head split">
+        <div><span class="kicker">SOURCE REGISTER</span><h2>What the Observatory checks</h2></div>
+        <p>We add sources when they improve coverage, comparability or the quality of the evidence. Several entries can draw on the same research. The totals count observations and source labels, so they cannot tell us how many independent tests support a conclusion.</p>
+      </div>
+      <div class="source-summary" id="sourceSummary"></div>
+      <details class="numbers"><summary>View all sources by publisher or research team</summary><div class="source-list" id="sourceList"></div></details>
+    </section>
+
+    <section class="section method" id="method">
+      <div class="section-head split">
+        <div><span class="kicker">OPERATING MODEL</span><h2>How the Observatory works</h2></div>
+        <p>The Observatory maintains a ledger of observations with sources, earlier versions and a record of editorial decisions. Coverage is selective. An empty category may simply mean that comparable evidence is missing.</p>
+      </div>
+      <div class="method-grid">
+        <article><span>01</span><h3>Scan regularly</h3><p>Check standing sources for genuinely new evidence on entry access, work organization, AI exposure, employer behavior and early-career capability.</p></article>
+        <article><span>02</span><h3>Queue, don't auto-publish</h3><p>Review new items for population, time period, comparator, version corrections, materiality, methodological quality and reuse of datasets. Do not count a commentary and its cited research as separate confirmations.</p></article>
+        <article><span>03</span><h3>Classify evidence</h3><p>Tier 1 covers official and administrative evidence. Tier 2 covers sector or platform data. Tier 3 covers research and synthesis. These describe provenance. Each design has its own limits.</p></article>
+        <article><span>04</span><h3>Keep provenance</h3><p>Every observation retains source, date, comparator, caveat, AI specificity and the reason it matters. Exposure studies are checked explicitly for confounding and co-treatment.</p></article>
+        <article><span>05</span><h3>Track counter-signals</h3><p>Recovery evidence is not noise. It is required to test whether the entry-level problem persists as the wider market changes.</p></article>
+        <article><span>06</span><h3>Separate action from causality</h3><p>The site separates observations from inference and recognizes that AI, remote work, sector mix and recruitment cycles interact. Early, reversible protections for entry routes can be justified without assigning causal percentages.</p></article>
+      </div>
+      <p class="method-note">Interpretation depends on local conditions. The decision to protect entry routes is an editorial judgment. It does not imply that every sector, country or age group faces the same pressures.</p>
+    <p class="byline downloads"><a href="YEAR_END_2026.md">Release notes and calculations</a><a href="YEAR_END_VALIDATION.json">Validation record</a><a href="data/december_review.json">Review notes</a></p></section>
+<section class="section" id="archive"><div class="section-head"><span class="kicker">Publication history</span><h2>Earlier editions</h2>
+<p>These pages preserve what the evidence supported at the time. Use the current data above for the latest figures and the revision register to see what changed.</p></div>
+<div class="byline downloads"><a href="november-2026-synthesis.html">November review</a><a href="downloads/first-rung-quarterly-november-2026.pdf" download>November quarterly (PDF)</a><a href="audit/2026-12-30/baseline_evidence.csv" download>Previous ledger (CSV)</a><a href="audit/2026-12-30/baseline_trends.json" download>December 2 data (JSON)</a></div>
+<details id="previous" class="numbers"><summary>Show the August baseline and October and November updates</summary><!-- CONSOLIDATED_NOV2026_BEGIN -->
 <section class="section research-update november-update" id="november-consolidated" aria-labelledby="consolidated-headline">
 <div class="section-head split"><div><span class="kicker">NOVEMBER 30, 2026 · CONSOLIDATED EVIDENCE UPDATE</span><h2 id="consolidated-headline">Getting in, learning and moving on</h2></div><p>The Compact adds evidence about access to work and ways to improve it. The ledger preserves 76 observations and adds 20 from 17 source families. Seven concern November publications; thirteen register earlier evidence. These are not independent tests of AI causation.</p></div>
 <div class="research-update-grid"><article class="research-update-card"><span class="micro">COUNTERFACTUAL ESTIMATE</span><strong class="research-metric">~1.5m</strong><h3>A shortfall against a growth path</h3><p>Burning Glass compares all-age white-collar employment with an extrapolated 2005–2019 trend. It does not count AI-caused job losses.</p><a href="https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf" target="_blank" rel="noopener">Primary source</a></article><article class="research-update-card"><span class="micro">OBSERVED ADVERTISEMENTS</span><strong class="research-metric">+19.2% / ~−4%</strong><h3>A widening gap in advertised demand</h3><p>Indeed senior postings rose while entry and mid-level postings fell between January 2025 and September 2026. Advertisements are not realized hires.</p><a href="https://hiringlab.indeed.com/2026/11/18/experience-wanted-but-where-do-you-get-it/" target="_blank" rel="noopener">Primary source</a></article><article class="research-update-card"><span class="micro">SOURCE QUALIFICATION</span><strong class="research-metric">98 / 232</strong><h3>Two inventories need distinct labels</h3><p>The Burning Glass webpage lists 98 bridges. The linked PDF identifies 232 rising routes within 2,741 step-ups. Their scopes differ; the counts are not interchangeable.</p><a href="https://cdn.prod.website-files.com/693f37195f5b90aff2c22f0a/6b05a952b31a58b635cbb2d6_Fewer_Rungs_New_Bridges_20261124_v16_-_designed.pdf" target="_blank" rel="noopener">Primary source</a></article><article class="research-update-card"><span class="micro">POLICY PROPOSALS</span><strong class="research-metric">November 17</strong><h3>An institutional response to assess</h3><p>Milburn’s final review advances coordinated youth participation support. Proposed arrangements must be distinguished from delivered and sustained outcomes.</p><a href="https://www.gov.uk/government/publications/from-a-welfare-state-to-a-working-state-a-new-settlement-for-the-next-generation" target="_blank" rel="noopener">Primary source</a></article><article class="research-update-card"><span class="micro">EARLIER PROGRAMME EVIDENCE</span><strong class="research-metric">Seven-year follow-up</strong><h3>Measure what happens after placement</h3><p>Year Up’s randomized evaluation finds sustained earnings gains. Other programmes yield different results; follow-up, context and total local opportunity matter.</p><a href="https://acf.gov/sites/default/files/documents/opre/year%20up%20long-term%20impact%20report_apr2022.pdf" target="_blank" rel="noopener">Primary source</a></article><article class="research-update-card"><span class="micro">WORK DESIGN</span><strong class="research-metric">Learning and progression</strong><h3>Keep the developmental question open</h3><p>A workplace study finds AI assistance particularly helpful to less experienced staff. The task is to examine how access, supervision and responsibility change.</p><a href="https://doi.org/10.1093/qje/qjae044" target="_blank" rel="noopener">Primary source</a></article></div>
@@ -225,207 +457,18 @@
     </section>
     <!-- OCT2026_END -->
 
-    <section class="section pulse" id="trends">
-      <div class="section-head split">
-        <div><span class="kicker">STATISTICAL UPDATE · CHECKED 2 DECEMBER 2026</span><h2>Different measures, different signals</h2></div>
-        <p>US graduate outcomes, young-worker exposure groups and UK labour demand have different populations and denominators. Each panel shows its observation period and release date. Historical values remain available by vintage.</p>
-      </div>
-      <div class="signature-grid">
-        <article class="signature-card fed-feature">
-          <div class="signature-topline"><div><span class="micro">FIRST-RUNG OUTCOME · US · Q3 2026</span><h3>Recent-graduate outcomes</h3></div><span class="evidence-role">Outcome</span></div>
-          <div class="fed-feature-metrics">
-            <div class="fed-feature-metric"><b id="fedUnemp">5.2%</b><span>unemployment</span><small id="fedUnempMove"></small></div>
-            <div class="fed-feature-metric"><b id="fedUnder">42.5%</b><span>underemployment</span><small id="fedUnderMove"></small></div>
-          </div>
-          <label class="chart-control">Chart measure <select id="fedMeasure"><option value="Unemployment">Unemployment</option><option value="Underemployment">Underemployment</option></select></label>
-          <svg id="fedChart" class="stat-chart" viewBox="0 0 560 240" role="img" aria-label="Recent-graduate outcomes"></svg>
-          <p id="fedChartDetail" class="point-detail" aria-live="polite"></p>
-          <p id="fedNote" class="signature-note"></p>
-          <details class="data-detail"><summary>Data, definitions and revisions</summary><div id="fedTable"></div><p id="fedRevision"></p><p>Original chart:</p><div id="fedArchiveTable"></div></details>
-          <div class="signature-footer"><span>New York Fed · released 2 Nov 2026</span><a id="fedSource" target="_blank" rel="noopener">Primary source</a></div>
-        </article>
-        <article class="signature-card adp-feature">
-          <div class="signature-topline"><div><span class="micro">ANNUAL EMPLOYMENT CHANGE · US · OCTOBER 2026</span><h3>Young workers by AI exposure</h3></div><span class="evidence-role ai">Exposure signal</span></div>
-          <div class="fed-feature-metrics"><div class="fed-feature-metric"><b id="adpHigh">−4.2%</b><span>high exposure</span></div><div class="fed-feature-metric"><b id="adpLow">−1.3%</b><span>least exposed</span></div></div>
-          <div class="chart-legend"><span class="legend-high">High AI exposure</span><span class="legend-low">Least AI exposure</span></div>
-          <svg id="adpChart" class="stat-chart" viewBox="0 0 560 240" role="img" aria-label="Annual employment growth by AI exposure for ages 22 to 25"></svg>
-          <p id="adpChartDetail" class="point-detail" aria-live="polite"></p>
-          <p id="adpNote" class="signature-note"></p>
-          <details class="data-detail"><summary>Data and release vintages</summary><div id="adpTable"></div><p id="adpVintage"></p><p>US private-employer payroll sample, ages 22–25. Related to the Stanford research below, not independent confirmation.</p></details>
-          <div class="signature-footer"><span>ADP / Stanford · released 18 Nov 2026</span><a id="adpSource" target="_blank" rel="noopener">Primary source</a></div>
-        </article>
-      </div>
-      <details class="historical-panel" id="stanfordCard">
-        <summary>Historical Stanford kept-pace shortfall: 15% to 19% · through June 2026</summary>
-        <div class="historical-body"><span class="micro">DISTINCT MEASURE · AUGUST 2026 RESEARCH RELEASE</span><h3>Cumulative relative shortfall, not annual growth</h3>
-        <div class="stanford-feature-metric"><span id="stanfordStart">15%</span><i>→</i><b id="stanfordEnd">19%</b></div>
-        <p id="stanfordNote"></p><div id="stanfordTable"></div><p>No compatible later kept-pace estimate was verified. The monthly annual growth rates above are not joined to this comparison.</p><a id="stanfordSource" target="_blank" rel="noopener">Stanford primary source</a></div>
-      </details>
-      <article class="context-strip">
-        <div class="context-copy"><span class="micro">WIDER-MARKET CONTEXT · UK</span><h3 id="ukVacTitle">UK vacancies</h3>
-          <p><strong id="ukVacLatest">690k</strong> in <span id="ukVacPeriod">Aug–Oct 2026</span> · <span id="ukVacDelta">−5.0% YoY</span></p>
-          <p id="ukVacNote"></p><a id="ukVacSource" target="_blank" rel="noopener">ONS AP2Y series</a>
-        </div>
-        <div class="context-chart-wrap">
-          <label class="chart-control">Data vintage <select id="ukVintage"><option value="current">17 Nov 2026 AP2Y table</option><option value="archive">Original August chart</option></select></label>
-          <p id="ukVintageCaption" class="chart-caption"></p>
-          <svg id="ukVacChart" class="stat-chart" viewBox="0 0 560 240" role="img" aria-label="UK vacancies, thousands"></svg>
-          <p id="ukChartDetail" class="point-detail" aria-live="polite"></p>
-        </div>
-      </article>
-      <details class="data-detail"><summary>UK data, revisions and source discrepancy</summary><p id="ukRevision"></p><div id="ukTable"></div><p>AP2Y identifies each rolling period by its middle month. The latest point is provisional; adjacent three-month periods overlap. The chart’s vertical axis is truncated and labelled in thousands.</p></details>
-      <div class="reading-strip"><span class="micro">CURRENT READING</span><p>US graduate unemployment improved while underemployment rose. Both young-worker exposure groups contracted in October. UK vacancies remain weak, with mixed signals from newer posting data. None of these observations identifies an AI causal share.</p></div>
-      <div class="hero-actions" aria-label="Trend data downloads"><a class="btn" href="data/trends.csv" download>Download data and vintages</a><a class="btn" href="data/trend_revisions.csv" download>Revision register</a><a class="btn" href="data/trends.json">View JSON</a><a class="btn" href="STATISTICAL_UPDATE_NOTES.md">Update notes</a></div>
-      <details class="data-detail"><summary>Primary sources for the statistical update</summary><div id="statSources"></div><a href="STATISTICAL_UPDATE_SOURCES.json">Download source register</a></details>
-    </section>
-
-    <section class="section attribution" id="attribution">
-      <div class="section-head split">
-        <div><span class="kicker">ATTRIBUTION CHECK</span><h2>Remote work changes the causal story</h2></div>
-        <p>Remote and hybrid work predate generative AI and affect many of the same occupations. The evidence now makes work organization both a developmental mechanism and a first-order competing explanation for weaker early-career hiring.</p>
-      </div>
-      <div class="attribution-grid" id="attributionGrid"></div>
-      <div class="attribution-synthesis">
-        <span>CURRENT READING</span>
-        <p><strong>Remote work weakens simple AI attribution but strengthens the first-rung argument.</strong> If reduced proximity makes junior workers harder to develop, and AI then removes or redesigns some of the tasks through which they learn, organizations can rationally shift from building capability toward buying experience.</p>
-      </div>
-    </section>
-
-    <section class="section threshold" id="threshold">
-      <div class="section-head split">
-        <div>
-          <span class="kicker">SIGNATURE MONITOR</span>
-          <h2>The action threshold</h2>
-        </div>
-        <p>The threshold for proportionate, low-regret action is different from the threshold for causal certainty. We see pressure in several first-rung indicators and plausible mechanisms, alongside recovery signals and substantial competing explanations. No defensible allocation of causation among AI, remote work, hiring cycles or other forces is currently available.</p>
-      </div>
-      <div class="threshold-track">
-        <div class="threshold-line"></div>
-        <article class="threshold-card met">
-          <span class="status-dot"></span><b>01 · Deterioration</b>
-          <h3>Mixed outcomes</h3><p>Several entry routes remain strained, but improving US payrolls and specialist hiring demonstrate real differences across markets and roles.</p>
-          <small>READING · MET</small>
-        </article>
-        <article class="threshold-card partial">
-          <span class="status-dot"></span><b>02 · Mechanism</b>
-          <h3>Several plausible pathways</h3><p>AI, remote work, recruitment design and employer training choices can weaken or improve how newcomers gain experience. Which pathways dominate is unmeasured.</p>
-          <small>READING · PLAUSIBLE</small>
-        </article>
-        <article class="threshold-card partial">
-          <span class="status-dot"></span><b>03 · Alternatives</b>
-          <h3>Attribution unresolved</h3><p>Weak demand, sector shifts, remote work and AI are entangled. Exposure is a potential, not a measure of deployed technology or a natural causal experiment.</p>
-          <small>READING · MATERIAL</small>
-        </article>
-        <article class="threshold-card partial">
-          <span class="status-dot"></span><b>04 · Delay cost</b>
-          <h3>Development deserves protection</h3><p>Learning opportunities may disappear without a headline layoff. AI could also improve coaching and task feedback; both possibilities need direct measurement.</p>
-          <small>READING · PLAUSIBLE</small>
-        </article>
-      </div>
-      <p class="threshold-caption">Current editorial judgment: <strong>the threshold for careful monitoring and protecting entry routes has been crossed; the threshold for estimating how much change AI causes has not.</strong></p>
-    </section>
-
-    <section class="section ladder" id="ladder">
-      <div class="section-head split">
-        <div><span class="kicker">FIRST-RUNG MONITOR</span><h2>The capability ladder</h2></div>
-        <p>Entry-level work produces output, but it also produces experienced workers. The central question is whether new role designs preserve or replace that developmental function.</p>
-      </div>
-      <div class="ladder-wrap">
-        <div class="ladder-stage normal"><b>Education</b><span>degree + capability formation</span></div>
-        <div class="ladder-arrow">→</div>
-        <div class="ladder-stage pressure"><b>Entry role</b><span>less proximity + fewer junior tasks</span><em>↓</em></div>
-        <div class="ladder-arrow">→</div>
-        <div class="ladder-stage normal"><b>Developing</b><span>mentoring + learning-by-doing</span></div>
-        <div class="ladder-arrow">→</div>
-        <div class="ladder-stage normal"><b>Mid-career</b><span>tacit knowledge + judgment</span></div>
-        <div class="ladder-arrow">→</div>
-        <div class="ladder-stage strong"><b>Senior</b><span>experience + AI complementarity</span></div>
-      </div>
-      <div class="ladder-callout"><span>WORKING INTERPRETATION</span><p>The strategic question is not office versus remote or human versus AI. It is whether work design still produces experienced workers. Obsolete tasks and unnecessary presence can go; their developmental function still has to be replaced.</p></div>
-    </section>
-
-    <section class="section evidence" id="evidence">
-      <div class="section-head split">
-        <div><span class="kicker">AUDITABLE EVIDENCE LEDGER</span><h2>What is moving the view?</h2></div>
-        <p>Each observation retains its evidence stream, geography, AI specificity, comparator, caveat and direct source link. The entries mix outcomes, advertisements, surveys, projections, synthesis and mechanisms; they are not a count of independent confirmations and cannot be folded into an AI score.</p>
-      </div>
-      <div class="evidence-tools">
-        <label>Geography<select id="geoFilter"><option value="all">All geographies</option></select></label>
-        <label>Evidence stream<select id="streamFilter"><option value="all">All streams</option></select></label>
-        <label>Signal<select id="signalFilter"><option value="all">All signals</option><option value="strain">Strain</option><option value="ai-signal">AI signal</option><option value="mixed">Mixed</option><option value="context">Context</option><option value="recovery">Recovery</option><option value="mechanism">Mechanism</option></select></label>
-        <label>AI specificity<select id="aiFilter"><option value="all">All</option><option value="Yes">Yes</option><option value="Mixed">Mixed</option><option value="No">No</option></select></label>
-        <button id="resetFilters" class="btn small">Reset</button>
-      </div>
-      <div class="evidence-meta"><span id="evidenceCount">0 observations</span><span>Click any row for comparator, caveat and why it matters.</span></div>
-      <div class="ledger" id="ledger" aria-live="polite"></div>
-    </section>
-
-    <section class="section recovery" id="recovery">
-      <div class="section-head split">
-        <div><span class="kicker">RELATIVE-RECOVERY MONITOR</span><h2>Is the first rung recovering with the wider market?</h2></div>
-        <p>The structural interpretation strengthens only if junior and graduate routes remain weak as aggregate hiring stabilizes. Causal confidence in an AI contribution must also survive work-organization controls.</p>
-      </div>
-      <div class="recovery-reading">
-        <div><span class="micro">UK READING · CHECKED 2 DECEMBER 2026</span><h3 id="recoveryReading">Loading…</h3></div>
-        <div class="recovery-updated" id="recoveryUpdated"></div>
-      </div>
-      <div class="recovery-lanes">
-        <div class="recovery-lane">
-          <div class="lane-head"><span>01</span><div><b>Wider labour market</b><small>Is broad hiring stabilizing?</small></div></div>
-          <div id="broadMarketLane" class="lane-items"></div>
-        </div>
-        <div class="recovery-divider"><span>RELATIVE
-RECOVERY</span></div>
-        <div class="recovery-lane first-rung-lane">
-          <div class="lane-head"><span>02</span><div><b>First rung</b><small>Are graduate and entry routes keeping pace?</small></div></div>
-          <div id="firstRungLane" class="lane-items"></div>
-        </div>
-      </div>
-      <p id="recoveryLimit" class="monitor-limit"></p><p id="recoveryRequirement" class="monitor-limit"></p>
-      <details class="historical-panel"><summary>Original August recovery assessment and observations</summary><div class="historical-body"><p id="recoveryHistoryReading"></p><div id="recoveryHistory"></div><a href="audit/2026-12-02/baseline_recovery.json">Original recovery JSON</a></div></details>
-      <div class="falsification-strip">
-        <article><span>IF</span><h3>Broad hiring recovers; junior hiring remains weak</h3><p>Structural entry-level pressure becomes more plausible.</p><b>Strengthens the case</b></article>
-        <article><span>IF</span><h3>Junior hiring recovers in parallel</h3><p>Cyclical explanations gain weight and the AI interpretation should narrow.</p><b>Weakens the case</b></article>
-        <article><span>IF</span><h3>The AI signal survives work-organization controls</h3><p>Repeated age × exposure gaps that remain after accounting for working-from-home exposure would materially raise causal confidence.</p><b>Raises causal confidence</b></article>
-      </div>
-    </section>
-
-    <section class="section sources" id="sources">
-      <div class="section-head split">
-        <div><span class="kicker">SOURCE REGISTER</span><h2>What the Observatory checks</h2></div>
-        <p>This is a maintained register, not a closed list. Observations are not independent studies: a single research program or dataset may support several entries, while commentary may synthesize sources already recorded. New sources are added when they improve coverage, comparability, recency or evidentiary quality.</p>
-      </div>
-      <div class="source-summary" id="sourceSummary"></div>
-      <div class="source-list" id="sourceList"></div>
-    </section>
-
-    <section class="section method" id="method">
-      <div class="section-head split">
-        <div><span class="kicker">OPERATING MODEL</span><h2>How the Observatory works</h2></div>
-        <p>The website is the visible layer. The research asset is the evidence ledger, source register, version history and documented judgment process beneath it. Coverage is selective rather than systematic, and absence of evidence is not evidence of no effect.</p>
-      </div>
-      <div class="method-grid">
-        <article><span>01</span><h3>Scan regularly</h3><p>Check standing sources for genuinely new evidence on entry access, work organization, AI exposure, employer behavior and early-career capability.</p></article>
-        <article><span>02</span><h3>Queue, don't auto-publish</h3><p>Review new items for population, time period, comparator, version corrections, materiality, methodological quality and reuse of datasets. Do not count a commentary and its cited research as separate confirmations.</p></article>
-        <article><span>03</span><h3>Classify evidence</h3><p>Tier 1 official/administrative; Tier 2 large platform or sector data; Tier 3 rigorous research or synthesis.</p></article>
-        <article><span>04</span><h3>Keep provenance</h3><p>Every observation retains source, date, comparator, caveat, AI specificity and the reason it matters. Exposure studies are checked explicitly for confounding and co-treatment.</p></article>
-        <article><span>05</span><h3>Track counter-signals</h3><p>Recovery evidence is not noise. It is required to test whether the entry-level problem persists as the wider market changes.</p></article>
-        <article><span>06</span><h3>Separate action from causality</h3><p>The site separates observations from inference and recognizes that AI, remote work, sector mix and recruitment cycles interact. Early, reversible protections for entry routes can be justified without assigning causal percentages.</p></article>
-      </div>
-      <p class="method-note"><strong>Important:</strong> “Action threshold crossed” is an editorial judgment about low-regret monitoring and safeguarding developmental opportunities under uncertainty. It is not a causal estimate and it does not imply that every country, sector or young worker is experiencing the same conditions.</p>
-    </section>
-  </main>
+</details></section>  </main>
 
   <footer>
-    <div><strong>First Rung Observatory</strong><span>Independent research observatory · consolidated evidence update 30 November 2026. Statistics checked 2 December 2026; historical vintages retained.</span></div>
+    <div><strong>First Rung Observatory</strong><span>Independent research observatory · Evidence reviewed December 30, 2026. Earlier editions remain in the archive.</span></div>
     <div>Entry access · Work organization · AI exposure · Capability</div>
     <div id="parent-site-link"><a href="https://ewansimpson.org/" target="_blank" rel="noopener">ewansimpson.org ↗</a></div>
   </footer>
 
-  <dialog id="detailDialog">
+  <dialog id="detailDialog" aria-label="Evidence details">
     <button class="dialog-close" aria-label="Close">×</button>
     <div id="dialogContent"></div>
   </dialog>
-  <script src="app.js?v=20261202"></script>
+  <script src="app.js?v=20261230"></script>
 </body>
 </html>
