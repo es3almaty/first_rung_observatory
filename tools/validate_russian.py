@@ -86,11 +86,11 @@ metadata=load('data/december_2026_metadata.json')
 extra=load('ru/content.json')
 ids={r['id'] for r in evidence}
 recent={r['id'] for r in metadata}
-assert set(extra['records'])==ids and len(ids)==130
+assert set(extra['records'])==ids and len(ids)==131
 assert set(extra['geography'])=={r['geography'] for r in evidence}
 assert set(extra['streams'])=={r['stream'] for r in evidence}
 assert set(extra['countries'])=={r['area'] for r in load('data/comparisons.json')['oecd']}
-assert len(recent)==34 and recent=={k for k,v in extra['records'].items() if 'period' in v}
+assert len(recent)==35 and recent=={k for k,v in extra['records'].items() if 'period' in v}
 for k,v in extra['records'].items():
     expected={'headline','detail','metric','caveat'}
     if k in recent:
@@ -108,6 +108,9 @@ for f in ['index.html','december-2026-synthesis.html','november-2026-synthesis.h
     assert en.ids<=ru.ids and en.folders==ru.folders
     assert en.entries==ru.entries and set(ru.entries)<=ids
     assert en.downloads==ru.downloads,(en.downloads^ru.downloads)
+    if f=='index.html':
+        assert 'https://ewansimpson.org/' in en.external and 'https://ewansimpson.org/ru/' in ru.external
+        ru.external[ru.external.index('https://ewansimpson.org/ru/')]='https://ewansimpson.org/'
     assert sorted(en.external)==sorted(ru.external),(f,set(en.external)^set(ru.external))
     pages[en.name]=en
     pages[ru.name]=ru
@@ -125,9 +128,9 @@ assert all(r['id'] in js for r in load('data/december_review.json'))
 assert [s for s in ('−1 290','+26 210','+24 920') if s not in read('ru/steps.svg')]==[]
 ET.parse(root/'ru/steps.svg')
 assert {e.text for e in ET.parse(root/'sitemap.xml').findall('.//{*}loc')}=={p.folders[p.lang] for p in pages.values()}
-# Validate the 30 December English source after removing only the added navigation and asset tags.
+# Validate the 31 December English source after removing only the added navigation and asset tags.
 baseline={
-    "DECEMBER_2026_RECONCILIATION.csv": "12b73a1825629a75a1c6565bd2db21a1861f87e29190f7a38ba0d9c0720d77e4",
+    "DECEMBER_2026_RECONCILIATION.csv": "9b6a3c3c5f177993689a900ecaa6e4891d39af97fdb366b623b05d9c42feb0b2",
     "First_Rung_November_2026_Website_Update.zip": "4087628eb33d04cea3f791b43d4adadd365b2b85ee75f05222ae00a05d6cea7e",
     "NOVEMBER_2026_CLOSING_AUDIT_NOTES.md": "98129f6326993b473d1cc5fae43cffa8b8a2e062578169de76918e85143c3d5a",
     "NOVEMBER_2026_CLOSING_AUDIT_RECONCILIATION.csv": "b27f7885bf96dfd5361470a5447de52fb1d1ce0b969df720e2c19102bc7c7ba7",
@@ -148,12 +151,12 @@ baseline={
     "OI_DELTA_NOVEMBER_2026.jsonl": "6fb921d9333def6917a8525d42aa7e0b8d4cb68b7446d4f1109843cbd50f2db9",
     "OI_DELTA_NOVEMBER_2026_CLOSING_AUDIT.jsonl": "a096d0ca7772b512fd9332038fea7d9254b5727db685364f8d7dcd8898f15c26",
     "OI_DELTA_NOVEMBER_2026_SUPPLEMENT.jsonl": "54dc9cce7e7f6f56ce188065c71cdee3adc1ec089f3caf1ff6b354c0ce8ca8d3",
-    "README.md": "3dbe33263d9a30cab3834f81a137dd87f2fddf0ce847ea49993b0900f1ec59aa",
+    "README.md": "fb7c722abf74ad8ae5052652d3e0d1fa894aa2a7a8995f5e5a26397be0668427",
     "STATISTICAL_UPDATE_NOTES.md": "d8e2aafa7917bce167572b85799608b78ff3f51def594b5b4154717bd4ca17c9",
     "STATISTICAL_UPDATE_SOURCES.json": "58a781978abcf2eac1f1537411c1b680731409a83a4fa4ad61419c46a9590666",
     "STATISTICAL_UPDATE_VALIDATION.json": "1b60d33bb7da7b89e871858c5c3e6381828f09c1b204af53f118ec1f88f045c9",
-    "YEAR_END_2026.md": "de96db9b9c2a99c49400cc696c9a31411acfc2da2f22e3cf19ae4b79a3995a6e",
-    "YEAR_END_VALIDATION.json": "875558317ef1c4b9b6dc3992fdbe81ff532ca73e741f2991c9594516834df212",
+    "YEAR_END_2026.md": "0efb165f223af17a3d9b190c1418ebc6c6a3a187c7a1d33e3316ca142f15caca",
+    "YEAR_END_VALIDATION.json": "4c83a193f355ca6e1668543d40ffac18c27068b672394c6ab80acd8d5601c072",
     "app.js": "f37307646f9eced18a1f56613253af7e734c770de155464a2c22d5c7edbc1830",
     "assets/first-rung-hero.png": "f7dd85e61f5c743961d9568f2b5c51561ae3218ef2e46eaa11356c5dd14d5795",
     "audit/2026-11-30/baseline_evidence.csv": "312432634753d6c425eff97d3cf49a7b3a7fb8dc86903a2d2cfcf5ac009b86e8",
@@ -180,13 +183,13 @@ baseline={
     "audit/2026-12-30/baseline_trends.csv": "99eb964d5214742b4efe74124be49fc8213423b75d10a1d8f57ea9c54feb1eeb",
     "audit/2026-12-30/baseline_trends.json": "d9d60abacc246b79c58803a5c317ee7b155d1b37381442df3dbf446b9993043f",
     "data/comparisons.json": "a6dd49bad4d1d9a4e8b106f0c6114463d94dbd37b5206079842a4db6b6646ff1",
-    "data/december_2026_additions.csv": "81f511ec5ea1e65daf81fbd1ac9eb34c8d5a55696800fec3fbb306f423c0b3ba",
-    "data/december_2026_additions.json": "269b32054aa137ebe145c99f63607f8631caee0a1dc116863596d187654f6586",
-    "data/december_2026_metadata.json": "04e118fcfa81c293143979daa445852a52d4fccaf06f765978a1f98578331497",
+    "data/december_2026_additions.csv": "196bcb2bfc3ce65f54c4ca8fa4eabbac5c60dd5a8d4f48b0e3c25e8464d22389",
+    "data/december_2026_additions.json": "73f33e9c2eb3b9b2a7fa46a5193c36fcdcdebceed631ba048d4b0155293c53bb",
+    "data/december_2026_metadata.json": "e696fcc4923cb9d67230cea9ecaf22a884ce8aac455b0987c44e6c8e38ead1ad",
     "data/december_review.json": "cb1ace59e790050c1e56e0a111ac88edb765b899c081adbbc6df0e518edf98aa",
     "data/england_apprenticeships.csv": "00bb85923f96cc030e35e23d69d69924348ed4d886ef306a44adf20636d7dfdd",
-    "data/evidence.csv": "f4e0689b9bf199623a0580d233519767b004229185c4db381effd83cc047ddc5",
-    "data/evidence.json": "91b8572d6b42ecd4e9848e26aa03d53839be6ed11e97f2eeab5855051fe9b9d9",
+    "data/evidence.csv": "9c63694b973b44c7d556c23cb71ebb5bb90683dc8c6579c0e1fe3c400fe03ee9",
+    "data/evidence.json": "8e68e570d3127882cd6457a1f2d3658005c57bb5062e92d923dddaa93ff7a00c",
     "data/evidence.schema.json": "e35fe8372d6a1ca156d11ba9d53d9a0471544ee1f7217e2ac0b69f2c538c857c",
     "data/november_2026_additions.csv": "1a18d9cb342a930006113b2be262333985e65ce2387c3290b043259c7d513a93",
     "data/november_2026_additions.json": "082b19d20255b1df1efb55f8c7792b4df0340b2a337803a2fb32dfd067357d82",
@@ -195,15 +198,15 @@ baseline={
     "data/recovery.json": "6cefba7aa642c1ec51a7edd85b4176e37c130d00e1b6065824c9f13d1785ee50",
     "data/trend_revisions.csv": "85411075f0bc9475208615e4607186fe01b9791a1226255eeb4b70207eca01e8",
     "data/trends.csv": "ecc09e4758e267adcb03a9ef296ae34d6ed92b5728e7c066ceada081d95615ad",
-    "data/trends.json": "8cae3cf6b752698346befd755c4eb8d0a910828e39a8fa7e285ee037f4bdb1c5",
-    "december-2026-synthesis.html": "be775ad65a0c454abcc52f022cb4ab049b3915419119420c8e0a4b36f917016d",
+    "data/trends.json": "d67ec818d2db2f07f52b65cf61f3561d3bed1de55eea4f9f466a519edd6669bc",
+    "december-2026-synthesis.html": "3177d82474fca1f92149dd96f346de38f0c687ff817c8c80bf3f34ba50323ae4",
     "downloads/first-rung-quarterly-november-2026.pdf": "8e82b5876218de9951ac2ca0c032ccf82918a95807922e50db332beaa844b370",
-    "index.html": "639b775cc9017cf0742075567ec6c29ea82ceb6e885ff1de38bf41b467320fab",
+    "index.html": "11dc3493909d73824d19a6907aec7e8b59a4188349e67aae12803f254fca4086",
     "netlify.toml": "ffec34829ff0e8f283cb6f168bbdebd1be507d15dae1b478f5115e541c069721",
     "november-2026-synthesis.html": "f04fb7274fcf3ddb5ff183717d505af1787a018e03874fde0600b17f371f8ec3",
-    "release.json": "3eaf86f5a263acdfdab4ceed2eda9a2bbac29b7e817f67d91d60d0b104df23b4",
+    "release.json": "7ada51b309c30ac2c08b65ed53692f5c2a69642154d129d8abec246e9f3a942a",
     "robots.txt": "90a65bd07b7a07644f19169bdaaba094045557d3b7e497638fe5a6df116c3684",
-    "styles.css": "19eb21144089baf8a615266080952687201547750438b191f25322358cd3986d",
+    "styles.css": "280de06a905053e96a648c7b7e0b4e383adb518a03903c327ce1dd0a8e734e39",
     "tools/validate_december_update.py": "841fe5856fbbf5199375eb09e125c100eafc70959bad7aaefdad9ee8da82f18a",
     "tools/validate_november_update.py": "f48ff39fd23123336ddddcde23a0f14c0307eb9224bd867700a8f7f695818ad5"
 }

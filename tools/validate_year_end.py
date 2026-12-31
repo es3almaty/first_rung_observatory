@@ -1,4 +1,4 @@
-"""Validate the 30 December edition using only Python's standard library and Node.js."""
+"""Validate the 31 December edition using only Python's standard library and Node.js."""
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
@@ -43,9 +43,12 @@ data = doc('data/evidence.json')
 new = doc('data/december_2026_additions.json')
 metadata = doc('data/december_2026_metadata.json')
 ids = {i['id'] for i in data}
-assert len(base)==96 and len(new)==34 and base+new==data
-assert len(data)==len(ids)==release['expected_observation_count']==130
-assert len({x['source'] for x in data})==release['expected_source_count']==94
+assert len(base)==96 and len(new)==35 and base+new==data
+assert len(data)==len(ids)==release['expected_observation_count']==131
+assert len({x['source'] for x in data})==release['expected_source_count']==95
+assert data[-1]['id']=='FR-2026-12-30-01' and data[-1]['tier']=='Tier 3'
+assert data[-1]['signal']=='context' and data[-1]['ai_specific']=='No'
+assert not metadata[-1]['independent_replication']
 same_csv('data/evidence.csv',data)
 same_csv(audit+'evidence.csv',base)
 same_csv('data/december_2026_additions.csv',new)
@@ -61,13 +64,13 @@ for r,m in zip(new,metadata):
     assert r['url']==m['source_urls'][0] and all(map(valid,m['source_urls']))
     assert set(m['related_existing_ids'])<=ids
     assert all(m[k] for k in ('population','source_locator','observation_period','evidence_kind','verification_level'))
-assert sum(m['publication_date'].startswith('2026-12') for m in metadata)==24
-assert len({m['study_family'] for m in metadata})==26
+assert sum(m['publication_date'].startswith('2026-12') for m in metadata)==25
+assert len({m['study_family'] for m in metadata})==27
 decisions = rows('DECEMBER_2026_RECONCILIATION.csv')
 review = doc('data/december_review.json')
 assert [r['id'] for r in decisions if r['decision']=='added']==[r['id'] for r in new]
 assert [r['id'] for r in decisions if r['decision']!='added']==[r['id'] for r in review]
-assert len(decisions)==39 and len(review)==5
+assert len(decisions)==40 and len(review)==5
 prior = doc(audit+manifest)
 for name in ['release.json','data/evidence.csv','data/evidence.json','data/trends.json','data/trends.csv',
              'data/recovery.json','data/trend_revisions.csv','STATISTICAL_UPDATE_SOURCES.json']:
@@ -177,8 +180,8 @@ assert set(re.findall(r"\$\('#([\w-]+)'\)",js))<=pages['index.html'].ids
 assert len(ET.parse(root/'sitemap.xml').getroot())==6
 subprocess.run(['node','--check',str(root/'app.js')],check=True)
 result=dict(release=release['release'],status='passed',observations=len(data),prior_preserved=len(base),
-            added=len(new),source_labels=94,december_publications_or_versions=24,earlier_additions=10,
-            related_or_excluded_reviews=len(review),metadata_groups=26,
+            added=len(new),source_labels=95,december_publications_or_versions=25,earlier_additions=10,
+            related_or_excluded_reviews=len(review),metadata_groups=27,
             country_periods=len(matrix),country_moves=pairs,apprenticeship_years=len(uk),
             annual_change_under25=delta(-2,'under_25'),annual_change_all=delta(-2,'all_ages'),
             trend_rows=len(tc),revision_rows=len(rev),attribution_ids=roles,

@@ -576,5 +576,22 @@
     "caveat": "Voluntary participation, recall, selection and interpretation affect what people describe. Reports about others cannot establish displacement.",
     "why": "Ask whether time saved removed a paid assignment, made previously unaffordable work possible or gave a newcomer a more demanding task.",
     "url": "https://www.anthropic.com/institute/your-thoughts-on-ai/analysis/"
+  },
+  {
+    "id": "FR-2026-12-30-01",
+    "stream": "Vacancies & hiring",
+    "geography": "United Kingdom",
+    "source": "The Guardian reporting Reed",
+    "date": "2026-12-29",
+    "signal": "context",
+    "ai_specific": "No",
+    "tier": "Tier 3",
+    "headline": "Reed reports a steep fall in graduate adverts on its own site",
+    "metric": "Media report",
+    "detail": "The Guardian reported that graduate job adverts on Reed.co.uk fell from about 180,000 to 40,000 over roughly four years. The implied fall is about 78%.",
+    "comparator": "The comparison covers one recruitment platform. Adverts, unique vacancies and people hired are different measures.",
+    "caveat": "Media coverage only. The underlying Reed data, counting rules and exact comparison periods were inaccessible for independent review. The figures cannot establish a national fall in hiring or how much AI contributed.",
+    "why": "High perception risk. Given James Reed’s standing in UK recruitment, graduates may rule out careers and employers may see smaller trainee intakes as normal. Neither response has been measured.",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
   }
 ]

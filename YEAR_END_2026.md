@@ -4,11 +4,15 @@ First Rung Observatory | December 30, 2026
 
 The [year-end review](december-2026-synthesis.html) asks how many people progress into sustained paid work, how they acquire experience and how employers organize training. The new evidence strengthens the case for tracking recruitment and supervision together. It does not establish a common decline in every market or a causal share attributable to AI.
 
+## 31 December addendum
+
+The [Reed commentary](index.html#reed) records a single media claim as Tier 3 context. The underlying data and counting method were inaccessible. The potential influence on recruitment decisions warrants attention. The statistical series are unchanged.
+
 ## What changed
 
-The [ledger](data/evidence.csv) keeps all 96 previous observations in their original order and adds [34 observations](data/december_2026_additions.csv). Of these, 24 have a December publication or manuscript date. Ten incorporate earlier evidence, including findings previously visible only in the charts. The 94 source labels across the complete register are display labels. An individual organization may appear under different labels. Neither the number of entries nor the number of labels is a measure of independent replication.
+The [ledger](data/evidence.csv) keeps all 96 previous observations in their original order and adds [35 observations](data/december_2026_additions.csv). Of these, 25 have a December publication or manuscript date. Ten incorporate earlier evidence, including findings previously visible only in the charts. The 95 source labels across the complete register are display labels. An individual organization may appear under different labels. Neither the number of entries nor the number of labels is a measure of independent replication.
 
-The [metadata](data/december_2026_metadata.json) specify the observation period, publication date, population, method, locator, source links and checks for each addition. Dates retain month precision where needed. The 26 study families group related sources among the additions. Separate groups may still overlap. Five observations use the US Current Population Survey. The OECD aggregates also draw on national statistics. Interpret the evidence by design and population rather than by counting positive and negative entries.
+The [metadata](data/december_2026_metadata.json) specify the observation period, publication date, population, method, locator, source links and checks for each addition. Dates retain month precision where needed. The 27 study families group related sources among the additions. Separate groups may still overlap. Five observations use the US Current Population Survey. The OECD aggregates also draw on national statistics. Interpret the evidence by design and population rather than by counting positive and negative entries.
 
 We carried the September Fairlie and Wu paper once despite its December listing. The Swiss paper uses the December 11 manuscript inside a series cover dated November. The [decision record](DECEMBER_2026_RECONCILIATION.csv) includes [five additional checks](data/december_review.json) outside the 34. They cover two denominators in a single hiring survey, Reed’s graduate adverts, a German project summary, an existing US employment projection comparison and a Korean age breakdown. No figure for the effects of AI from a demographic scenario enters the ledger. Kazakhstan’s published 15–34 rate cannot stand in for an estimate for 16–24-year-olds.
 

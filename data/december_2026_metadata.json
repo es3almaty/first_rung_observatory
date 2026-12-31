@@ -690,5 +690,24 @@
     "verified_on": "2026-12-30",
     "related_existing_ids": [],
     "independent_replication": false
+  },
+  {
+    "id": "FR-2026-12-30-01",
+    "added_on": "2026-12-31",
+    "publication_date": "2026-12-29",
+    "observation_period": "Roughly four years to December 2026. Exact windows unavailable.",
+    "population": "Graduate job adverts on Reed.co.uk",
+    "source_title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+    "evidence_kind": "Media account of a company claim",
+    "study_family": "REED-UK-GRAD-ADS-20261229",
+    "accession_class": "December publication",
+    "source_urls": [
+      "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+    ],
+    "source_locator": "Julia Kollewe, The Guardian, 29 December 2026, opening paragraphs reporting James Reed’s BBC Today interview and company figures.",
+    "verification_level": "Media account checked. The underlying data and method remain inaccessible. Count repeated coverage once. No independent verification of the totals.",
+    "verified_on": "2026-12-31",
+    "related_existing_ids": [],
+    "independent_replication": false
   }
 ]

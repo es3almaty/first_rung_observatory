@@ -642,7 +642,7 @@
   "_meta": {
     "schema_version": 3,
     "checked_on": "2026-12-30",
-    "ledger_observations": 130,
+    "ledger_observations": 131,
     "ledger_policy": "Ledger is append-only. Summary series retain separate vintages.",
     "baseline_commit": "470f2245753c607f99020225813d22a7076ce80a",
     "revision_register": "data/trend_revisions.csv",

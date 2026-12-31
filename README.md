@@ -2,7 +2,7 @@
 
 [Year-end review](december-2026-synthesis.html) · [Evidence ledger](data/evidence.csv) · [Methods and changes](YEAR_END_2026.md) · [Validation record](YEAR_END_VALIDATION.json)
 
-The year-end edition contains 130 observations. The site is static and has no build step. Serve the repository root via HTTP so the browser can load the data files. Netlify uses the existing root configuration.
+The year-end edition contains 131 observations after the [31 December commentary on Reed](index.html#reed). The site is static and has no build step. Serve the repository root via HTTP so the browser can load the data files. Netlify uses the existing root configuration.
 
 Run `python3 tools/validate_year_end.py` to check this release. The dated notes and scripts below refer to earlier releases.
 
